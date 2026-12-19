@@ -1,0 +1,51 @@
+{
+    "model": "Transformer Encoder-Decoder from Scratch",
+    "best_checkpoint_epoch": 9,
+    "best_validation_loss": 3.587107935458689,
+    "test_examples": 27235,
+    "test_loss": 3.695080035665761,
+    "test_perplexity": 40.24879379807178,
+    "test_valid_tokens": 492430,
+    "language_test_results": {
+        "EN": {
+            "test_loss": 3.034713273616439,
+            "perplexity": 20.795014565271522,
+            "valid_tokens": 122685
+        },
+        "EGY": {
+            "test_loss": 3.7357725840731413,
+            "perplexity": 41.920400088919294,
+            "valid_tokens": 161106
+        },
+        "MSA": {
+            "test_loss": 4.051970582282183,
+            "perplexity": 57.51067497332641,
+            "valid_tokens": 208639
+        }
+    },
+    "generation_sample_size": 300,
+    "generation_samples_per_language": 100,
+    "overall_generation_metrics": {
+        "BLEU": 0.010680652622574232,
+        "ROUGE_L": 0.11015746605277656,
+        "samples": 300
+    },
+    "language_generation_metrics": {
+        "EN": {
+            "BLEU": 0.015242502868282116,
+            "ROUGE_L": 0.17995411003016135,
+            "samples": 100
+        },
+        "EGY": {
+            "BLEU": 0.002271064854502537,
+            "ROUGE_L": 0.08724483038536074,
+            "samples": 100
+        },
+        "MSA": {
+            "BLEU": 0.007320768093326388,
+            "ROUGE_L": 0.06327345774280758,
+            "samples": 100
+        }
+    },
+    "model_parameters": 13738624
+}

@@ -1,0 +1,1112 @@
+﻿language,dialect,context,response,conversation_id,source,split,source_split,page_id,response_words
+Arabic,EGY,"إيه اللغة المايثيلية دي؟ أول مرة أسمع عنها.
+دي لغة بيتكلموها في الهند ونيبال، مناطق زي بيهار وجارخاند.
+يااه، يعني منتشرة أوي كده؟ كنت فاكرهم بيتكلموا هندي بس.
+أيوه، حوالي 35 مليون واحد بيتكلموها، ودخلت الدستور الهندي كمان.",طب ليها تاريخ أدبي ولا حديثة؟ يعني مين مشهور فيها؟,train_1650489_11603_EGY,ShawarmaChats,train,train,1650489.0,10
+Arabic,EGY,"فاكر لما كنا بنتكلم عن الحرب العالمية التانية؟
+آه، نهايتها كانت لما اليابان استسلمت، صح؟
+بالظبط، بعد قصف هيروشيما وناجازاكي بالقنابل النووية.
+وكمان السوفييت كانوا داخلين الحرب ضد اليابان وقتها.",صح، والإمبراطور هيروهيتو هو اللي أعلن الاستسلام ده.,train_631290_15753_EGY,ShawarmaChats,train,train,631290.0,8
+Arabic,EGY,"شوفت فيلم أرجون ريدي الهندي الجديد؟
+آه، شوفته! فيجاي ديفيراكوندا كان تحفة فيه بجد.
+فعلاً أداؤه كان قوي جدًا. القصة كانت شديدة أوي.",بالظبط، كان دكتور مدمن كحول وعنده مشاكل غضب.,test_8160376_566_EGY,ShawarmaChats,train,test,8160376.0,8
+Arabic,EGY,"سمعت حكاية غريبة أوي اليومين دول.
+إيه هي؟ عن إيه بالظبط؟
+عن واحد لابس زي أرنب، وبيهاجم الناس بفاس!
+يا نهار أبيض! أرنب إيه ده؟ وفين ده حصل؟",بيقولوا معظم القصص حوالين كوبري في أمريكا، اسمه كوبري الأرنب.,train_8083570_555_EGY,ShawarmaChats,train,train,8083570.0,10
+Arabic,EGY,"سمعت عن حرب الوردتين دي؟
+آه طبعاً، حرب أهلية على العرش في إنجلترا صح؟
+بالظبط! قعدت تلاتين سنة بين عيلة لانكاستر ويورك.",تصور، صراع أجيال على مين يحكم. حاجة غريبة!,train_65550_5762_EGY,ShawarmaChats,train,train,65550.0,8
+Arabic,EGY,"شوفت أرقام غريبة شوية عن فترة زمان.
+أرقام إيه بالظبط؟ كانت فين دي؟
+عن تقديرات متحف كولمهوف، حوالي 200 ألف.
+آه، بس سمعت عن أعداد أعلى بكتير من دي.
+تقصد التقديرات البولندية؟ دي وصلت 340 ألف.",بالظبط. والمحاكمات كمان كان فيها رقم مختلف.,train_7301376_14353_EGY,ShawarmaChats,train,train,7301376.0,7
+Arabic,EGY,"تعرف إن فيه بحر اسمه البحر الأصفر؟
+آه سمعت عنه. هو فين ده بالظبط؟",بين الأراضي الصينية وشبه الجزيرة الكورية، جزء من المحيط الهادي.,train_36044_961_EGY,ShawarmaChats,train,train,36044.0,10
+Arabic,EGY,"إيه رأيك نعرف شوية عن التركمان دول؟
+هما مين دول بالظبط؟ معرفش عنهم حاجة.
+دول ناس عايشين في تركمانستان وأفغانستان.
+بيتكلموا إيه طيب؟ لغتهم إيه؟
+بيتكلموا تركماني، ودي لغة قريبة للتركي والأذري.",آه يعني في بينهم صلة قوية! معلومة كويسة.,test_37846_47_EGY,ShawarmaChats,train,test,37846.0,8
+Arabic,EGY,"يا ساتر! نفس المشكلة دي بتظهرلي كل شوية.
+إيه رأيك ندور على حلول للمشاكل دي؟
+أنا سمعت عن حاجة اسمها Design Patterns، بتستخدم حلول متكررة.
+أيوة دي مهمة في هندسة البرمجيات، بس مش حلول جاهزة على طول.
+يعني لازم تتظبط على المشكلة بتاعتنا مخصوص؟",بالظبط! وهي أساساً بتعتمد على البرمجة الكائنية.,train_245736_10267_EGY,ShawarmaChats,train,train,245736.0,7
+Arabic,EGY,كنت بقرا عن حضارة اسمها يامنايا.,دي كانت امتى وفين كده؟,train_7185066_1814_EGY,ShawarmaChats,train,train,7185066.0,5
+Arabic,EGY,"هل تعرف الفوسا؟ ده حيوان ثديي موجود في مدغشقر بس.
+بجد؟ وبياكل إيه؟ هو خطير؟
+بياكل قرد الليمور، ومابيتعتبرش حيوان خطير خالص.",يا سبحان الله، حيوان آكل لحوم ومش خطير؟ غريبة دي.,train_2746039_12047_EGY,ShawarmaChats,train,train,2746039.0,10
+Arabic,EGY,"تعرف إن كوريا الشمالية والجنوبية عايزين يتوحدوا تاني؟
+بجد؟ أنا فاكرهم منفصلين بقالهم سنين.",أيوه، كانوا دولة واحدة قبل الحرب العالمية التانية، وبعدين اتقسموا.,train_2935613_1468_EGY,ShawarmaChats,train,train,2935613.0,10
+Arabic,EGY,هو السلاح الكيميائي ده خطير أوي صح؟,أيوة، ده ممكن يسبب الوفاة أو إصابات خطيرة جداً.,train_5203900_9670_EGY,ShawarmaChats,train,train,5203900.0,9
+Arabic,EGY,فاكر مهمة أبولو 11 اللي نزلت على القمر أول مرة؟,آه طبعًا! دي كانت قصة عظيمة. مين اللي نزلوا بالظبط؟,train_149711_10640_EGY,ShawarmaChats,train,train,149711.0,10
+Arabic,EGY,"إيه رأيك في ريتشارد بلومنتال؟ سمعت عنه قبل كده؟
+آه، تقصد السيناتور بتاع ولاية كونيتيكت ده؟ سمعت عنه كذا مرة.",بالظبط! ده محامٍ كبير، وثروته فوق المية مليون دولار.,train_5377967_2962_EGY,ShawarmaChats,train,train,5377967.0,9
+Arabic,EGY,"تصدق الجلد بتاعنا ده فيه حاجات غريبة!
+إيه مثلاً؟ قصدك إيه؟
+فيه طبقة اسمها الأدمة، دي اللي تحت البشرة على طول.
+طبقة الأدمة دي بتبقى سميكة ولا لأ؟",أيوة، سمكها حوالي 2 مللي، وفيها أعصاب وأوعية.,train_307201_10333_EGY,ShawarmaChats,train,train,307201.0,8
+Arabic,EGY,سمعت كتير عن موضوع الأكل النباتي اليومين دول.,أه، ده نظام بيعتمد على النباتات ومفيهوش أي لحوم خالص.,train_132414_8856_EGY,ShawarmaChats,train,train,132414.0,10
+Arabic,EGY,"سمعت عن معركة سان جاسينتو في تكساس؟
+لأ، ما سمعتش. كانت إمتى وإيه قصتها؟
+كانت 21 أبريل 1836، في 20 دقيقة بس، تكساس كسبت المكسيك.
+20 دقيقة بس! مين قاد جيش تكساس في السرعة دي؟
+الجنرال سام هيوستن هو اللي قادهم وهزموا جيش سانتا آنا.",وسانتا آنا ده اتقبض عليه وساعتها تكساس استقلت صح؟,train_2544753_1721_EGY,ShawarmaChats,train,train,2544753.0,9
+Arabic,EGY,"سمعت إن آبل ميوزك بقى فيها أغاني كتير أوي.
+آه، بالظبط! عندهم 100 مليون أغنية دلوقتي.
+طب، هي مش كانت بتبدأ موسيقى بس؟",أيوه، بس من 2016 دخلوا في الفيديوهات كمان. بيعملوا مسلسلات وحفلات.,train_7374609_6597_EGY,ShawarmaChats,train,train,7374609.0,11
+Arabic,EGY,"تعرف إن في ناس بتكون أعضاء في اللجنة دي عشان منصبهم؟
+بجد؟ يعني مش محتاجين يتنتخبوا ولا حاجة؟
+بالظبط، عضويتهم بتيجي من شغلهم الأساسي وخلاص.
+طب وحقوقهم زي باقي الأعضاء، يقدروا يصوتوا عادي؟
+أه غالبًا آه، إلا لو اللوائح قالت غير كدا. وممكن يمتنعوا أحياناً.",فهمت. يبقى مش زي اللي ماسك منصبين مش مرتبطين ببعض.,train_9298267_1870_EGY,ShawarmaChats,train,train,9298267.0,10
+Arabic,EGY,"هو شاي جيفن ده لاعب كورة مشهور مش كده؟
+أيوه، ده كان بيلعب لناس كتير. بداية من سيلتيك.
+فعلاً؟ ده أنا فاكره بتاع نيوكاسل بس.
+لا لا، ده اتعار له كذا نادي قبلها زي سندرلاند وسويندون.",يا سلام! ده تاريخه طويل أوي. ولعب للمنتخب من 96 كمان.,test_183255_43_EGY,ShawarmaChats,train,test,183255.0,11
+Arabic,EGY,"شوفت فيلم فتاة المليون دولار؟ فيلم دراما تحفة بجد.
+آه، اللي كلينت إيستوود مخرجه؟ سمعت عنه.
+بالظبط! هو وهيلاري سوانك ومورغان فريمان فيه. تمثيلهم كان هايل.",آه ده بتاع قصة المدرب والملاكمة الهاوية، صح؟,train_132523_8852_EGY,ShawarmaChats,train,train,132523.0,8
+Arabic,EGY,"سمعت عن فيليب لاركن، الشاعر البريطاني؟
+لا معرفش، مين ده بالظبط؟
+ده شاعر مشهور، اشتغل أمين مكتبة سنين كتير.
+أمين مكتبة؟ غريبة مع كل شغله في الشعر.
+أيوه، وكان ناقد موسيقى جاز كمان.",ده شكله كان شخصية مثيرة للاهتمام بجد.,train_1670360_4567_EGY,ShawarmaChats,train,train,1670360.0,7
+Arabic,EGY,"إعلان الخدمة العامة ده إيه بالظبط؟
+ده مش للربح، هو لخدمة الجمهور بس.
+يعني إيه الفرق بينه وبين الإعلان التجاري العادي؟
+التجاري للفلوس، لكن ده بيركز على الرضا المعنوي للناس.
+طيب هل ليه امتيازات خاصة في الإعلام؟",آه، بيجيله خصومات كبيرة أو تصميمه مجاني أحيانًا.,train_94841_10697_EGY,ShawarmaChats,train,train,94841.0,8
+Arabic,EGY,"سمعت عن مدينة اسمها هارتفورد في أمريكا.
+آه، دي عاصمة ولاية كونيتيكت؟",بالظبط! دي أقدم مدن أمريكا، وبيسموها عاصمة التأمين.,train_243599_463_EGY,ShawarmaChats,train,train,243599.0,8
+Arabic,EGY,"شوفت صور لحاجة اسمها 'بوابة الهند' في نيودلهي، إيه دي بالظبط؟
+آه دي صرح وطني كبير، زي قوس النصر كده.
+وهم بنوها ليه؟ ليها تاريخ معين؟
+بنوها لتخليد ذكرى الجنود الهنود في الحرب العالمية الأولى.",ولسه مهمة لدلوقتي؟ أنا قريت حاجة عن الجندي المجهول.,train_728738_18530_EGY,ShawarmaChats,train,train,728738.0,9
+Arabic,EGY,"سمعت عن مدينة ملقا دي، بيقولوا حلوة أوي.
+آه، ملقا دي تحفة! مدينة تاريخية ومكان آمن.
+بجد؟ طب إيه اللي خلاها آمنة كده؟",جرائمها نزلت كتير، وكمان الشباب متعلمين هناك.,train_760972_14196_EGY,ShawarmaChats,train,train,760972.0,7
+Arabic,EGY,"اه، بطني وجعاني أوي وعندي حموضة!
+ممكن تاخد رانيتيدين، دا كويس للـ حموضة.
+آه، تقصد الزانتاك؟ بسمع عنه كتير.
+أيوه، هو، بيستخدموه لقرحة المعدة والارتجاع.",تمام، وبيتباع عادي كده، مش محتاج وصفة؟,test_446296_112_EGY,ShawarmaChats,train,test,446296.0,7
+Arabic,EGY,"عارف إن برلمان اليابان له نظام مميز؟
+اه، سمعت عنه. إيه اللي بيميزه بالظبط؟",بيتكون من مجلسين، واحد للنواب والتاني للمستشارين.,train_574784_443_EGY,ShawarmaChats,train,train,574784.0,7
+Arabic,EGY,سمعت عن ولتر بايتون؟ ده كان لاعب كورة قدم أمريكية أسطورة.,"آه طبعًا، اللي كانوا مسمينه ""سويتنس""؟ ده كان جامد.",train_1670459_3626_EGY,ShawarmaChats,train,train,1670459.0,9
+Arabic,EGY,"عارف، مت بسبي ده كان مدرب ولاعب كورة شاطر أوي.
+أه طبعًا، ده كان اسكتلندي. ولعب في فرق كذا.
+أيوه، بدايته كانت مع مانشستر سيتي من سنة ١٩٢٨.",صح، وبعدين راح لليفربول ولعب معاهم كام سنة برضه.,train_274845_1145_EGY,ShawarmaChats,train,train,274845.0,9
+Arabic,EGY,يا عم شفت معلومة عن الفرسان؟ دول كانوا جنود على الحصنة.,أيوه، وقرأت إنهم كانوا الأسرع دايمًا في الحروب زمان.,train_468057_4626_EGY,ShawarmaChats,train,train,468057.0,9
+Arabic,EGY,"سمعت إن جون فويت هو أبو أنجلينا جولي؟
+بجد؟ أول مرة أعرف! ممثل جامد بصراحة.
+أيوه، وخد أوسكار على فيلم العودة للديار كمان.
+آه صح افتكرت! وهو اللي كان في مهمة مستحيلة برضه؟",بالظبط، كان جيم فيلبس. دوره كان قوي.,train_254493_5790_EGY,ShawarmaChats,train,train,254493.0,7
+Arabic,EGY,قريت عن نظرية كورغان؟ دي أصل اللغات الهندية الأوروبية.,آه قريتها، اللي بتقول إنها جت من سهوب بونتيك-قزوين.,train_8336840_3947_EGY,ShawarmaChats,train,train,8336840.0,9
+Arabic,EGY,"تعرف إن ديفيد هيوم ده فيلسوف كبير؟
+آه، سمعت عنه. كان مؤرخ مشهور صح؟
+أيوه، بس كان شايف إن كل معرفتنا بتيجي من الخبرة.",قصدك يعني من اللي بنشوفه ونعيشه بس؟,train_277533_801_EGY,ShawarmaChats,train,train,277533.0,7
+Arabic,EGY,أديداس دي شركة ملابس رياضية كبيرة أوي.,آه طبعًا، ومنتجاتهم منتشرة في كل حتة.,train_87489_11250_EGY,ShawarmaChats,train,train,87489.0,7
+Arabic,EGY,"سماعت عن التيرافادا قبل كده؟
+تيرافادا إيه دي؟ أول مرة أسمعها.",دي مدرسة بوذية معروفة، منتشرة في جنوب شرق آسيا.,train_37983_698_EGY,ShawarmaChats,train,train,37983.0,9
+Arabic,EGY,"سمعت عن حاجة اسمها تجريف الويب، إيه دي بالظبط؟
+دي طريقة بنطلع بيها بيانات من مواقع الإنترنت ببرامج مخصوصة.
+يعني كأن البرنامج ده بيتصفح الموقع زي البني آدم؟",بالظبط، وبتحوّل البيانات اللي مش منظمة لبيانات مفهومة.,train_3049777_2695_EGY,ShawarmaChats,train,train,3049777.0,8
+Arabic,EGY,"تصور! اليوم مش 24 ساعة بالظبط، أقل أربع دقايق!
+بجد؟! عمري ما كنت أعرف المعلومة دي. غريبة شوية.
+أه والله، ده معناه إن اليوم فيه 1436 دقيقة بالظبط.
+طب وليه الدقيقة 60 ثانية والساعة 60 دقيقة؟ إيه حكاية الستين دي؟
+يقال إنها جاية من حضارات زمان زي البابليين والمصريين.",أه، فهمت. حاجة شيقة جداً، شبه الدقايق القوسية في الفلك.,train_30433_2023_EGY,ShawarmaChats,train,train,30433.0,10
+Arabic,EGY,"بص، قريت حاجة عن شرايين القلب دي.
+أه، إيه هي بالظبط؟ اسمها إيه؟",اسمها التاجية. بتوصل الدم لعضلة القلب عشان تشتغل.,train_4517833_630_EGY,ShawarmaChats,train,train,4517833.0,8
+Arabic,EGY,"فاكر فريندستر؟ ده كان موقع تواصل قديم أوي.
+آه فاكره طبعًا! اللي اتأسس في ماليزيا ده؟
+بالظبط! ده كان يعتبر من أوائل مواقع التواصل الاجتماعي.
+بس بعد كده تحول لمنصة ألعاب صح؟",فعلاً! ووصل عدد المستخدمين لأكتر من 115 مليون بعد التغيير.,train_2811893_7315_EGY,ShawarmaChats,train,train,2811893.0,10
+Arabic,EGY,سمعت عن مادة اسمها السوربيتول، إيه دي بالظبط؟,آه، ده سكر كحولي بيتحلل ببطء في الجسم.,train_1539807_1494_EGY,ShawarmaChats,train,train,1539807.0,8
+Arabic,EGY,إيه ده، مديرنا ده بقى طاغية بجد!,ليه بتقول كده؟ تجاوز أي حدود؟,train_232955_2377_EGY,ShawarmaChats,train,train,232955.0,6
+Arabic,EGY,"قانون التمكين ده كان حاجة غريبة أوي في تاريخ ألمانيا.
+أيوة، سمعت إنه سمح بتغيير الدستور. إزاي وافقوا عليه؟
+حزب الوسط هو اللي حسم الموضوع. وافقوا قصاد وعود للكنيسة.
+يا خبر! يعني ماكنش فيه معارضة قوية ضده؟
+كان فيه، بس الديمقراطيين الاشتراكيين بس اللي اعترضوا.",وده اللي فتح الباب للديكتاتورية بعدين، للأسف الشديد.,train_1510580_3790_EGY,ShawarmaChats,train,train,1510580.0,8
+Arabic,EGY,"سمعت حاجة عن الكرسي الكهربائي؟ كانت طريقة إعدام زمان.
+أه، ده اخترعوه في أمريكا، موظفين عند أديسون تقريبًا.
+بس إزاي كانت بتتم بالظبط؟ كانت قاسية أوي.",كانوا بيربطوا الشخص ويصعقوه، عشان يفقد الوعي فورًا.,train_413817_10948_EGY,ShawarmaChats,train,train,413817.0,8
+Arabic,EGY,يا صاحبي، تعرف إن كوكبة السرطان دي نجومها خافتة أوي؟,بجد؟ أنا كنت فاكرها لامعة أكتر عشان برج فلكي.,train_513410_7275_EGY,ShawarmaChats,train,train,513410.0,9
+Arabic,EGY,"تعرف الإخوان المسلمين دول اتأسسوا إمتى؟
+أه، اتأسسوا هنا في مصر، سنة 1928.
+صحيح، حسن البنا أسسهم. الأول كانوا حركة دينية واجتماعية، صح؟",أيوه بالظبط، كانوا بيعلموا الأميين ويبنوا مساجد ومستشفيات.,train_1814_2942_EGY,ShawarmaChats,train,train,1814.0,8
+Arabic,EGY,فاكر لما جوجل اشترت موتورولا موبيليتي زمان؟,آه فاكر، دفعوا 12.5 مليار دولار عشان براءات الاختراع بتاعتها.,train_1506721_6290_EGY,ShawarmaChats,train,train,1506721.0,10
+Arabic,EGY,"يا صاحبي، شوفت وثائقي عن مصارعة الثيران؟
+آه، حاجة غريبة جدًا. رياضة خطيرة أوي.
+تخيل إن فيه ناس بتجري قدامهم في الشوارع! جنون.",وكمان بيلبسوا أحمر، فاكرين إنه بيثير الثور!,train_67394_2421_EGY,ShawarmaChats,train,train,67394.0,7
+Arabic,EGY,"شوفت حاجة غريبة عن أسرار قديمة.
+أسرار إيه دي؟ ليها علاقة باليونان؟",دي طقوس كانت سرية، في اليونان زمان.,train_1636402_15910_EGY,ShawarmaChats,train,train,1636402.0,7
+Arabic,EGY,"شوفت فيلم آرغو؟ بيتكلم عن قصة حقيقية حصلت زمان.
+آه فاكره! ده بتاع الدبلوماسيين الأمريكان اللي هربوا من إيران، صح؟
+بالظبط. كانوا محتجزين بعد ما السفارة اتعرضت لهجوم في طهران.",والمخابرات الكندية والأمريكية عملوا خطة إنقاذ سرية.,train_6357745_7804_EGY,ShawarmaChats,train,train,6357745.0,7
+Arabic,EGY,"هازارد ده لعيب عظيم بجد!
+أيوه طبعًا، سرعته ومراوغاته كانت مميزة أوي.
+فعلاً، ده كان بيقارنوه بميسي ورونالدو كمان!
+وعمل تاريخ مع تشيلسي، ده كسب معاهم الدوري الأوروبي مرتين.
+ده غير إنه كان قائد منتخب بلجيكا ووصل بيهم تالت العالم.",لاعب محدش يختلف عليه، أسطورة بجد.,train_830869_14640_EGY,ShawarmaChats,train,train,830869.0,6
+Arabic,EGY,سمعت عن موريس رافيل، المؤلف الموسيقي الفرنسي؟,أيوه، اللي اشتهر بألحانه والمقطوعات الأوركسترالية، صح؟,train_1657487_13572_EGY,ShawarmaChats,train,train,1657487.0,7
+Arabic,EGY,"سمعت عن أليغري؟ ده مدرب يوفنتوس الحالي.
+أيوة طبعًا، ده كان مدرب ميلان زمان وكسب معاهم دوري.",مش بس كده، ده بدأ مع فرق صغيرة وخلا ساسولو تطلع.,train_712181_3992_EGY,ShawarmaChats,train,train,712181.0,11
+Arabic,EGY,"فاكر لعبة أنجري بيردز؟ كانت مشهورة أوي.
+طبعاً! كانت على كل الموبايلات، لعبتها كتير زمان.",صح، نزلت في ديسمبر 2009 كده تقريباً.,test_1093895_332_EGY,ShawarmaChats,train,test,1093895.0,7
+Arabic,EGY,سمعت عن المخرج بول توماس أندرسون؟,آه ده أمريكي، ومشهور بأفلامه جداً.,train_88731_4234_EGY,ShawarmaChats,train,train,88731.0,6
+Arabic,EGY,سمعت عن ديسكفري كوميونيكيشنز؟ كانت شركة كبيرة أوي.,آه طبعاً، دي كانت بتبث في 170 دولة. تخيل!,train_591999_12006_EGY,ShawarmaChats,train,train,591999.0,9
+Arabic,EGY,"ايه رأيك في لوحات الطبيعة الصامتة؟ دي غالبًا بتكون عن جمادات زي الورد أو الفاكهة.
+آه عارفها، زي الأكل أو الكتب. حتى الحيوانات النافقة ممكن تكون جزء منها.",صحيح. أصولها قديمة من العصور الوسطى، بس بقت فن مميز في القرن الستاشر.,train_417993_1151_EGY,ShawarmaChats,train,train,417993.0,13
+Arabic,EGY,"قرأت عن عالم طبيعة بريطاني، ألفرد راسل والاس.
+أه، سمعت عنه! هو اللي اشترك مع داروين في نظرية التطور؟
+بالظبط! وكمان كان مستكشف ومهتم بالبيئة.
+بس عارف؟ رغم كل ده كان طول عمره عنده مشاكل مادية!
+آه فعلاً، ماكانش عنده دخل ثابت ولا وظيفة دائمة غير معاش صغير.",غريبة أوي، عالم كبير زي ده وفي الآخر مابقاش غني!,train_673275_5260_EGY,ShawarmaChats,train,train,673275.0,10
+Arabic,EGY,"تخيلت أوليمبيا دي كانت مدينة مهمة أوي زمان في اليونان.
+آه سمعت إن الأولمبياد بدأت هناك سنة 776 قبل الميلاد.
+أيوه، تخيل بقى إن الستات كانوا ممنوعين خالص من حضورها أو المشاركة!
+بجد؟! دي معلومة غريبة أوي.",وفضلوا كدة كل أربع سنين لحد ما الإمبراطور ثيودوسيوس لغاها خالص.,train_11302_4327_EGY,ShawarmaChats,train,train,11302.0,11
+Arabic,EGY,عمرك فكرت في إيه هي الذات دي بالظبط؟,آه، هي أفكارك ومشاعرك عن نفسك، مش كده؟,train_2186032_5464_EGY,ShawarmaChats,train,train,2186032.0,8
+Arabic,EGY,تعرف إن كان فيه حلف زمان اسمه الثلاثي؟,أهلاً، لا معرفش. مين كانوا فيه؟,train_350664_262_EGY,ShawarmaChats,train,train,350664.0,6
+Arabic,EGY,"سمعت عن مكان اسمه بلاك هيلز؟ في أمريكا.
+بلاك هيلز؟ ده فين بالظبط؟
+في داكوتا الجنوبية ووايومينغ. سلسلة جبلية صغيرة وجميلة.
+آه، وعشان كده سموها التلال السودا عشان الأشجار؟
+بالظبط! دلوقتي اقتصادها قايم على السياحة بعد التعدين.",أكيد فيها أماكن حلوة زي جبل راشمور. وسمعت عن سباق الموتوسيكلات هناك!,train_1657036_2781_EGY,ShawarmaChats,train,train,1657036.0,12
+Arabic,EGY,"إيه رأيك في عيد الحب ده؟
+والله لطيف، بس أصل الحكاية غريب شوية.
+أصل إيه؟ مش قديس روماني؟",أيوه بس كان كاهن وبيجوز الناس سراً.,train_2401341_10396_EGY,ShawarmaChats,train,train,2401341.0,7
+Arabic,EGY,"سمعت عن إيتالو كالفينو؟ ده كاتب إيطالي معروف.
+آه، اللي بيخلط الواقع بالأسطورة في رواياته؟ أعماله ليها طابع خاص.",بالظبط، ولغته كانت جميلة وسرده محكم. أعماله كان ليها عمق فلسفي.,train_1311516_1658_EGY,ShawarmaChats,train,train,1311516.0,11
+Arabic,EGY,"تصور، قريت إن النحلة الملكة دي بتعيش سنين!
+أيوة؟ أنا اللي عرفته إنها أكبر واحدة في الخلية وشكلها مميز.
+وصدرها أعرض وأرجلها لونها برتقالي! شغلها بس تبيض.",طب تخيل، الشغالات هي اللي بتربي الصغار مش هي!,train_1784551_8948_EGY,ShawarmaChats,train,train,1784551.0,9
+Arabic,EGY,"سمعت عن طيارة ""فتنة الصباح"" اللي اختفت زمان دي؟
+آه اللي فضلت خمسين سنة محدش يعرف عنها حاجة؟",بالظبط! قعدوا يدوروا كتير وملاقوش أي أثر للحطام.,train_464254_9294_EGY,ShawarmaChats,train,train,464254.0,8
+Arabic,EGY,"هل تعرف مين اللي كتب روايات جيمس بوند؟
+إيان فليمنغ، صح؟ الكاتب البريطاني.",أيوه، ده كان ضابط مخابرات بحرية في الحرب العالمية.,train_155147_20480_EGY,ShawarmaChats,train,train,155147.0,9
+Arabic,EGY,"سمعت عن جدل كارلسن ونيمان الأخير في الشطرنج؟
+آه، فضيحة كبيرة بجد! كارلسن انسحب بعدها من البطولة.
+الغريب إنه اتهمه بالغش بعد ما خسر منه مباشرةً.
+ونيمان اعترف إنه غش أونلاين زمان، بس نَفَى ده دلوقتي.",وحتى موقع شطرنج.كوم شالوه من المنصة ونزلوا تقرير.,train_8938720_879_EGY,ShawarmaChats,train,train,8938720.0,8
+Arabic,EGY,"يا ساتر! كنت على كمبيوتر عام وقلقان على خصوصيتي.
+طب ما كنت تستخدم التصفح المتخفي؟ ده بيحمي خصوصيتك.
+إيه فايدته بالظبط؟ هو مش بيسجل حاجة خالص؟",أيوه، مش بيسجل الصفحات ولا ملفات تعريف الارتباط بعد ما تقفل التبويبات.,train_2401138_8308_EGY,ShawarmaChats,train,train,2401138.0,12
+Arabic,EGY,"يا ابني، تعرف مين ميرتشا إلياده ده؟
+إلياده؟ مين ده؟ أول مرة أسمع الاسم ده.",ده مؤرخ أديان وفيلسوف وروائي روماني.,train_540141_11601_EGY,ShawarmaChats,train,train,540141.0,6
+Arabic,EGY,فاكر روبرت جيتس؟ اللي كان وزير الدفاع الأمريكي ده.,أيوه فاكره طبعًا، ده كان مدير وكالة الاستخبارات المركزية كمان.,train_190217_9070_EGY,ShawarmaChats,train,train,190217.0,10
+Arabic,EGY,"قريت خبر عن شركة نافير الكورية؟
+آه، اللي بيقولوا عليها جوجل كوريا؟
+بالظبط، دي بدأت سنة 1999 بمحرك بحث خاص بيها.",تخيل بقى، أول واحدة تعمل بحث شامل!,train_7779298_15229_EGY,ShawarmaChats,train,train,7779298.0,7
+Arabic,EGY,"شوفت خبر حنبعل المجبري الجديد؟
+لا والله، إيه اللي حصل؟ مش كان في إشبيلية؟
+أه، بس طلع إعارة لبرمنجهام سيتي في الدرجة التانية.",برمنجهام؟ هو مش كان في مانشستر يونايتد الأول؟,train_7704853_25455_EGY,ShawarmaChats,train,train,7704853.0,8
+Arabic,EGY,"قريت عن روبرت سيل، ناشط سياسي أمريكي مهم.
+آه، بوبي سيل؟ ده اللي أسس حزب الفهود السود؟
+بالظبط! هو وهوي نيوتن، عملوه عشان يراقبوا الشرطة.",كانوا بيواجهوا قسوة الشرطة في كاليفورنيا؟,train_8272373_18794_EGY,ShawarmaChats,train,train,8272373.0,6
+Arabic,EGY,"هو السفير ده بيعمل إيه بالظبط؟
+ده الموظف الدبلوماسي الأعلى اللي بيمثل بلده بره.
+آه، وبيكون قاعد في العاصمة، والسفارة ليها أرضها؟
+بالظبط، وهما وكل اللي معاه ليهم حصانة دبلوماسية.
+علشان كده لازم يكون مثقف وكيّس أوي؟",أكيد، ويكون كمان بيتكلم لغات أجنبية كويس.,train_40635_6463_EGY,ShawarmaChats,train,train,40635.0,7
+Arabic,EGY,"تصدق إن شوبرت مات صغير أوي؟
+بجد؟ كام سنة يعني؟",كان عنده واحد وتلاتين سنة بس! بس عمل ألف مقطوعة.,train_277888_3066_EGY,ShawarmaChats,train,train,277888.0,10
+Arabic,EGY,"سمعت عن روجر تاني القاضي؟
+آه، اللي كان رئيس قضاة المحكمة العليا؟
+بالظبط. قراره في قضية العبودية دي كان عجيب.
+تقصد قضية دريد سكوت؟ كانت مثيرة للجدل جداً.
+أيوه، قال إن الأمريكيين السود مش مواطنين.",يا سلام! دي عملت ضجة كبيرة وقتها.,train_3154684_4604_EGY,ShawarmaChats,train,train,3154684.0,7
+Arabic,EGY,شايف الموضوع ده بتاع معدل العائد الداخلي؟,آه قريت عنه. ده بيستخدموه الشركات ليه؟,train_81445_3016_EGY,ShawarmaChats,train,train,81445.0,7
+Arabic,EGY,"شفت خبر عن كريس بول لاعب السلة؟
+أيوة، اللي طوله متر 83 سنتي ده؟ لعب في فينكس صنز.
+هو دخل الـ NBA سنة 2005 وكان عنده عشرين سنة بس.
+صح، لعب 6 مواسم مع نيوأورليانز هورنتس، ده CP3.
+ومثل أمريكا في بطولة العالم 2008 وكسب اللقب كمان.",آه صحيح، ومهتم أوي بالمشاريع الخيرية ومؤسسته.,train_1943487_3109_EGY,ShawarmaChats,train,train,1943487.0,7
+Arabic,EGY,"شوفت فيلم أوبنهايمر اللي نزل نص 2023؟
+آه طبعًا، سمعت إنه بتاع كريستوفر نولان ومكسر الدنيا.
+أيوه، ده اللي عمل ظاهرة ""باربيهايمر"" مع فيلم باربي.",فعلًا، فكرة حلوة أوي خلت الناس تشوف الاتنين.,train_8709185_9741_EGY,ShawarmaChats,train,train,8709185.0,8
+Arabic,EGY,"هو مش كاثرين دي اللي كانت ملكة إنجلترا؟
+أيوه، بنت ملك فرنسا وإيزابو البافارية.",دي خلفت هنري السادس اللي والده مات ومشافوش أبدًا.,train_3309424_10056_EGY,ShawarmaChats,train,train,3309424.0,9
+Arabic,EGY,"إيه رأيك في الأنظمة اللي بيبقى فيها حرّيات سياسية محدودة كده؟
+بتبقى صعبة لما الحريات الفردية تخضع للدولة، ومفيش مساءلة دستورية.
+وكمان لما الحكومة تبقى مركزية وقوية أوي زيادة عن اللزوم.
+بالظبط، ودايماً فيه ضغط على المؤسسات والأحزاب السياسية.",وحتى الانتخابات ساعات بتكون مش نزيهة ولا تنافسية.,train_1085084_17934_EGY,ShawarmaChats,train,train,1085084.0,8
+Arabic,EGY,قريت إن نمو الإنسان بيبدأ بخلية واحدة بعد التخصيب.,سبحان الله! يعني في الأول بيكون خلية واحدة بس؟,train_2425258_1261_EGY,ShawarmaChats,train,train,2425258.0,9
+Arabic,EGY,"مش متخيل الحضارة الأورينياسية دي قديمة إزاي! من ٤٣ ألف سنة!
+آه، دي بتاعة الأوروبيين الأوائل الحديثين. بعد ما جم من أفريقيا.
+فعلاً، كانت أول حضارة أوروبية ليهم. والموقع الرئيسي ليها في فرنسا.
+والأغرب بقى، إنهم لقوا فنون تشكيلية قديمة أوي. زي تمثال فينوس!
+أيوه، وكمان تمثال الإنسان الأسد. دي حاجات ترجع لـ ٤٠ ألف سنة!",تخيل بس، كل ده كان موجود. تاريخ طويل أوي بجد.,train_7432514_17793_EGY,ShawarmaChats,train,train,7432514.0,10
+Arabic,EGY,"يا أحمد، قريت عن مشروع جنو ده قبل كده؟
+أه، ده نظام تشغيل حر خالص، زي يونكس كده.
+طب ليه سموه ""جنو مش يونكس""؟
+عشان مختلف في البرمجة، بس نفس المعايير.
+ده هدفه كان إيه بالظبط؟",يعملوا برمجيات حرة وماتحتاجش أي حاجة مش حرة.,train_45403_24802_EGY,ShawarmaChats,train,train,45403.0,8
+Arabic,EGY,هو حميد كرزاي ده مش كان رئيس أفغانستان؟,أيوة، قعد رئيس سنين طويلة، من 2001 لـ 2014.,test_968355_977_EGY,ShawarmaChats,train,test,968355.0,9
+Arabic,EGY,"تخيل، كنت بقرا عن تاريخ أذربيجان النهاردة.
+بجد؟ معرفش عنها حاجة تقريبًا. إيه اللي عرفته؟
+تاريخهم مشترك أوي مع إيران، وبعدين دخلت روسيا على الخط.
+آه، يعني قعدوا تحت حكم روسيا فترة طويلة؟",بالظبط، لغاية ما الاتحاد السوفييتي وقع في 91 واستقلوا.,test_243151_624_EGY,ShawarmaChats,train,test,243151.0,9
+Arabic,EGY,"تصور، قريت حاجة غريبة عن البوذية في التبت.
+إيه ده؟ عن إيه بالظبط؟
+عن مذهب جديد اسمه غيلوغ، أسسه فيلسوف اسمه جي تسونغكهابا.
+أول مرة أسمع عنه. ده مشهور هناك؟",أيوة، برزوا بقوة بالقرن الـ16 وتحالفوا مع المغول.,train_3372215_13381_EGY,ShawarmaChats,train,train,3372215.0,8
+Arabic,EGY,"سمعت عن القصة الغريبة بتاعت البنت الألمانية دي؟
+آه اللي بيقولوا كانت عليها جن؟
+بالظبط! حالتها كانت بتسوء بشكل رهيب.",فعلاً، وصلت إنها مبقتش بتاكل خالص.,train_1834582_87_EGY,ShawarmaChats,train,train,1834582.0,6
+Arabic,EGY,"شوفت لعبة ميجامي تينسي الجديدة؟ تحفة بجد.
+اه، سمعت عنها. دي بتاعت أتلس صح؟
+أيوه بالظبط. دي شركة يابانية قديمة، اتأسست سنة 1986.
+سنة 1986! ده من زمان أوي. طيب هي لسه موجودة لحد دلوقتي؟",هي ادمجت الأول، وبعدين سيجا اشترتها سنة 2013 ورجعت كشركة.,train_1450356_20220_EGY,ShawarmaChats,train,train,1450356.0,10
+Arabic,EGY,"سمعتي عن قضية جينيفر بان دي؟ حاجة غريبة قوي.
+آه طبعًا! اللي قتلت مامتها وجرحت باباها، مش كده؟
+بالظبط! كانت بتقول عشان التربية الصارمة، وهي في نص العشرينات.
+يعني ممكن تعمل كده في أهلها؟ الصحفيين بيقولوا إنها قضية نادرة.
+حكموا عليها مؤبد طبعًا، ومفيش إفراج مشروط لمدة 25 سنة.",يا ساتر، دي قضية بشعة بجد. فعلًا لفتت انتباه ناس كتير.,train_8607327_3845_EGY,ShawarmaChats,train,train,8607327.0,11
+Arabic,EGY,"بصي، لقيت معلومات عن منظمة نسائية اسمها دلتا سيغما سيتا.
+أه؟ ومين دول؟ تخص إيه بالظبط؟
+دي نادي لخريجات الجامعات، أسستها 22 واحدة في واشنطن 1913.
+وحلوة، الاشتراك فيها سهل؟ يعني ليها شروط صعبة؟",لأ خالص، مفتوحة لأي ست، مالهاش شروط دين أو عرق.,train_6781564_1302_EGY,ShawarmaChats,train,train,6781564.0,10
+Arabic,EGY,"شفت أخبار الألعاب البارالمبية؟ حدث كبير بجد.
+آه، حاجة عظيمة! رياضيّين بإعاقات مختلفة بس إصرارهم قوي.
+بس سمعت عن فرق التمويل بينهم وبين الأولمبيين؟
+للأسف، فرق كبير أوي. يستاهلوا دعم أكتر بكتير.
+المهم إنها بتتعمل بعد الأولمبياد على طول.",دي بدأت من تجمع صغير وبقت حدث عالمي.,train_1442763_10525_EGY,ShawarmaChats,train,train,1442763.0,8
+Arabic,EGY,يا دوب سمعت ألبوم تايلور سويفت اللي اسمه حبيب.,أه، ده جميل أوي! الأصوات فيه إشراق وبهجة كده.,train_7363152_9184_EGY,ShawarmaChats,train,train,7363152.0,9
+Arabic,EGY,"هو ده برج CN اللي في تورونتو بكندا؟
+آه بالظبط، هو ده. اتبنى سنة ألف تسعمية ستة وسبعين.
+ده طوله أكتر من خمسمية متر صح؟ سمعت إنه كان أطول برج.
+أيوه، كان أطول مبنى حر الإستناد لـ ٣٢ سنة لحد ٢٠٠٧.",يعني برج خليفة سبقه. بس لسه أطول مبنى في نصف الكرة الغربي.,train_429780_2423_EGY,ShawarmaChats,train,train,429780.0,12
+Arabic,EGY,إنت تعرف عن برنامج أبولو؟,أه طبعاً، ده اللي بعت ناس للقمر.,train_165033_8233_EGY,ShawarmaChats,train,train,165033.0,7
+Arabic,EGY,"شايف الحصان الشاير ده؟ ده بريطاني وقوي بشكل لا يصدق!
+آه طبعًا، ده واخد أرقام قياسية لأكبر وأطول حصان في العالم.",فعلاً؟ سمعت كمان إن ألوانه أسود وكستنائي.,train_7960861_1472_EGY,ShawarmaChats,train,train,7960861.0,7
+Arabic,EGY,سمعت عن عملة رقمية اسمها دوجكوين؟,آه طبعًا، دي عملة بدأت كمزحة اخترعها مهندسين برمجيات.,train_2127079_11870_EGY,ShawarmaChats,train,train,2127079.0,9
+Arabic,EGY,"سماعت عن بوب بيزلي بتاع ليفربول؟
+أكيد! ده من أعظم المدربين اللي عدوا على التاريخ.
+صح! وكسب دوري الأبطال تلات مرات، مش كدة؟",بالظبط، زي زيدان وغوارديولا. ده حتى كان لاعب.,train_275480_15213_EGY,ShawarmaChats,train,train,275480.0,8
+EN,EN,"Hello ? Can you give me a tow ? My tour car's stranded .
+Sure . Where are you ?
+I'm on highway 1-75 going near exit 46 .
+What kind of car ?
+It's a blue Nissan minivan .
+Where are you going to ?
+The closest garage . What's the charge ?","You are within 50 kilometers , so it's a 50 - dollar flat rate .",DailyDialog_train_10600,DailyDialog,train,,,15
+EN,EN,Boy ! What a beauty ! I fall in love with her at the first sight .,The beauty under the tree ?,DailyDialog_train_93,DailyDialog,train,,,6
+EN,EN,"How can I help you today , Alice ?
+Well , I came to talk to you because I want to apply for a scholarship .","Oh , good . You're an excellent student . I'd be very willing to help you with that .",DailyDialog_train_457,DailyDialog,train,,,19
+EN,EN,"Hi . You said that you might need some help with preparing dinner . What would you like me to do ?
+Thanks for coming over to help . I really appreciate it . First , could you peel the vegetables ? I ’ Ve put them all in the skin and there ’ s a peeler .
+Ok , I ’ ll peel the vegetables and you chop them . I ’ m terrible at chopping vegetables . I always seem to chop them into pieces that are either too big or too small . ... wow ! You can chop vegetable really quickly , just like professional chefs on TV !","After you ’ Ve chopped the vegetables , could you fry the meat in a little oil ? Just use a very small amount of oil . Fry the meat until it is cooked , then we ’ ll add some spices to flavor it .",DailyDialog_train_9580,DailyDialog,train,,,46
+EN,EN,"What are your terms of payment ?
+Our terms are net 30 .
+What if we purchase an increased quantity ? Can you give us better terms ?","You would have to order in excess of 10,000 units to be eligible .",DailyDialog_train_5794,DailyDialog,train,,,14
+EN,EN,"How can we get in touch with you ?
+Please call me or send e-mail . Could you please let me know when your organization can make a decision ?",About one week .,DailyDialog_train_8631,DailyDialog,train,,,4
+EN,EN,"Dad , where is the Book Building ?",I'm looking . Can you still remember what the conductor said ?,DailyDialog_train_5769,DailyDialog,train,,,12
+EN,EN,"Where is the boss ? I need him to sign a few documents . I checked in his office , but he is not there . Is he out of the office now ?
+Yes . Today is Tuesday , so the boss went off to his MBA seminar class . He is out of the office every Tuesday and Thursday mornings , and he has classes all day Saturday and Sunday .
+What's he studying ?
+He is finishing up a special continue education program for executives . He can continue working , taking a few of classes here and there , and in 2 years he will complete his MBA .
+Sounds like a tiring schedule.He ’ s probably got a lot of homework too , eh ?","The classes have him out of the office , so that is stressful for him . But as far as homework goes , it is a breeze for him .",DailyDialog_train_8169,DailyDialog,train,,,30
+EN,EN,"Are you going to vote tomorrow ?
+I sure am . How about you ?
+I am .
+Do you know where your polling place is ?
+My polling place is up the street at the park .
+Oh , really ?
+Where ’ s yours at ?",I ’ m not sure .,DailyDialog_train_8673,DailyDialog,train,,,6
+EN,EN,"I really need to lose some weight . I should go on a diet .
+I think you should work out more too .",Wow ! You are much skinnier since the last time I saw you .,DailyDialog_train_5085,DailyDialog,train,,,14
+EN,EN,"Dad , I'm scared .
+Take it easy , honey . It's just raining cats and dogs .","But , dad , it's stormy outside .",DailyDialog_train_3074,DailyDialog,train,,,8
+EN,EN,"Peter , where are you going ?
+I'm going to do some shopping .
+Won't you watch TV ?
+What's on TV tonight ? Is there a football match ?
+The TV station will air the World Cup football match alive at 8: 30 .
+Really ? Who will play ?
+The Brazilian team versus the American team . Don't miss it .",That's cool . I'll watch it .,DailyDialog_train_9456,DailyDialog,train,,,7
+EN,EN,"What sort of salary did you get at your previous job ?
+Well , I got $ 3,000 per month .
+I see . I am sure we can offer you $ 3 , 500 at the beginning . Would that be satisfactory ?
+Yes , I think so . That would be more than I have wished .
+Good . We also have health insurance , bonus and paid vacation . When can you begin to work ?
+What about early next week ?",Good . Please come in on Monday . Working hours are from eight to four-thirty . Lunch is fifty-five minutes .,DailyDialog_train_6397,DailyDialog,train,,,21
+EN,EN,"Tell me something about your work experience .
+Well , I have been in the computer engineering field for 6 years now . I am familiar with both hardware and software and with hands-on experience in system development including system analysis and design .
+What systems have you worked on ?
+I have worked on about every system that is out right now .
+Do you feel comfortable with the new system by microcosm ?
+I am not as familiar with it as I am with some of the older systems . But I am a fast learner and I can master it in a short time .
+What do you consider your strengths ?",I am knowledgeable and levelheaded .,DailyDialog_train_5680,DailyDialog,train,,,6
+EN,EN,"Hi , dear , I've got your voice at last .
+Hi , darling , I am thinking it is the time of your calling .
+Are you OK today ?
+Quite good except thinking of you so much .",So do I . You are a beautiful flower in my mind .,DailyDialog_train_4188,DailyDialog,train,,,13
+EN,EN,"Can I help you , Ma'am ?
+I need a phone card for this new cell phone .
+Cool phone . What kind of phone card do you want ?",It's for my daughter who is still a senior high school student .,DailyDialog_train_9573,DailyDialog,train,,,13
+EN,EN,"May I help you ?
+Yes , I'm going to Europe on business and I need to purchase some Traveller's Cheques .
+That's no problem . Which currency would you like to buy ?","I think Euros will be the best , as I'll only be in Mainland Europe .",DailyDialog_train_4984,DailyDialog,train,,,16
+EN,EN,"Happy New Year !
+Thank you ! The same to you .",Have you got any plans ?,DailyDialog_train_3899,DailyDialog,train,,,6
+EN,EN,"I'd like to reconfirm my plane reservation .
+What flight are you taking ?
+Flight 201 .
+And what's your name ?",Anderson .,DailyDialog_train_10176,DailyDialog,train,,,2
+EN,EN,"Is everything all right ?
+Not at all .",What's the problem ?,DailyDialog_train_8963,DailyDialog,train,,,4
+EN,EN,"Good morning , can I help you ?
+Yes , I'd like to check out .
+Yes , of course sir . What's your name and your room number , PLS ?
+Jack Remington , room 1408 .
+Ok , here is your bill , Mr . Remington .
+Which of these is my bill ?
+Oh , I am sorry sir . I forgot to explain that to you . This one is an allowance slip . We made a mistake in your bill and overcharged you 120 dollars . So we had to write up an allowance slip and deduct 120 dollars from your bill .
+I see . So this is the bill then and the total is ... ?
+Down here , 800 dollars . How do you wish to settle your account , sir , in cash or by credit card ?",In cash .,DailyDialog_train_7921,DailyDialog,train,,,3
+EN,EN,"What are we going to do ? I can't get the car out of this ditch . I'm stuck !
+I'm worried , Tom . I haven't seen any other cars for almost an hour .
+I know . This is terrible . What can we do ? This snow doesn't stop falling !
+I told you we should have stayed in town today.The weather report said 100 percent chance of snow.Why did you want to come up here ?",I wanted to show you the cabin . We only had another half-hour to go .,DailyDialog_train_2210,DailyDialog,train,,,16
+EN,EN,"You seemed to be fed up with Mary .
+Yeah . I get sick of her . She always bends my ear about what she thinks .
+She is a barking dog . But she means well .
+But I don ’ t like anyone who would drive me crazy by telling me what to do .",You are unfair to her . She is a very nice girl .,DailyDialog_train_1479,DailyDialog,train,,,13
+EN,EN,"Mom , is there anything in the fridge I can eat before dinner ?",There's some leftover pizza from last night .,DailyDialog_train_10705,DailyDialog,train,,,8
+EN,EN,"I really like the book you lent me the other day .
+I'm glad you like it .
+And thank you very much for letting me keep it so long .
+Not at all .
+Everyone in our class enjoyed it too.It ' s very interesting .
+Oh , I'm glad .
+Would you mind me keeping it for another three days ?",No problem .,DailyDialog_train_3025,DailyDialog,train,,,3
+EN,EN,"They must have got in through the kitchen window .
+If only we'd remember to close it .
+I am afraid your diamond bracelet has gone , darling !
+I wish I'd put it in the bank .
+Look ! they've taken your fur coat too .
+I know , I am sorry I ever bought it .",I noticed they've taken our radio and left the television .,DailyDialog_train_5737,DailyDialog,train,,,11
+EN,EN,"Do you have a free moment ?
+Sure , what do you need ?
+I am having some trouble . How do you use this printer ?
+Well . First you have to turn this switch on .
+Silly me .",Now press this button .,DailyDialog_train_7507,DailyDialog,train,,,5
+EN,EN,"this party rocks !
+you said it . Good beer , good music , and on top of that , there are so many hot girls here !
+I'm with you on that . Check out that one over there . I think I'm in love !
+well , she's alright , but not really my cup of tea . What about the blond with the red dress ?
+oh , that's Janice . She's just new in town . You have a thing for blonds , eh ?
+yeah ! She could do anything she wants to me !
+I bet . Why not go over and talk to her ? She's really nice .","I don't think so . I get so nervous talking to girls . I always put my foot in my mouth , scare her off , and end up looking like a real fool . Besides , she is way out of my league .",DailyDialog_train_1716,DailyDialog,train,,,45
+EN,EN,"Where can I buy textbooks ?
+First , you need to have the list of books for your class . Do you have that ?
+Yes , I have that .
+Well , when you have that , you can take it over to the bookstore . Can you find it ?
+No , I don't know where the bookstore is .
+Just pass the gym and it's the first door on your left . Were you aware that you can also turn in your old textbooks for money ?",Really ? How can I do that ?,DailyDialog_train_3817,DailyDialog,train,,,8
+EN,EN,"Excuse me , would you like a drink before your meal ?
+Pardon me ?
+Would you like a drink ?
+Oh , I see . I'll have a beer please
+Ok , here you are .
+Thank you . How much is it ?
+Well , all the drinks including beer are free of charge .
+Are you sure ? Then I'd love more beer please
+Don't worry . It would be back again a little later .
+Are you finished ?
+Yes , may I have some more beer ?","Oh , sure . I'll be back in a minute .",DailyDialog_train_7900,DailyDialog,train,,,11
+EN,EN,"Strange looking handle on that coffee mug , isn't it ?
+We submitted two designs to our buyers , this one and one with the mug indented to form a grip . They chose this one .
+What's the advantage ? Price , I suppose .
+No , this type cleans better , no crevices between the body and handle joint .",What deliveries are you quoting nowadays on orders such as ours ?,DailyDialog_train_11010,DailyDialog,train,,,12
+EN,EN,"My Goodness ! What a busy line so early in the morning ! Hello .
+Ruth ? Basil .
+Hi , Basil .
+Want a ride to the office ?
+Yes , by all means . I was just about to leave .
+Hold on . Just 5 minutes .",I'll wait on the sidewalk . It's very kind of you .,DailyDialog_train_7269,DailyDialog,train,,,12
+EN,EN,"How are you doing today ? How many in your book today ?
+Fine , thank you . There be five of us . The rest will be along shortly .",Smoking or non ?,DailyDialog_train_6909,DailyDialog,train,,,4
+EN,EN,"Hey , Robert , that's a nice shirt you are wearing . Where did you get it ?
+Thanks , I like it too . I bought it at the nearby department store .
+That's nice . Do you know you can get one at the wholesale market near the zoo for a much lower price ?
+Yeah , I know that . But at those places . the prices they ask you are ridiculously high , and if you don't bargain hard , you will get ripped-off .
+True , learning how to haggle the price is one of the things people have to pick up when they come to China for the first time .
+Yeah , but personally I hate bargaining . If I bargain , I might come to a lower price . But I will never know the true price of what I am buying , and I'll always have the feeling that I am over charged at those places .","Yeah , I have the same feeling . Also there is another thing that bothers me the quality . Things in a department store are usually quality-guaranteed . But at a wholesale market , you never know whether what you are buying are of good quality or not .",DailyDialog_train_6039,DailyDialog,train,,,49
+EN,EN,Hello ! Is Mr . Green there ?,Speaking . May I ask whom I am talking to ?,DailyDialog_train_9196,DailyDialog,train,,,11
+EN,EN,"Hey , How's it going ?
+Not good . I lost my wallet .
+Oh , that's too bad . Was it stolen ?
+No , I think it came out of my pocket when I was in the taxi .
+Is there anything I can do ?
+Can I borrow some money ?
+Sure , how much do you need ?
+About 50 dollars .
+That's no problem .",Thanks . I'll pay you back on Friday .,DailyDialog_train_2437,DailyDialog,train,,,9
+EN,EN,"That was really a nightmare !
+Honey , what's up ?
+I was stuck between 15th and 16th floors in the elevator .
+Oh , really ? I know that telephone signal must have been shielded in the elevator shaft , so what did you do then ?
+I pressed the emergency button ! And then I stayed in the elevator waiting for the rescue .
+Did you panic at the time ?
+A little bit , but I know that the elevator isn't enclosed . at least I wouldn't be smothered there .",Was there anyone else with you ?,DailyDialog_train_8698,DailyDialog,train,,,7
+EN,EN,"I really need to find a parking spot .
+Are you looking for a space on or off campus ?
+Do you know any spaces on campus ?
+You can park in the student parking structure .
+Where is it located ?
+You'll find the parking structure on the west side of the campus .
+Do you have any idea if the parking structure has any spaces left ?
+Last time I checked , it was pretty empty .
+What time was it when you went up there ?
+That was earlier this morning .","It wouldn't be full right now , would it ?",DailyDialog_train_1665,DailyDialog,train,,,10
+EN,EN,"OK , so now the last point on our agenda . Jill , let's go over the profit and loss statement .
+Great . Well , the main issue here , as you can see , is that our expenses are through the roof .
+Let ’ s see ... These numbers are off the charts ! What's going on here !
+Well , um , sir , the company expenditures on entertainment and travel are out of control . Look at these bills for example . Just this month we ’ Ve paid over twenty thousand dollars for hotel charges !
+OK , thank you . I ’ ll look into it .
+The list goes on and on . Here , this is a bill for five thousand dollars for spa treatments !
+Thank you.that will be all . I ’ ll take care of it .","Look at this one sir , eight thousand dollars were spent in one night at a place calledWild Things ? !",DailyDialog_train_7882,DailyDialog,train,,,21
+EN,EN,"May I help you , sir ?
+I'd like to buy a shirt .
+What color do you want ?
+I prefer the blue one .
+What size are you ?
+I'm not sure . Could you measure me , please ?
+No problem . I think 40 will be fine for you .
+Can I try it on ?","Of course . The fitting room is this way , please .",DailyDialog_train_10920,DailyDialog,train,,,12
+EN,EN,"Why didn't you text me last night ?
+What ? I sent you three or four messages !",I didn't get any of them . I was waiting for you to text me the address of where the party was and I never got your message .,DailyDialog_train_7274,DailyDialog,train,,,29
+EN,EN,"I have a question about my cable .
+What do you need ?
+I haven't been able to watch my cable for the past week .
+Right now the cable isn't working .
+Could you tell me when it will be back on ?
+The cable should be running again in a couple of days .
+In the meantime , do I still have to pay for the cable ?
+We'll just give you a credit for the inconvenience .",Does that mean I won't have to pay for it ?,DailyDialog_train_10970,DailyDialog,train,,,11
+EN,EN,"Hello . Could I speak to Justin , please ?
+Speaking .
+Oh , hi Justin . This is Karen Hepburn.We met at Chris and Jim's party .
+Of course . How're you ?","Great . Uh , Justin , would you like to see Otis Lesley on Thursday night ? He's at the Kangaroo Club .",DailyDialog_train_2573,DailyDialog,train,,,23
+EN,EN,"Hey ! A real cook gets down and dirty . Besides , I think I look good covered in baking mix ...
+What concoction are you making ?","Well , your making cinnamon toast inspired me to go out and buy a waffle maker .",DailyDialog_train_6897,DailyDialog,train,,,17
+EN,EN,"Professor Wang looks so handsome today . He is wearing a light brown suit and a pink tie .
+He always wears an extremely becoming suit with tie .","He ’ s quite particular about what he wears , especially about his ties . He gets different tie each day .",DailyDialog_train_1238,DailyDialog,train,,,22
+EN,EN,"Morning , Bob . Fancy meeting you here !
+Morning , Jenny . Haven't seen you for ages !
+Well , I thought I'd come to see you , so here I am .
+You did give me a surprise . How have you been ?
+Fine , just fine . And you ?
+Not so well . I've come down with the flu .
+I'm sorry to hear that . Take care of yourself .
+It's really great to see you again . How about a drink tonight ?",Sounds wonderful . When shall we make it ?,DailyDialog_train_1257,DailyDialog,train,,,9
+EN,EN,"Hello . This is the Customer service . How can I help you ?
+Yes . I ’ Ve been getting harassing calls recently . Can I have my phone number changed ?",Sure . What ’ s your favorite number ?,DailyDialog_train_8825,DailyDialog,train,,,9
+EN,EN,"Hello , this is David .
+Hi David , this is Marge . Can you meet me after work for a few minutes ?
+Sure ! How about the coffee shop right across the street from my office ?
+That will work .",Does five thirty work for you ?,DailyDialog_train_652,DailyDialog,train,,,7
+EN,EN,"Hello , Jill .
+Tom , You're back , come in please.How are you ?
+Fine , only a little tired .
+You'll recover after a good night's sleep .
+Thank you very much for looking after my house in my absence .
+That's all right.Would you have a cup of coffee ?
+Yes , Please.It ' s very kind of you .",Don't mention it .,DailyDialog_train_2170,DailyDialog,train,,,4
+EN,EN,"Let's begin by having you tell me about yourself and your background .
+I have been working as a paralegal for the last 10 months through an agency that specializes in the legal field . My experience has been supporting attorneys in the field of labor law , where I have been able to apply my paralegal education . I was commended on my ability to take information and break it down into usable facts . I really love research and analyzing facts . My major in college was English , and as a result , my writing skills are my major strength . I am looking for a position where my research and writing skills can be used .
+What do you think are the key qualities needed to succeed in the paralegal profession ?","Flexibility would certainly rank high in this type of job . In my last position , I supported four lawyers , and it was not unusual for them all to give me high-priority items to do in the same day or week . There were days when I had to stop and prioritize my work just to get a handle on everything . I would discuss the urgency of their work with each of them so I didn't drop the ball . At the same time , I made sure each of them felt like his or her project was important on my agenda . I think communication is probably the next key quality . It really worked well when I talked with each of them , explained my situation , and got their input .",DailyDialog_train_5605,DailyDialog,train,,,136
+EN,EN,"Good afternoon , passport and arrival card please .
+Here you are .
+Where are you coming from ?
+China .
+Is this your country of birth or residence .
+I just work there .
+What is the purpose of your visit to the United States ?",I'm here on vacation .,DailyDialog_train_5362,DailyDialog,train,,,5
+EN,EN,Tom and Helen got married at last .,How did you know that ? I heart Tom ’ s father didn ’ t agree with that .,DailyDialog_train_699,DailyDialog,train,,,19
+EN,EN,"Does it look too small ?
+It fits you to a T .",I agree . I'm going to buy it .,DailyDialog_train_9304,DailyDialog,train,,,9
+EN,EN,"are you good at cooking ?
+no , but I'm pretty good at eating !
+do you prefer chinese food or Western food ?
+well , to be honest with you , Chinese food is really different from western food .
+are you used to the food here ?
+I'm not really used to it yet .
+what's your favorite Chinese dish ?
+like most foreigners , I really like Sweet and Sour Pork and Kung Pao Chicken . I eat them almost every day .
+have you tried traditional Chinese dumplings yet ?
+I tried once , but they are quite difficult to eat with chopsticks .
+you know , foreigners are not expected to use chopsticks proficiently . If you do , you'll give your Chinese friends quite an impression .
+that's good to know . I'd like to try more Chinese food , but since I can't read any of the menus in the restaurants near my home , it's difficult to try new food .
+if you want , I can introduce you to some typical Chinese dishes .
+that would be great . I really only want to taste real Chinese food , not just the food that foreigners like to eat !","if you haven't tried Beijing duck yet , I'd like to treat you to a meal at a famous duck restaurant near Qianmen . It would be a pity if you left without tasting it !",DailyDialog_train_8759,DailyDialog,train,,,36
+EN,EN,"What's going on here ?
+You mean , what's happening ? Well , constable , I'm trying to get out of the windowand Fred here is helping me .
+Why are you climbing through the window and not leaving by the front door ?
+Well , you see I can't find the key and I'm in a hurry . Come on , Fred , We're wasting time .
+Just a minute you two . I don't think you're telling me the truth . This isn't poorhouse , is it ?","No , it's my brother's . I'm staying with him for a while .",DailyDialog_train_5389,DailyDialog,train,,,14
+EN,EN,"Dan , Dan , dude . You have to come over to my house right now !
+Is everything OK ?",Just get over here ! Come in ! Quickly !,DailyDialog_train_9872,DailyDialog,train,,,10
+EN,EN,"Good morning , Madam . What can I do for you ?","I'd like to withdraw 35,000 RIB from my Corporate Account .",DailyDialog_train_9040,DailyDialog,train,,,11
+EN,EN,"So what's wrong with the drain ?
+It's clogged and water won't go down .",Let me take a look . You know why ? It's clogged with hair . No wonder water won't go down .,DailyDialog_train_10883,DailyDialog,train,,,22
+EN,EN,"Your house is very old . Does it need redecorating ?
+Yes , it really needs redecorating .
+Shall I help you with it ?
+I don ’ t suppose you could .
+I have much time . I suppose it can be done .",I ’ ll be glad if you would .,DailyDialog_train_9953,DailyDialog,train,,,9
+EN,EN,"Are these your text books ? Biochemistry , General Ecology , Botany , Cell Genetics , Molecular Genetics ...
+Yes . I gotta review all of them for the final exam . It is just around the corner .
+Oh , right ! Do you have many exams at the end of each semester ?
+That depends . Some semesters have many , some don't . And some courses don't have exams but only ask for papers . That's easy .
+And when do you prepare for your final exam ?
+Honestly speaking , most students prepare it one month before the exam .
+Really ? You only review your lessons in one month ? Does it work ?
+Of course , it's useful . And it's very crucial to have the copies of teacher's notes , because most questions in the exam are based on them .","Wow , and all the key points are included in them ? You're so smart !",DailyDialog_train_1114,DailyDialog,train,,,16
+EN,EN,"I need to find a new furniture set for my living room .
+Where are you going to find one ?
+I have no idea .
+Do you want to know where I bought mine ?
+Where did you get it from ?",I got it from IKEA .,DailyDialog_train_11103,DailyDialog,train,,,6
+EN,EN,"I am trying to decide what school to apply to ?
+Are you thinking about a public school or a private one ?
+I am not sure . What's the difference between them ?","Public schools are usually state funded , whereas private schools usually get their funding elsewhere .",DailyDialog_train_1147,DailyDialog,train,,,16
+EN,EN,"Is there anything that you are interested in ?
+Yes . Is this your new product this year ?
+Yes . It's a prototype of our new product . It has got more advantages than the second did .",When is the product going to be on the market ?,DailyDialog_train_10144,DailyDialog,train,,,11
+EN,EN,"Mr . Li , the report has been finished .
+So fast ! Thank you .
+You're welcome . This is my duty . Anything else ?
+Yes , you'd print out the address and telephone number of those guests from your computer , and then send those materials to each business worker .","OK , I'll do it right now .",DailyDialog_train_5238,DailyDialog,train,,,8
+EN,EN,"Good afternoon madam . What can I do for you ?
+Hi . I want to check out . My room is 1005 .
+OK . Please hold on a minute . So you checked in on Monday and stayed 3 nights in single room 1005 . Is that right ?
+Yes . Can I have a look at my bill ?","OK . Here you are . If there are no questions , could we have your signature in the blank below ?",DailyDialog_train_5923,DailyDialog,train,,,22
+EN,EN,"so , tell me about your new house . How is it different to your old one ?
+well , first of all , it ’ s much bigger . It has the same number of rooms , but each room is larger . We also have a larger garden , which our dog loves , of course !
+so , it ’ s a three-bedrooms detached house ?
+yes . One bedroom is for my wife and i . there ’ s another for our daughter . My wife wants to use the third one as a guest room , but I ’ d like to make it into a study . Our daughter is also keen on
+what ’ s the kitchen like ? I know both you and your wife like to cook .",that ’ s one of the main reason we chose that particular house . The kitchen and dining room are together . It ’ s really large .,DailyDialog_train_8813,DailyDialog,train,,,28
+EN,EN,"How are you ?
+I ’ m great . Thank you for asking .",What can I do for you ?,DailyDialog_train_5339,DailyDialog,train,,,7
+EN,EN,"Are you Liu Yan ?
+That's right .
+Have you brought your credentials ?
+Yes , here you are .
+Let me have a look .
+OK .
+Your resume says you worked at DK Company for two years . What were you responsible for ?",I was responsible for sales .,DailyDialog_train_7231,DailyDialog,train,,,6
+EN,EN,"Good morning , Miss Monica . Nice to meet you again !
+Good morning , Mr . Thomas , it is nice to see you too .
+After the internal discussion , we have all agreed that you are the most suitable person for this position among all the candidates . So , today let ’ s talk about your expected salary and social benefits . What is your expected salary ?
+I ’ Ve worked in the field for more than 4 years . Depend on my work qualifications and experience , I would like to have 5000 Yuan to start .
+The basic salary for this position in our company would be 4800 Yuan to start with increases giving according to your performance .
+It is a bit lower than I expected . But I can accept that . What are the working hours ?
+40 hours a week , Monday to Friday , 9 AM to 5 PM with one hour lunch break every day ..","Do I have to work on weekend ? If so , how do you pay for the overtime ?",DailyDialog_train_9412,DailyDialog,train,,,19
+EN,EN,"Is your application successful ?
+Yes , they notify me to work next week .
+Where on earth will you work in ?
+It is a pretty big mechanical company . I am assigned to work in the assembly shop .
+How long will you work a day ?
+My working hours aren ’ t fixed , sometimes I do the day shift , sometimes the night shift . In all , about 8 hours .
+That ’ s rather hard .
+But it matches my major .
+How will you get your pay ?",My wage depends on production results .,DailyDialog_train_8512,DailyDialog,train,,,7
+EN,EN,"How's your new job going ?
+Really well , thanks .
+How are you finding your new boss ?
+She's not bad . She's a bit bossy , but I'm sure I'll get used to her .
+Would you rather have her or your old boss back ?
+She's far better than my old boss . He didn't know how to express his opinion without putting at least one other person down .
+How about your new co-workers ?
+They are all pretty easy-going . It's a very friendly place to work .
+Do you miss your old co-workers ?
+Of course . I spent so much time at my old workplace that I got to know them all very well . They were like family to me .",Do people in different departments get along with each other ?,DailyDialog_train_547,DailyDialog,train,,,11
+EN,EN,"First of all , I would like to thank you for your kind invitation to visit your beautiful country . I hope my visit will help to promote a friendly relationship between us .
+We've been looking forward to your visit . It is a great pleasure for us to have you as our guest . It is always more convenient to discuss things face to face .
+I would like to tell you that my clients are very satisfied with the last delivery of your slippers . The styles and colors are very much to the taste of our market .
+We've received some similar comments from other Australian firms too .
+I understand you are selling the same products to some other Australian importers . This tends to complicate my business . As you know , I am experienced in the business of slippers and enjoy a good business relationship with all the leading whole - sabers and retailers in that line . I have a mind to expand this business in the years to come . One of the reasons of my visit here is to sign a sole agency agreement with you on these items for a period of 3 years . As it is to our mutual interests and profit , I am sure you'll have no objection to it .
+We appreciate your good intention and your effort in pushing the sale of our slippers . As you know , the demand for this item in your market is quite substantial . However , according to our records , the total amount of your order last year was moderate , which does not warrant an agency appointment . Unless you increase the turnover we can hardly appoint you our sole agent .
+I'll come to that . My proposal is
+As far as I remember , we sold about 40,000 pairs last year to you alone . Don't you think this annual turnover is rather conserve - time for a sole agent ?
+Well , I admit I always do business on the safe side . Could you let me have your proposal then ?
+Let's put it this way . I propose a sole agency agreement for Ladies and gents plastic slippers ( excluding children's ) for a duration of 3 years ; 60,000 pairs to be sold in the first year , 70,000 pairs in the second year , and 80,000 pairs in the third year , the area is to be within the continent of Australia ( excluding any neighboring island ) , commission 5 % .
+You certainly drive a hard bargain , Mrs . Brown .","On the contrary , Mr . London , we value your friendship more than anything else . We both understand our slippers are very popular in your market on account of their superior quality and compete - time price . And with the sole agency in your hand , there will be no competition and you can easily control the market , which would naturally result in bigger sales . I'm sure you can fulfill the agreement without much difficulty .",DailyDialog_train_9536,DailyDialog,train,,,81
+EN,EN,"What is your major ?
+My major is Business Administration , I am especially interested in Marketing .
+Which university are you attending ?
+I attended Suzhou University .
+Have you received any degrees ?
+Yes . I received my Bachelor degree in Business Administration .
+What course did you like best ?
+Project Management . I was very interested in this course when I was a student . And I think it's very useful for my present work .",Do you feel that you have received a good general training ?,DailyDialog_train_4836,DailyDialog,train,,,12
+EN,EN,"Next please ! Hello sir , may I see your passport please ?
+Yes , here you go .
+Will you be checking any bags today .
+Yes , I ’ d like to check three pieces .
+I ’ m sorry , sir . Airline policy allows only two pieces of checked luggage , at twenty kilograms each , plus one piece of carry-on luggage . I will have to charge you extra for the additional suitcase .
+What ? Why ! I am taking an intercontinental flight ! I ’ m flying sixteen thousand CMS ! How am I supposed to only take two , twenty kilo bags ? That ’ s absurd !
+I am sorry , sir , there ’ s nothing I can do . You cannot board the flight with that large bag either.Carry - on bags must fit in the over-head compartment or under your seat . That bag is clearly too big .
+Now I see . You charge next to nothing for an international ticket , but when it comes to charging for any other small thing , you charge an arm and a leg ! So tell me , miss , how much will I have to pay for all of this .",Let ’ s see ... six hundred and twenty-five US dollars .,DailyDialog_train_1779,DailyDialog,train,,,12
+EN,EN,"I am considering going for the new job that was posted yesterday .
+Are you certain that that is what you want to do ?
+It may not be the best choice for me , but I am considering it .",Why do you think that this would be a good move ?,DailyDialog_train_2624,DailyDialog,train,,,12
+EN,EN,"Hello ! How do I restock my minibar ?
+You've drunk everything , sir ?
+I finished it all .
+Do you want the whole minibar , or just certain items ?
+Send me up three bottles each of Perrier and Jim Beam .
+That's three Jim Beams and three Perriers . Anything else , sir ?
+The apples in my room were delicious . Bring me a few more , please .
+Okay . Are you sure there isn't anything else ?","You know , some grape juice would be really nice , too .",DailyDialog_train_5208,DailyDialog,train,,,13
+EN,EN,"It seems that you get antsy when you hear I praise another guy .
+I get antsy not because you praise a guy , but because you may be taken for a ride by a guy like him .
+How come you think of him that way ?
+Because you seem to have lost your vigilance . You should be on the watch out .
+I have no reason to distrust him . He's never caused any harm .",Isn't there anything that sounds fishy ?,DailyDialog_train_74,DailyDialog,train,,,7
+EN,EN,"May I help you ?
+Yes . I'm looking for some perfume . Do you have perfumes with a light scent ?",How about this one ? It smells like green tea and is our best seller . Try it .,DailyDialog_train_9475,DailyDialog,train,,,19
+EN,EN,"We came too early . There're still three hours before the performance starts .
+I know . Sorry , I shouldn't have rushed you , but I just couldn't stay at home and wait .
+Never mind . What about taking a look around the theater ?
+Why not ? I'd love to do that .
+Here we go . There is a museum of the Beijing Opera art . ( They come to the museum of the Beijing Opera art . )
+Wow . Look at this . So delicate and beautiful . Did ancient Chinese people really wear them ?
+Not really . They are just opera costumes . Do you like the embroidery ?
+I surely do . They must have had advanced machines in ancient China to do that .","No , no , no . They are all handmade , girl . You know , the ancient Chinese women were supposed to be good at needlework .",DailyDialog_train_3813,DailyDialog,train,,,28
+EN,EN,Here ’ s a letter for you .,Let me see it .,DailyDialog_train_3948,DailyDialog,train,,,5
+EN,EN,"Could you do me a favor ?
+Sure . What is it ?
+Could you run over to the store ? We need a few things .
+All right . What do you want me to get ?
+Well , could you pick up some sugar ?
+Okay . How much ?
+A small bag . I guess we also need a few oranges .
+How many ?","Oh , let's see . . . About six .",DailyDialog_train_11111,DailyDialog,train,,,10
+EN,EN,"Excuse me , but are you Mr . Smith from Britain ?
+Yes , I am .
+I'm from Textile Import and Export Corporation . I've come to meet you . My name is Zhang Yong .
+How do you do , Mr . Zhang ? I'm glad to meet you .
+How do you do , Mr . Smith ? Let me help you with your luggage .
+Thank you very much .
+Did you have a good trip ?
+On the whole , not too bad .
+Anyhow , it's a long way to China , isn't it ? And I think you must be very tired .
+Yes , I am , rather . But I'll be all right by tomorrow and ready for business .",I wish you a pleasant stay here .,DailyDialog_train_9684,DailyDialog,train,,,8
+EN,EN,"Susan , Did you know the four ugliest women in ancient China ?
+No , I only know four great beauties of China .
+There were some famous ugly women in history .
+Yeah ? Were they famous because of the ugliness ?
+Though they were ugly , they had great virtue .
+Then who were they ?
+Mo Mu , Thong Lichen , Meng Gang and Ran Nv . They were well respected .
+It seems that the inner beauty is also important .",Sometimes the inner beauty is more beautiful .,DailyDialog_train_3186,DailyDialog,train,,,8
+EN,EN,"Which kinds of meat are most popular in your country ?
+We eat a lot of chicken , pork and beef.You eat those meat a lot in your country too , don ’ t you ?
+Yes , we do.We also eat a lot of lamb .
+Yes . I ’ Ve heard that people in your country like to eat lamb chops .
+That ’ s right.They taste so good.We eat them with mint sauce.Have you ever tried them ?
+Yes , I have . I tried them when I visited your country last year . I thought they were very tasty.Can you cook them ?","I certainly can.If I can get some from the butchers , I ’ ll cook them for you .",DailyDialog_train_7442,DailyDialog,train,,,19
+EN,EN,"Have any plans for the weekend , Tom ?
+Yes . I am going for a hike around the Qinghai Lake .
+Oh , do you go hiking often ?
+I go as much as I can . I love hiking , because you can really get in touch with nature .
+It would be nice to get out of the city . Do you want some company ?
+Sure . But it will be a long hike 30 miles in three days . Have you been hiking before ?","Yeah , I go a lot too . I saw a bear and a lion on my last hike .",DailyDialog_train_3434,DailyDialog,train,,,20
+EN,EN,"So how far is the museum , dad ?",It is about 10 minutes walk .,DailyDialog_train_6003,DailyDialog,train,,,7
+EN,EN,"Are you Elvin ?
+Elvin Dixon . Who are you ?
+I'm Mary . I want to say I really admire the software you're designed .
+Easy stuff . But thanks . And the admiration is mutual .
+It is ?
+You're selling invoking subscriptions like nobody's business . And we don't even have a working demo yet .",I can't take the credit for that . I'm just Zina's assistant . She's the pro .,DailyDialog_train_2583,DailyDialog,train,,,17
+EN,EN,"Well , that's it . 7 appointments in Paris at beginning of next week , and 4 in Frankfurt at the end of the week .
+It's certainly a tight schedule .
+Now it's a question of getting there . I need a flight to Paris on Sunday evening and a hotel in Paris for 3 nights . I have to be in Frankfurt by 11 on Thursday morning . And I will need a hotel for one night . I will head home on Friday .
+At what time ?
+My last appointment is at 3 , so I should be free by 5 at the very latest . I think I could get to the airport by 6 .
+Do you know how far you will be from the airport at 5 ?
+No , not really .
+So you are not sure how long it will take to get there ?","No , but I am sure it won't take more than an hour .",DailyDialog_train_1160,DailyDialog,train,,,14
+EN,EN,"I'd like to order broadband internet for my laptop .
+Just plug the Ethernet cable into your computer , and a prompt will tell you the payment options .","Well , I don't have an Ethernet port . My computer runs entirely on wireless service .",DailyDialog_train_5648,DailyDialog,train,,,17
+EN,EN,"Can I help you , sir ?
+I'm here for the backpack you announced several minutes ago .
+OK , take a seat please , sir . First of all , can you show me your ID please ?
+Sure . Here you are .
+OK , could you please tell me what your backpack looks like ?
+Of course , it's a soft leather one , you know , not a sports one that looks childish .
+Mmm ... does it zip closed ?
+No , it's straps closed , and it has a buckle in the front .
+OK , can you tell me the distinguishing features of this backpack ?
+Oh , yeah , the brand name .
+So what's it , sir ?
+Oh , it's a Polo . It has the logo on the back and at the bottom in the left-hand corner .
+OK , can you name the items in it ?
+Well , all the gifts for my family , you know , two pairs of sneakers for my children and a bottle of perfume for my wife .
+OK , sir , I'm sure it's your bag . Thank you for your cooperation . You can have it now .
+Thank you so much . You guys are really responsible .
+Can I help you , sir ?
+I'm here for the backpack you announced several minutes ago .
+OK , take a seat please , sir . First of all , can you show me your ID please ?
+Sure . Here you are .","OK , could you please tell me what your backpack looks like ?",DailyDialog_train_11100,DailyDialog,train,,,13
+EN,EN,"if you can choose , will you marry a foreigner or a Chinese ?
+why ? Did tom pop the question ?
+not yet . But I wonder if I can get my parents ’ consent .
+let me guess , your parents want you to marry a Chinese man , right ?",you are right . It is giving me a real headache . I feel like I ’ m between a rock and a hard place .,DailyDialog_train_2846,DailyDialog,train,,,26
+EN,EN,"Beijing Hotel . May I help you ?
+Yes . I'd like to book a double room with bath .
+For what time , sir ?",I plan to arrive on August fifth and leave on August eighth .,DailyDialog_train_7451,DailyDialog,train,,,13
+EN,EN,"I've heard you're going to America tomorrow . I want to see you off at the airport .
+Oh , thanks a lot .
+What time are you leaving ?
+1 thirty P . m . But I've got to check in at 12 thirty P . m .",What airline and what flight ?,DailyDialog_train_279,DailyDialog,train,,,6
+EN,EN,"Can I see the doctor ?
+Yes , do you have an appointment ?
+No , I don't .
+Well . The doctor doesn't see nobody without an appointment .
+Well , I am spending my vacation here and I have a stomachache and ...
+Oh , I see . Maybe we can fit you in at 3 .
+I ’ d prefer to see him asap . If I have to wait for another 30 mins , I think I will faint from this unbearable pain in my stomach and ...
+Oh , why didn't you say it's an emergency ? Here , fill out this form and take a seat . I'll send you in next.You don't have insurance ?
+No , not for this country .
+How about traveler's insurance ?","No , I didn't think I ’ d need it .",DailyDialog_train_10028,DailyDialog,train,,,11
+EN,EN,Do you take vitamin pills regularly ?,"No , I don't , do you ?",DailyDialog_train_9555,DailyDialog,train,,,8
+EN,EN,"Professor , where's Canada ?
+Canada is north of here .
+Can you show me on the map ?",Sure . Look here . Canada is north of the United States .,DailyDialog_train_1958,DailyDialog,train,,,13
+EN,EN,"Hey , what sort of drinks do you want ? Gatorade or water ?
+Gatorade . It ’ s rich in Vitamin and it gives us energy and vitality .
+Yes , that ’ s the exact thing we need . One for each .
+What should we do , now with Jack out of the game ?
+We should choose from the backups .
+That ’ s right . Spraining the ankle and breaking the leg are the common things during the match .
+That ’ s why we should learn to protect ourselves . Otherwise , the game is not worth the candle .
+That ’ s for sure . During the back court , we should change the position we played .
+Yes , I played shooting guard , I like shooting and you ’ ll play inside , OK ?
+I agree with you . I think we ’ ll play much better than before .","Wow , the cheer-section is coming . The music is so fantastic .",DailyDialog_train_1924,DailyDialog,train,,,13
+EN,EN,"hello ?
+good morning , Nathaniel . This is Leah calling from the International Student Office .
+good morning .
+the reason I'm calling is because Ms . Collins will not be able to call you back until next week .
+oh . I had hoped she would have called me back yesterday .
+she's terribly sorry about that . She had to leave the office suddenly and won't be able to return until next week . She hopes you understand .
+is there someone else I can talk to ?
+she asked me to call you to book an appointment with someone else today . When are you free today ?
+any time after 2 pm today would be good for me .
+Mr . Liu is available at 2:15 today . Will that work for you ?
+I'd prefer to speak with Ms . Fonda .
+I'm afraid she isn't available this afternoon . She has an opening at 11:30 this morning . Will that work for you ?",that will be fine .,DailyDialog_train_10995,DailyDialog,train,,,5
+EN,EN,"Hi , John ! How was your vacation ?
+We went to Malaysia and Thailand .
+That must have been wonderful . Do anything interesting ?
+Well . We went bungee jumping when we were in Malaysia .
+Wow , isn't that dangerous ?
+A little , but the rush was worth it .
+Tell me about it .
+We jumped off a bridge and fell 500 feet before the bungee cord caught us .
+500 feet ! I would never be able to do that .","Yeah , It was scary but exhilarating .",DailyDialog_train_2683,DailyDialog,train,,,8
+EN,EN,"What happened ?
+That ’ s it , my lease is up . I have to move .",What ? Why ? Can ’ t you renew it ?,DailyDialog_train_7911,DailyDialog,train,,,11
+Arabic,MSA,"هل شاهدت فيلم ""فرايدي""؟ إنه فيلم كوميدي أمريكي صدر عام 1995.
+نعم، أتذكره جيداً! كان أول إخراج للمخرج إف غاري غراي.",صحيح، وقد كتبه آيس كيوب ودي جي بوه، وشاركا فيه أيضاً.,train_8646375_7429_MSA,ShawarmaChats,train,train,8646375.0,11
+Arabic,MSA,"هل قرأت عن أندريا بيرلو؟ إنه لاعب ومدرب عظيم.
+نعم، بالتأكيد! أتذكر فوزه بكأس العالم 2006 مع إيطاليا.
+كان يُلقب بالمهندس، وهذا يعكس أسلوب لعبه المميز في وسط الميدان.
+لقد تألق مع ميلان ويوفنتوس، وحقق ألقابًا كثيرة هناك.",صحيح. والآن يدرب في الدوري التركي الممتاز بعد يوفنتوس.,train_62527_1940_MSA,ShawarmaChats,train,train,62527.0,9
+Arabic,MSA,سأشارك في حملة لجمع الملابس والمستلزمات الشتوية للمحتاجين. أريد أن أساهم في تخفيف برودة الشتاء عنهم,إنها مبادرة رائعة! ماذا تأمل أن تحققه من خلال هذا العمل الإنساني؟,AEConvs_132,AEConvs,train,,,12
+Arabic,MSA,"هل تذكر مفهوم طوبولوجيا الشبكة؟
+نعم، هي الهيكلية التي توصل بها عقد وروابط الشبكة.
+صحيح. هل تعرف الفرق بين الطوبولوجيا المادية والمنطقية؟
+المادية تخص الأجهزة والكوابل، والمنطقية لتدفق البيانات فعلياً.
+ممتاز. شبكات LAN مثال واضح لكلا النوعين من الطوبولوجيا.",وهل يمكن أن تتماثل أو تختلف في نفس الشبكة؟,train_1215851_5349_MSA,ShawarmaChats,train,train,1215851.0,9
+Arabic,MSA,"كنت أبحث عن قرص صلب جديد لجهازي. هل فكرت في ذلك؟
+أجل، أفكر بترقية جهازي. هل لاحظت فرقاً كبيراً في الأنواع الحديثة؟
+بالتأكيد، وصلات SATA أسرع بكثير من القديمة IDE.
+أوه، تقصد تلك الكابلات السميكة؟ سمعت أن SATA أفضل في النقل.",صحيح، فهي تستخدم وصلات أقل وأرفع بكثير، وتسمح بالتركيب السريع.,train_495465_3991_MSA,ShawarmaChats,train,train,495465.0,10
+Arabic,MSA,"هل قرأت عن معركة بلاتايا؟ كانت حاسمة جدًا.
+نعم، كانت آخر معركة برية بالغزو الفارسي لليونان.",صحيح! ووقعت قرب مدينة بلاتايا عام 479 ق.م.,train_1194273_4109_MSA,ShawarmaChats,train,train,1194273.0,8
+Arabic,MSA,"سمعت مصطلح ""النكبة"" مؤخرًا، فماذا يعني بالضبط؟
+إنه الاسم الذي يطلقه الفلسطينيون على تهجيرهم عام 1948 وتدمير مجتمعهم.
+نعم، حدث فيها طرد أكثر من 750 ألف فلسطيني من ديارهم وتحويلهم للاجئين.
+وأصبحت رمزًا تأسيسيًا للهوية الفلسطينية، مع كُتب وقصائد لا تحصى عنها.
+بعض الخبراء يرون أنها ليست حدثًا ماضيًا فحسب، بل عملية مستمرة للحفاظ على إسرائيل.",هذا يوضح أنها ليست مجرد تاريخ، بل حاضر ممتد كما وصف الشاعر محمود درويش.,test_1221684_315_MSA,ShawarmaChats,train,test,1221684.0,14
+Arabic,MSA,هل تابعت أخبار كأس آسيا الأخيرة؟,نعم، علمت أنها ستقام في قطر الشهر القادم.,train_3406029_11416_MSA,ShawarmaChats,train,train,3406029.0,8
+Arabic,MSA,"هل سمعت عن لونا 1؟ إنها مركبة فضائية سوفيتية قديمة ومهمة.
+لا، لم أسمع بها من قبل. ما الذي يميزها أو يجعلها مهمة؟
+إنها أول مركبة فضائية تصل إلى محيط قمر الأرض، وتُعرف أيضًا باسم ميتشتا.
+ميتشتا؟ ما معنى هذا الاسم؟ وهل حققت كل أهدافها؟
+تعني 'الحلم' بالروسية. ورغم خطأ في التحكم، أصبحت أول جسم يدور حول الشمس.",هذا رائع! إذن هي أول مركبة فضائية توضع في مدار حول الشمس.,train_2648307_1326_MSA,ShawarmaChats,train,train,2648307.0,12
+Arabic,MSA,"هل تعلم أن جنوب إفريقيا من أكثر الدول تنوعًا سكانيًا وثقافيًا؟
+أعلم! لديها أكبر تجمع سكاني هندي خارج آسيا، ومجتمع ملون كبير.
+وهذا يفسر تنوع اللغات الرسمية لديها، اثنتا عشرة لغة رسمية!
+صحيح! الإنجليزية والأفريكانية شائعتان، وتطورت الأفريكانية من الهولندية.",تاريخها مليء بالصراع العرقي، خصوصًا الفصل العنصري.,train_9072_5240_MSA,ShawarmaChats,train,train,9072.0,7
+Arabic,MSA,"هل سمعت عن إعصار آيرين؟
+نعم، يبدو خطيراً جداً. لقد ألحق أضراراً بالكاريبي.",بالفعل، ويهدد الآن الساحل الشرقي للولايات المتحدة وكندا.,train_1117396_10092_MSA,ShawarmaChats,train,train,1117396.0,8
+Arabic,MSA,"هل تعلم أن هناك نوعين من بيرة بدويايزر؟
+حقاً؟ ظننتها أمريكية فقط من سانت لويس.
+نعم، واحدة أمريكية والأخرى تشيكية. وهناك نزاعات حول الاسم بينهما.
+هذا غريب. وهل تُباع بنفس الاسم في كل الدول؟
+لا، أحياناً تستخدم أنهايزر بوش ماركة باد لبيرة.",إذن هي قصة معقدة لعلامة تجارية عالمية!,train_8676297_934_MSA,ShawarmaChats,train,train,8676297.0,7
+Arabic,MSA,"هل لاحظتَ تراجع مبيعات فيكتوريا سيكريت مؤخرًا؟
+بالتأكيد. بدأت حصتهم السوقية تنخفض منذ 2016 بسبب الملابس المريحة.
+نعم، وألغوا كتالوجهم الشهير في ذلك العام أيضاً، أليس كذلك؟",صحيح. وأغلقوا 250 متجراً في 2020 بسبب جائحة كوفيد-19 أيضاً.,train_1509956_6714_MSA,ShawarmaChats,train,train,1509956.0,10
+Arabic,MSA,"هل تعلم أن أمستردام هي العاصمة الدستورية لهولندا؟
+نعم، ولكنها ليست مقر الحكومة، أليس كذلك؟
+صحيح! والأدهش أنها بدأت كقرية صيد صغيرة.",هذا مثير! أصبحت الآن مركزًا ماليًا وثقافيًا كبيرًا.,train_9228_21129_MSA,ShawarmaChats,train,train,9228.0,8
+Arabic,MSA,"شاهدتُ فيلماً هندياً درامياً رائعاً مؤخراً.
+حسناً، ما اسمه؟ وهل أعجبك؟",إنه 'أرجون ريدي'، قصة جراح كحولي.,test_8160376_566_MSA,ShawarmaChats,train,test,8160376.0,6
+Arabic,MSA,"هل تعلم أن فالنتينو روسي من أنجح سائقي الدراجات على مستوى العالم؟
+نعم، وقد فاز ببطولة العالم للموتو جي بي سبع مرات، إنجاز مذهل!",بالإضافة لكونه الأغلى دخلاً، يقدر بحوالي 30 مليون دولار سنوياً.,train_80214_11235_MSA,ShawarmaChats,train,train,80214.0,10
+Arabic,MSA,"سمعت أن الطاقة النووية تُستخدم لإنتاج الكهرباء. كيف يحدث ذلك؟
+نعم، يتم ذلك عبر الانشطار النووي لنواة الذرة الثقيلة.
+وهل ينتج عنه طاقة كبيرة؟ وأي العناصر تستخدم؟",ينتج كميات ضخمة من الطاقة. يستخدم اليورانيوم-235 أساساً.,train_38468_21596_MSA,ShawarmaChats,train,train,38468.0,8
+Arabic,MSA,هل تتذكر فرقة فان هالين؟ كانت مشهورة جداً.,طبعاً! كانت تعيد موسيقى الروك للصدارة. وعروضهم الحية مذهلة.,train_9118436_3913_MSA,ShawarmaChats,train,train,9118436.0,9
+Arabic,MSA,"هل شاهدت فيلم ""قطار سريع"" الجديد؟ سمعت أنه فيلم أكشن كوميدي.
+نعم، سمعت عنه كثيرًا. هل هو الفيلم الذي أُصدر عام 2022؟
+بالضبط. من بطولة براد بيت وجوي كينج، وديفيد ليتش هو المخرج.",آه، رأيت إعلاناته. قيل إنه مقتبس من رواية.,train_8383127_14883_MSA,ShawarmaChats,train,train,8383127.0,8
+Arabic,MSA,"قرأت شيئًا مثيرًا للاهتمام عن اقتصاد رومانيا مؤخرًا.
+حقًا؟ ما الذي أثار اهتمامك تحديدًا؟
+نموه سريع جدًا، وكان من أعلى المعدلات في الاتحاد الأوروبي لسنوات.",هذا مثير للإعجاب! هل هناك قطاعات معينة تبرز هناك؟,train_2776871_2179_MSA,ShawarmaChats,train,train,2776871.0,9
+Arabic,MSA,"هل تعلم عن لمعان نواة المجرات النشطة؟ إنها مدهشة للغاية!
+أوه حقًا؟ وماذا يميزها لتكون مدهشة هكذا؟
+هي منطقة في مركز المجرات، تصدر ضوءًا قويًا جدًا عبر الطيف الكهرومغناطيسي.
+سبحان الله! وما سر هذا اللمعان فوق العادة؟
+يعتقد أنه بسبب انضغاط المادة حول ثقب أسود فائق الضخامة.",إذًا هي الأشد سطوعًا في الكون وتساعد برؤية البعيد! هذا رائع!,train_768217_5663_MSA,ShawarmaChats,train,train,768217.0,11
+Arabic,MSA,"هل سمعت عن شركة ماجنا الدولية؟ إنها كندية وتعمل بتكنولوجيا التنقل.
+نعم، أظنها كبيرة جداً. ما مدى حجمها أو أهميتها؟
+إنها أكبر مصنع لقطع غيار السيارات في أمريكا الشمالية.",مدهش! وهل تزود شركات سيارات مشهورة بمنتجاتها؟,train_7691571_4706_MSA,ShawarmaChats,train,train,7691571.0,7
+Arabic,MSA,هل سمعت عن غزو صقلية؟,نعم، تلك المعركة المهمة بالحرب العالمية الثانية؟,train_609854_8172_MSA,ShawarmaChats,train,train,609854.0,7
+Arabic,MSA,"أشعر بتعب شديد هذه الأيام، وبشرتي جافة جداً.
+ربما تحتاج للاهتمام بفيتامين معين، مثل فيتامين (هـ).
+فيتامين (هـ)؟ هل له علاقة بالتركيز أيضاً؟
+نعم، نقصه قد يسبب قلة التركيز والتعب وجفاف البشرة.",وأين يمكن أن نجده؟ هل يتواجد في الزيوت؟,train_801684_8491_MSA,ShawarmaChats,train,train,801684.0,8
+Arabic,MSA,"إنني متعبة من تنظيف المنزل، ومتعبة من إهمال وفوضى أخوتي
+لا بأس عليك
+برأيك كيف أعالج هذا الموضوع مع أخوتي؟",يمكنك معالجة ذلك بعمل ادوار . او اتباع اسلوب مناسب مع اخوتك يناسب اعمارهم مثل تعليمهم طرق التنظيم والترتيب,AEConvs_615,AEConvs,train,,,19
+Arabic,MSA,"البنية التحتية أساسية لتشغيل المجتمع والمشاريع، أليس كذلك؟
+بالتأكيد، إنها مجموعة عناصر مترابطة تدعم الهيكل الكلي للتطوير.
+وهي تشمل كل ما نستخدمه يوميًا: كـ الطرق والجسور وشبكات المياه.
+نعم، وتسهل إنتاج البضائع وتوزيعها، وتشمل حتى المدارس والمستشفيات.
+هي تلعب دورًا حيويًا، فوجودها الجيد يسهل دوران العملية الاجتماعية.",لذا، هي مصطلح هام للحكم على مدى تنمية أي دولة أو منطقة.,train_17825_388_MSA,ShawarmaChats,train,train,17825.0,12
+Arabic,MSA,هل سمعت عن جيل دولوز؟ إنه فيلسوف فرنسي شهير.,نعم، أعرفه. كتب في الفلسفة والأدب والفنون حتى وفاته عام 1995.,train_339395_21800_MSA,ShawarmaChats,train,train,339395.0,11
+Arabic,MSA,"يبدو أن الفساد ظاهرة عالمية منتشرة في كل مكان تقريبًا.
+نعم، البنك الدولي يعرّفه كخيانة أمانة من أصحاب السلطة لمكاسب غير مشروعة.
+إنه استخدام سيئ للسلطة، ويمكن أن يشمل الرشوة والاختلاس.",بالفعل، ولذلك تخصص الدول موارد لمكافحته وردعه.,train_389807_8583_MSA,ShawarmaChats,train,train,389807.0,7
+Arabic,MSA,هل سمعت عن برنامج ألفازيرو من شركة ديب مايند؟,نعم، هل هو ذلك البرنامج الذي يتقن ألعاب الشطرنج والشوغي وغو؟,train_7958949_2900_MSA,ShawarmaChats,train,train,7958949.0,11
+Arabic,MSA,"هل قرأت عن مفهوم الشعبة في علم الأحياء؟ يبدو مثيراً للاهتمام.
+نعم، إنها مرتبة تصنيفية أدنى من المملكة وأعلى من الطائفة، أليس كذلك؟
+بالضبط! والأهم أن التصنيف يعتمد على الهيئة الداخلية للكائن، وليس شكله الخارجي.
+هذا مدهش. هل تعلم أن علم النبات كان يستخدم مصطلح ""قسم"" بدلاً منها؟
+صحيح، حتى تم قبول ""شعبة"" في المؤتمر الدولي للنبات عام 1993.",وهل لاحظت أن المملكة الحيوانية تحتوي على 35 شعبة بينما النباتية 12 فقط؟,train_358725_6443_MSA,ShawarmaChats,train,train,358725.0,13
+Arabic,MSA,"هل سمعت عن مدينة إنديانابوليس؟
+نعم، أظنها عاصمة ولاية إنديانا الأمريكية.
+صحيح، وهي مركز اقتصادي وثقافي كبير.",تبدو مدينة مهمة. هل هي كبيرة جدًا؟,train_48358_1728_MSA,ShawarmaChats,train,train,48358.0,7
+Arabic,MSA,"النسيان يهلكني،أغلب الأحيان أنسى قفل الباب بعد ذهابي للعمل
+هذا مؤسف حقا، هل حدث معك هذا مؤخرا أو أنه أمر قديم؟
+نعم سيء للغاية،ماذا تقترح علي للتخلص من هذه المشكلة
+أعتقد لو قمت بكتابة ملاحظة على الباب بالخط العريض لكي تنتبه لها دائما ،أو تجعل شخص آخر يقوم بتنبيهك دائما لكي لا تنسى.
+نعم كلامك صحيح أعتقد أنها ستجدي نفعا هل سبق لك وأن عانيت من هذه المشكلة؟",نعم ، كثيرا ما حدث معي مواقف مشابهة لذلك بسبب ضغط العمل ، وحل آخر قمت به بأن وضعت منبها على الهاتف لكي أتذكر القيام ببعض المهام الضرورية.,AEConvs_3714,AEConvs,train,,,28
+Arabic,MSA,"هل قرأت عن محمد طلعت باشا؟ كان شخصية مهمة.
+نعم، هو أحد القادة البارزين في الدولة العثمانية ومؤسس الاتحاد والترقي.
+قام بدور هام في ثورة تركيا الفتاة وكان صانع سياسة رئيسي.
+شغل منصب وزير الداخلية، وأسس سلطة مع أنور وجمال باشا.
+وفي عام 1917 شغل منصب الصدر الأعظم.",ثم هرب إلى خارج البلاد وقُتل في برلين لاحقًا.,train_956645_15477_MSA,ShawarmaChats,train,train,956645.0,9
+Arabic,MSA,سافرت منذ شهر إلى مصر، وكانت من أجمل سفراتي في الحقيقة.,أحسنت الاختيار، فمصر بلد الأهرامات والخير.,AEConvs_426,AEConvs,train,,,6
+Arabic,MSA,"كنت أقطف ثمار البرتقال مع جدي في الحقل، وقد تسلقت الشجرة حتى أستطيع الوصول إلى حبات البرتقال العالية، ولكن للأسف سقطت عن الشجرة قبل أن أقطف ثمرة واحدة.
+يؤسفني ما حدث معك، إن شاء الله لم يحصل لك أي مكروه؟
+الحمد لله، لم يحصل لي أي شيء خطير، فقد قدمي التي سقطت عليها تؤلمني قليلا.",عافاك الله وحماك، والحمد لله على سلامتك، تناول من برتقال حقل جدك وستشفى بالتأكيد.,AEConvs_459,AEConvs,train,,,14
+Arabic,MSA,"هل تعلم أن جنس الخيل يشمل الحمير وحمر الزرد أيضًا؟
+حقًا؟ ظننتُ أنه الخيل فقط. لكنها منتشرة جدًا الآن.
+نعم، هذا بسبب استئناسها ومساعدتها البشر في أعمالهم وتنقلهم.
+وهل توجد أنواع برية منها في كل مكان هكذا؟",لا، الأنواع البرية الحقيقية موجودة فقط في آسيا وإفريقيا حاليًا.,train_641192_6858_MSA,ShawarmaChats,train,train,641192.0,10
+Arabic,MSA,هل تعرف شيئًا عن أمبيدكار؟ قرأت عنه مؤخرًا.,نعم، أعرفه كقانوني وسياسي هندي مهم ومصلح اجتماعي.,train_5196396_10969_MSA,ShawarmaChats,train,train,5196396.0,8
+Arabic,MSA,هل سمعت عن مدينة بُزنان في بولندا؟,نعم، إنها تقع في غرب ووسط بولندا، وعاصمة منطقة بولندا الكبرى الإدارية.,train_681014_9977_MSA,ShawarmaChats,train,train,681014.0,12
+Arabic,MSA,فرحتي لا تسعني اليوم .,الحمدلله أتمنى لك دوام الأفراح والمسرات. هل يمكنك مشاركتني فرحتك؟,AEConvs_3037,AEConvs,train,,,10
+Arabic,MSA,"هل سمعت عن قضية ليندي إنغلاند وسجن أبو غريب؟
+نعم، قرأت عنها قليلًا. كانت جندية احتياط أمريكية، أليس كذلك؟
+بالفعل. أدينت بتهم إساءة معاملة الأسرى والتعذيب في أبو غريب عام 2005.
+وماذا كان الحكم عليها؟ أتذكر شيئًا عن سجن طويل.",حكم عليها بـ11 سنة، لكن أُطلق سراحها بعد ثلاث سنوات فقط بسبب حملها.,train_496129_10016_MSA,ShawarmaChats,train,train,496129.0,13
+Arabic,MSA,"هل تعلم أن الروح القدس هو الأقنوم الثالث من الثالوث الإلهي؟
+نعم، وكل أقنوم بحد ذاته هو الله، كالآب والابن.",وقد ذكر أن ولادة يسوع كانت بحلول الروح القدس على مريم.,train_4384450_2088_MSA,ShawarmaChats,train,train,4384450.0,11
+Arabic,MSA,"هل قرأت شيئًا عن الأهداب؟ عضية مثيرة للاهتمام.
+نعم، إنها نتوءات نحيفة تنطلق من جسم الخلية الأكبر، أليس كذلك؟
+صحيح. وهناك أهداب متحركة وأخرى غير متحركة، وهذا مهم لوظيفتها.
+الأهداب الأولية تعمل كعضيات حسية، مثل هوائي خلوي لمعظم الخلايا.
+لكن الخلايا العصبية الشمية استثناء، فلديها أهداب متعددة وغير متحركة.",وتتشابه هيكليًا مع الأسواط المتحركة، رغم اختلاف وظائفها أحيانًا.,train_1152359_8588_MSA,ShawarmaChats,train,train,1152359.0,9
+Arabic,MSA,"هل تعلم أن لاهاي مدينة مهمة جداً في هولندا؟
+نعم، لكن أليست أمستردام هي العاصمة الرسمية؟
+صحيح، لكن لاهاي هي مقر الحكومة وإقامة الملك وولي العهد.",هذا مثير للاهتمام! وماذا عن دورها الدولي؟,train_40924_2757_MSA,ShawarmaChats,train,train,40924.0,7
+Arabic,MSA,هل تعلم أن بورصة طوكيو هي من أكبر الأسواق المالية عالمياً؟,نعم، تأسست عام 1878، وتأتي في المرتبة الثانية بعد بورصة نيويورك.,train_138374_8946_MSA,ShawarmaChats,train,train,138374.0,11
+Arabic,MSA,هل تعلم أن الصرع اضطراب عصبي تسببه إشارات كهربائية مضطربة في المخ؟,نعم، وتتميز بنوبات متكررة، قد تكون قصيرة أو تشنجات شديدة.,train_21716_7358_MSA,ShawarmaChats,train,train,21716.0,10
+Arabic,MSA,"هل تعلم أن صيد الحيتان له تاريخ طويل جداً؟
+نعم، كان يُستخدم للحوم والزيوت التي تُضيء بها القناديل قديماً.
+بالضبط، ثم تحول إلى صناعة ضخمة وتنافسية جداً في القرنين الثامن عشر والتاسع عشر.",ومع تقدم التقنيات، ازداد الصيد بشكل كبير جداً لدرجة تفوق المخزون.,train_826416_3524_MSA,ShawarmaChats,train,train,826416.0,11
+Arabic,MSA,"هل تعرف شيئاً عن منطقة لاتيوم؟
+نعم، هي المنطقة التي أُنشئت فيها روما عاصمة الإمبراطورية الرومانية.",صحيح. هل كانت كبيرة منذ البداية؟,train_896497_11466_MSA,ShawarmaChats,train,train,896497.0,6
+Arabic,MSA,سمعت عن عازف كمنجة مشهور مؤخراً، حقاً مذهل.,هل تقصد يويو ما؟ إنه حقاً من أشهر العازفين عالمياً في مجاله.,train_606853_2468_MSA,ShawarmaChats,train,train,606853.0,12
+Arabic,MSA,"توفيت جدتي مساء الأمس، أشعر بالأسى ولا أدري ما أفعل
+إنا لله وإنا إليه راجعون. إنه حال الناس جميعا، أسأل الله أن يرحمها ويلهمكم الصبر
+لم أقم بزيارتها منذ أشهر، والذنب يلتهمني الآن ولا أدري ما أفعل",أقدر مشاعرك، يمكنك أن تعوض ذلك حتى بعد وفاتها,AEConvs_3443,AEConvs,train,,,9
+Arabic,MSA,"هل شاهدت مسلسل سواد اليتم؟ إنه مسلسل خيال علمي كندي.
+لم أشاهده بعد. عن ماذا يدور تحديداً؟
+يحكي قصة مستنسخين متطابقين، ويركز على سارة مانينغ.
+مثير للاهتمام! ومن هي بطلة المسلسل الرئيسية؟",بطولته الممثلة تاتيانا ماسلاني. يثير قضايا الهوية والاستنساخ.,train_4130871_1155_MSA,ShawarmaChats,train,train,4130871.0,8
+Arabic,MSA,"سمعت عن فيروس ماربورغ مؤخراً.
+نعم، إنه فيروس خطير جداً ويسبب حمى نزفية.
+وماذا عن أعراضه أو طرق انتقاله؟",يمكن أن ينتقل عبر سوائل الجسم، وأعراضه تشبه الإيبولا.,train_1566861_8993_MSA,ShawarmaChats,train,train,1566861.0,9
+Arabic,MSA,هل اطلعت على نموذج المراقب البرمجي؟,نعم، إنه يدير قائمة من الكائنات المسماة مراقبين.,train_2243040_1125_MSA,ShawarmaChats,train,train,2243040.0,8
+Arabic,MSA,"هل سمعتَ عن القريةِ العالميةِ في دبي؟
+نعم، سمعتُ عنها. ما الذي يُميّزها بالضبط؟
+إنها تجمع ثقافات 90 دولة! وتعد أكبر مشروع سياحي وترفيهي بالمنطقة.
+مثير للإعجاب حقاً! وهل تستضيف فعاليات أو فنانين معروفين؟",بالتأكيد! قدم فنانون مثل إليسا وشاه روخ خان عروضاً هناك.,train_8051065_9906_MSA,ShawarmaChats,train,train,8051065.0,10
+Arabic,MSA,"هل تفكر في دراسة الدكتوراه هذه الأيام؟
+نعم، إنها أعلى شهادة تخصص في مجال ما.",سمعت أنها تستلزم وقتاً طويلاً، أليس كذلك؟,train_7092_11034_MSA,ShawarmaChats,train,train,7092.0,7
+Arabic,MSA,"إبني لديه إدمان العصر أي إدمان التكنولوجيا. لا أعرف ما أفعل أو كيف أتصرف.
+إنه في عمر المراهقة أليس كذلك ؟ هذا طبيعي فقط حاول أن تكون عقلانيا وحنونا معه من أجل إقناعه.
+حاولت ذلك لكنه منغلق على نفسه كثيرا أشعر بأن لا حل سيساعد.",لا تيأس حاول أن تجد نشاطا مشتركا تتشاركا به مما قد يوطد علاقاتكما ويخرجه من عزلته الالكترونية.,AEConvs_3407,AEConvs,train,,,17
+Arabic,MSA,"هل سمعت عن تشارلز نغ، ذلك القاتل المتسلسل؟
+نعم، أين كان يعمل بالضبط؟ وما أصله؟",هو من هونغ كونغ وعمل في أمريكا بين عامي 1984 و1985.,train_6578458_8340_MSA,ShawarmaChats,train,train,6578458.0,11
+Arabic,MSA,هل تذكر فيليبي ماسا، سائق الفورمولا 1 البرازيلي؟,بالتأكيد، كان سائقاً مميزاً لسكوديريا فيراري.,train_206165_14632_MSA,ShawarmaChats,train,train,206165.0,6
+Arabic,MSA,"هل سمعت عن مفهوم الشكوكية الفلسفية مؤخرًا؟
+أظنها تعني الشك أو الارتياب بخصوص بعض المعتقدات.
+نعم، يمكن أن تتجه نحو الدين أو المعرفة أو حتى السياسة.
+أعرف الشكوكية الدينية، الشك في المبادئ الأساسية.
+وهناك الشكوكية العلمية التي تختبر المعتقدات بمنهج علمي.",يبدو أنها طرق مختلفة للنظر في اليقين والمعرفة.,train_303983_7908_MSA,ShawarmaChats,train,train,303983.0,8
+Arabic,MSA,"هل تعلم أن كلمة سم تختلف عن ذيفان وزعاف؟
+ألم يخطر ببالي! ما هو الفرق إذن بينها؟
+الذيفانات تنتجها الكائنات الحية، بينما الزعافات تحقن بلدغة أو لسعة.
+فهمت! فالفرق يكون بطريقة توصيله داخل الجسم.
+بالضبط. وتُستخدم السموم لأسباب أخرى في الصناعة والزراعة.",مثل مبيدات الحشرات، ولقد تسببت في وفيات عديدة عالمياً للأسف.,train_3072652_11404_MSA,ShawarmaChats,train,train,3072652.0,10
+Arabic,MSA,"هل تعرف سارة برايتمان، المغنية الإنجليزية؟
+بالطبع! بدأت مسيرتها بالرقص ثم تألقت عالمياً.
+نعم، خاصة بعد 'شبح الأوبرا' عام 1986.
+وصحيح أنها غنت بلغات عديدة مثل الإسبانية والفرنسية.
+وأدت مع فنانين كبار، مثل أندريا بوتشللي وكاظم الساهر.",إنها حقًا صوت سوبرانو فريد من نوعه ومكرمة عالمياً.,train_194463_4684_MSA,ShawarmaChats,train,train,194463.0,9
+Arabic,MSA,"هل قرأت عن فيشفكرما، إله الحرفيين والمعماريين في الهندوسية؟
+نعم، قرأت عنه. هل هو الذي يعمل تحت يد الديفات؟
+بالضبط! اسمه يعني حرفيًا صانع كل شيء، وهو لقب يليق به.",والمثير أنه بنى مدنًا شهيرة مثل لانكا ودفاراكا.,train_9271337_19623_MSA,ShawarmaChats,train,train,9271337.0,8
+Arabic,MSA,"هل تعلم أن المورمون مجموعة دينية وثقافية؟
+نعم، بدأت على يد جوزيف سميث في القرن التاسع عشر.",وهم يعتبرون أنفسهم جزءاً من الديانة المسيحية.,train_196672_4483_MSA,ShawarmaChats,train,train,196672.0,7
+Arabic,MSA,"هل تعلم أن أجسامنا تحتوي على غدد لعابية مهمة تفرز اللعاب؟
+أجل، هذا مثير. وماذا تعرف عنها تحديداً؟ هل هي أنواع متعددة؟",بالطبع، أكبرها الغدتان النكفيتان، تقعان قرب الفك الأسفل أمام الأذن.,train_138333_18171_MSA,ShawarmaChats,train,train,138333.0,10
+Arabic,MSA,"هل تعلم أن براغ هي عاصمة جمهورية التشيك وأكبر مدنها؟
+نعم، أعرف! وهي مدينة جميلة لم تدمر بالحرب العالمية الثانية.","صحيح! ويطلق عليها ""المدينة الذهبية"" و""أم المدن"" لكثرة أبراجها.",train_9274_1873_MSA,ShawarmaChats,train,train,9274.0,9
+Arabic,MSA,هل تعلم أن جوهانسبرغ استضافت افتتاح ونهائي كأس العالم؟,حقاً؟ نعم، أذكر ذلك! كانت مباريات مهمة جداً على ملعب كوكا-كولا بارك.,train_721517_1008_MSA,ShawarmaChats,train,train,721517.0,12
+Arabic,MSA,"هل تعلم أن الملاقف كانت حلاً طبيعياً لمشكلة المناخ الحار في الماضي؟
+نعم، سمعت عنها. إنها أبراج متصلة بالمباني وتستخدم للتبريد بشكل فعال.
+صحيح. كانت تستخدم على نطاق واسع في المساجد والمشافي وحتى البيوت.
+كيف تعمل بالضبط لسحب الهواء البارد إلى داخل الحجرات؟",تسحب الهواء البارد من الأسفل، وحركة الهواء الخارجية بالقمة تطرد الحار.,train_193888_384_MSA,ShawarmaChats,train,train,193888.0,11
+Arabic,MSA,"هل تعلم أن اللغة البرتغالية من اللغات الرئيسية عالميًا؟
+حقًا؟ كنت أظن أنها محصورة في البرازيل فقط.
+لا، إنها رسمية في تسع دول وأكثر من 200 مليون متحدث أصلي.",هذا مثير للإعجاب! انتشرت كثيرًا في حقبة الاستعمار، صحيح؟,train_18316_748_MSA,ShawarmaChats,train,train,18316.0,9
+Arabic,MSA,"هل سمعت عن مدينة فرميزة الألمانية؟ هي مدينة وميناء نهري.
+نعم، أعرف أنها تقع على الضفة الغربية لنهر رين.",صحيح، وبها كاتدرائية فاخرة تعد مثالاً للهندسة الرومانسية.,train_316617_19401_MSA,ShawarmaChats,train,train,316617.0,8
+Arabic,MSA,"أنهيت قراءة مقال شيق عن نظرية التحديث.
+أوه، وماذا تقول بالضبط هذه النظرية؟
+توضح كيف تتطور المجتمعات باتباع نماذج الدول المتقدمة.
+هل تعني الانتقال من مجتمع تقليدي إلى مجتمع حديث؟
+نعم، هي مستوحاة من أفكار ماكس فيبر بالأساس.",فهمت. سمعت أنها كانت سائدة لكنها لا تزال مثيرة للجدل.,train_1085770_2666_MSA,ShawarmaChats,train,train,1085770.0,10
+Arabic,MSA,"هل سمعت عن مشروع أزوريان السري للغاية؟
+أهو الذي كان يهدف لانتشال غواصة سوفييتية؟",نعم، غواصة كيه-129 من قاع المحيط الهادئ.,train_6635977_8546_MSA,ShawarmaChats,train,train,6635977.0,7
+Arabic,MSA,"هل تعلم أن مازيراتي شركة سيارات إيطالية متخصصة؟
+نعم، إنها تنتج سيارات السباق والسيارات الرياضية الفاخرة.",وتأسست في بولونيا عام 1914، ومقرها الآن في مودينا.,train_545776_6111_MSA,ShawarmaChats,train,train,545776.0,9
+Arabic,MSA,"عندما أتذكر أيامنا قبل أن نعمل معا، أفكر كيف أنه من الأفضل لو لم أكن أنا وصديقي في نفس القسم، حيث أني اكتشفت أنه سريع الغضب ويريد فرض رأيه في كل صغيرة وكبيرة
+هذا مفاجىء. أتعني أن هذه الصفات ظهرت فيه مؤخرا فقط بعض انضمامه للعمل بقسمكم؟
+هذا ما يظهر لي، أو ربما كان هذا طبعه لكني لم أكن أعرفه جيدا من قبل. أشعر بالتوتر والإنزعاج كلما أذهب للعمل معه",أمر مؤسف. منذ متى وهو يعمل معكم؟,AEConvs_3732,AEConvs,train,,,7
+Arabic,MSA,"قرأت شيئًا مثيرًا للاهتمام اليوم عن مادة كيميائية.
+حقًا؟ وماذا كان الموضوع؟",عن السارين، إنه سائل بلا لون ولا رائحة عندما يكون نقيًا.,test_78411_14_MSA,ShawarmaChats,train,test,78411.0,11
+Arabic,MSA,"هل سمعت عن أورسن ويلز؟ كان فنانًا شاملًا ومخرجًا بارزًا.
+نعم، بالطبع! عرفت أنه عمل في السينما والمسرح والراديو.
+اشتهر بتمثيليته الإذاعية لحرب العوالم التي أثارت هلع الناس.
+آه، نعم! بسبب إذاعتها بأسلوب التقرير الإخباري، صحيح؟
+بالضبط، وأفلامه مثل المواطن كين تُعد من أهم الأفلام تاريخيًا.",إنه حقًا أحد أهم فناني الدراما في القرن العشرين، تحفة فنية.,test_791740_550_MSA,ShawarmaChats,train,test,791740.0,11
+Arabic,MSA,هل قرأت عن الممثلة إيمي لو آدمز؟ ممثلة أمريكية شهيرة.,نعم، أعرفها! هي معروفة بأدوارها الكوميدية والدرامية المتنوعة.,train_259346_11970_MSA,ShawarmaChats,train,train,259346.0,8
+Arabic,MSA,"هل شاهدت فيلم ديزني ""الأميرة والضفدع""؟
+نعم، إنه فيلم رسوم متحركة جميل من إنتاج والت ديزني صدر عام 2009.
+المميز أنه عودة للرسوم المتحركة التقليدية بعد فيلم منزل على الطريق.",صحيح، وهو من إخراج رون كليمنتس وجون موسكر أيضاً.,test_747760_192_MSA,ShawarmaChats,train,test,747760.0,9
+Arabic,MSA,"سمعت أن الإدارة مهمة جدًا لنجاح أي عمل.
+صحيح، إنها عملية تحقيق الأهداف باستخدام الموارد المتاحة.
+وماذا تتضمن هذه العملية بالضبط؟",تشمل التخطيط والتنظيم والتنسيق والرقابة لتحقيق أفضل النتائج.,test_17486_224_MSA,ShawarmaChats,train,test,17486.0,8
+Arabic,MSA,"هل تعلم أن مجلس الشيوخ هو الغرفة العليا في الكونغرس الأمريكي؟
+أعرف ذلك. أين يقع مقرهم تحديداً في واشنطن؟
+مقرهم في الجناح الشمالي لمبنى الكابيتول بالعاصمة.
+وكم عدد الأعضاء في مجلس الشيوخ حالياً؟",يوجد 100 عضو، يمثل كل ولاية عضوان لفترة ست سنوات.,train_119970_10910_MSA,ShawarmaChats,train,train,119970.0,10
+Arabic,MSA,"هل تعلم أن تويوتا كورولا سيارة ذات تاريخ طويل جدًا؟
+نعم، سمعت أنها من أقدم الطرازات ولها شهرة عالمية كبيرة.",صحيح، وهي الأولى عالمياً في المبيعات منذ 1997 وحتى الآن.,train_296727_5128_MSA,ShawarmaChats,train,train,296727.0,10
+Arabic,MSA,قرأت شيئًا مثيرًا عن مدينة سانتا فيه مؤخرًا.,أوه، سانتا فيه، هل تقصد عاصمة نيومكسيكو؟,train_161686_4189_MSA,ShawarmaChats,train,train,161686.0,7
+Arabic,MSA,"هل قرأت شيئًا عن إدموند بيرك مؤخرًا؟
+نعم، هو مفكر سياسي أيرلندي، من رواد الفكر المحافظ الحديث.",صحيح، وتأمّلاته حول الثورة الفرنسية كانت مثيرة للاهتمام.,test_272180_116_MSA,ShawarmaChats,train,test,272180.0,8
+Arabic,MSA,"هل سمعت عن جينا رايموندو؟ إنها سياسية أمريكية بارزة.
+نعم، أعرفها. أصبحت حاكمة رود آيلاند في عام 2015، أليس كذلك؟
+بالضبط، وهي أول امرأة تشغل منصب الحاكم هناك. إنجاز عظيم.",هذا مثير للإعجاب! وقبل ذلك كانت أمينًا عامًا للخزانة أيضًا.,train_7247209_14290_MSA,ShawarmaChats,train,train,7247209.0,10
+Arabic,MSA,"هل تعلم أن أغنية حقول الفراولة للأبد كانت رائدة لجمهور البوب المعاصر؟
+بالتأكيد، كانت خروجًا عن المعتاد في أغاني البيتلز السابقة.
+وقد استغرق تسجيلها 45 ساعة في الاستوديو على مدار خمسة أسابيع.
+نعم، وجمعوا نسختين مختلفتين تمامًا في التسجيل النهائي.",لا عجب أن لينون اعتبرها أفضل أعماله مع فريق البيتلز.,train_8351574_4502_MSA,ShawarmaChats,train,train,8351574.0,10
+Arabic,MSA,"هل سمعت عن ميكو بيليد؟
+نعم، إنه الإسرائيلي الذي يدين الحكم العنصري.
+رغم أن والده كان جنرالاً وبطلاً قومياً.
+صحيح، ويصف الجيش بمنظمة إرهابية كبرى.
+لقد جاهر بهذه الآراء في لقاءات بالولايات المتحدة.",كما أصدر كتاباً وله موقع ينشر أفكار السلام.,train_1488555_21642_MSA,ShawarmaChats,train,train,1488555.0,8
+Arabic,MSA,هل سمعت عن المغنية الفرنسية أليزي؟ مسيرتها مثيرة للاهتمام.,بالتأكيد! اكتشفتها ميلين فارمر في برنامج للمواهب عام 1999.,train_717244_494_MSA,ShawarmaChats,train,train,717244.0,9
+Arabic,MSA,"هل سمعت عن بركان أوخوس ديل سالادو؟ إنه مذهل حقًا.
+لا، لم أسمع. ما المميز فيه؟ يبدو الاسم غريبًا.
+إنه أعلى بركان نشط في العالم، ويقع في جبال الأنديز.
+أعلى بركان نشط؟ هذا أمر رائع! وكم يبلغ ارتفاعه تقريباً؟","ارتفاعه 6,893 مترًا، وبه بحيرة بركانية دائمة على ارتفاع كبير جدًا.",train_2949283_7073_MSA,ShawarmaChats,train,train,2949283.0,11
+Arabic,MSA,"هل سمعت عن موقع ""فورتشان""؟ إنه غريب حقًا.
+فورتشان؟ ماذا عنه؟
+هو لوحة صور إنجليزية، والمستخدمون ينشرون فيه بشكل مجهول.",وهل له محتوى معين؟,train_630461_7587_MSA,ShawarmaChats,train,train,630461.0,4
+Arabic,MSA,"أتفكر في اعتماد أسلوب العمارة الحديثة لمشروعنا؟
+بالتأكيد، تبسيط الأشكال ونبذ الزخرفة من سماتها المميزة.
+أجل، اشتهرت بها كثير من معماريي القرن العشرين المعروفين.
+صحيح، رغم أن عدد مبانيها كان قليلاً في بدايات القرن.",لكنها هيمنت على طراز المؤسسات والشركات لثلاثة عقود لاحقاً.,train_454810_8930_MSA,ShawarmaChats,train,train,454810.0,9
+Arabic,MSA,ما رأيك في حرب المحيط الهادئ؟ قرأت عنها مؤخرًا.,إنها جزء واسع من الحرب العالمية الثانية، أليس كذلك؟,train_905693_24219_MSA,ShawarmaChats,train,train,905693.0,9
+Arabic,MSA,"هل تعلم أن بعض المواد حولنا قد تساهم في حدوث السرطان؟
+أوه، هذا مثير للقلق! هل تقصد مواد معينة معروفة؟
+نعم، مثل الأشعة والتدخين، وحتى بعض الفيروسات يمكن أن تفعل ذلك.
+هذا صحيح. قرأت أن تأثيرها ليس بالضرورة فوريًا، أليس كذلك؟",بالضبط. قد يكون تأثيرها بطيئًا وغير مباشر على الجسم.,train_288144_2725_MSA,ShawarmaChats,train,train,288144.0,9
+Arabic,MSA,"لقد قرأت عن حيوان فريد يُدعى الطاكن، إنه مثير للاهتمام.
+الطاكن؟ لم أسمع به من قبل. صف لي شكله وموطنه.
+إنه شبيه بالماعز وثيران المسك، ويعيش في غابات الخيزران بالصين والهيمالايا.
+وهل هو ضخم؟ وماذا عن لون فرائه؟ يبدو حيوانًا نادرًا.
+نعم، يصل وزنه إلى 350 كجم، وفراؤه يتراوح بين البني الداكن والأبيض الذهبي.",إنه حقًا حيوان مهيب. لابد أن رؤيته في البرية تجربة مميزة!,train_2474770_16064_MSA,ShawarmaChats,train,train,2474770.0,11
+Arabic,MSA,"هل سمعت عن دواء فالاسيكلوفير؟ إنه مضاد فعال للفيروسات.
+نعم، قرأت عنه قليلًا. هل يستخدم لعلاج أمراض محددة؟
+بالتأكيد، هو يعالج القوباء المنطقية وهربس الأعضاء التناسلية بشكل أساسي.
+وهل له استخدامات أخرى، خاصة لمرضى نقص المناعة؟
+نعم، يستخدم لمرضى نقص المناعة ويعالج بعض إصابات الفيروس المضخم للخلايا.",فهمت! يبدو أنه يتميز بتوافر حيوي أفضل، مما يسهل استخدامه ويحسن تجاوب المريض.,train_7071923_621_MSA,ShawarmaChats,train,train,7071923.0,13
+Arabic,MSA,"هل شاهدت فيلم ""جانغو الحر"" للمخرج كوينتن تارانتينو؟
+نعم، سمعت عنه كثيرًا. إنه فيلم غرب أمريكي، صحيح؟
+بالضبـط! صدر في 25 ديسمبر 2012، وبطولة جيمي فوكس وكريستوف والتز.
+أذكر أنه نال إشادة كبيرة. هل فاز بجوائز مهمة؟",بالتأكيد. ربح أوسكار أفضل ممثل مساعد لوالتز وأفضل سيناريو أصلي لتارانتينو.,train_1538270_2587_MSA,ShawarmaChats,train,train,1538270.0,11
+Arabic,MSA,"ألم تتابع أخبار المصارع كين مؤخرًا؟
+بلى، أتذكره جيدًا، المصارع العملاق الذي ارتدى القناع.",صحيح، أتذكر عندما أُجبر على نزع قناعه عام 2003.,train_628118_10165_MSA,ShawarmaChats,train,train,628118.0,9
+Arabic,MSA,"اشعر بغضب وكره يجتاح مشاعري، بل وانني حاقد على هذا العالم، اظن ان الأشخاص الجيدين قد رحلوا من هذه الدنيا.
+اذكر الله واهدأ، مابالك تقول هذا، لازالت الدنيا بخير واهل الخير في كل مكان، ماذا حدث لتقول كل ذلك؟
+لقد خرجت بصحبة ابني الى حديقة الأطفال، ولكن طفلي بدأ يبكي ويطلب مني العودة للمنزل، فكل الأطفال رفضوا اللعب معه وذلك بسبب مرضه بمتلازمة داون، حيث بدأ الأطفال بالهرب منه وقول عبارات مسيئة جدا مما جعل الحقد يعتصر قلبي.",لاحول ولاقوة الا بالله، لاتبالي بهم، لقد عملت مع أطفال بذات المتلازمة واعلم حقا كم هم مسالمون وطيبوا القلب، لكن عليك ان تبدأ بنفسك أولا وان توفر البيئة المناسبة والداعمة لطفلك، وكن صبورا ومتفهما وكن الداعم الأول لطفلك وعزز ثقته بنفسه وحاول ان تشاركه في الانشطة الاجتماعية، وهيئه ليعتمد على نفسه فيما بعد فلن تكون دائما معه.,AEConvs_1111,AEConvs,train,,,57
+Arabic,MSA,"هل تعلم أن موسيقى عصر النهضة كانت مزيجًا رائعًا من الغناء والآلات؟
+نعم، سمعت أنها امتدت من حوالي 1400 إلى 1600، وقد تأثرت بالإنسانية.
+بالتأكيد! والأهم هو اختراع الطباعة الذي سهّل انتشارها كثيرًا.
+أجل، فقد جعلها في متناول جمهور أوسع بعد أن كانت تُنسخ يدويًا ومكلفة.
+وأيضًا، ظهرت الأوبرا في فلورنسا، كمحاولة لإحياء موسيقى اليونان القديمة.",تطورت خلالها آلات موسيقية عديدة كالكمان والعود، مما أثرى المشهد الموسيقي.,train_1160192_2281_MSA,ShawarmaChats,train,train,1160192.0,11
+Arabic,MSA,"هل تعلم أن الدف آلة إيقاعية عربية قديمة جداً؟
+نعم، إنه يتكون من إطار خشبي وصاجات معدنية صغيرة، أليس كذلك؟
+بالضبط! وأغلب أشكاله تكون دائرية.",ويستخدم غالباً مع مجموعات القرع العادية وله علاقة بالطبلة تقليدياً.,train_3222511_18965_MSA,ShawarmaChats,train,train,3222511.0,10
+Arabic,MSA,سمعت أن الطاقة النووية تُستخدم لإنتاج الكهرباء. كيف يحدث ذلك؟,نعم، يتم ذلك عبر الانشطار النووي لنواة الذرة الثقيلة.,train_38468_21596_MSA,ShawarmaChats,train,train,38468.0,9
+Arabic,MSA,"تراودني افكار شيطانية كثيرا من المرات
+هذا أمر شائع يارفيقي، مثل ماذا هذه الأفكار الشيطانية؟
+أحيانا افكر بالإنتحار او قتل الاشخاص بدون سبب ، و هذا غريب
+نعم افهمك ولكن تذكر أن هذه كلها وسوسات شيطانية ، لا تقلق ان كيد الشيطان ضعيف
+هذه الافكار مؤخرا اخذت مساحة كبيرة من تفكيري ماذا افعل ؟",حاول التقرب من الله عز و جل و اكثر من ذكره و تلاوة القرآن هذا سينفع بدون ادنى شك,AEConvs_1581,AEConvs,train,,,19
+Arabic,MSA,"سمعت عن براءات الاختراع مؤخراً، ما هي بالضبط؟
+إنها امتياز يمنح لمخترع، لمنع الآخرين من استخدام ابتكاره دون موافقة.
+وهل تختلف إجراءات الحصول عليها بين الدول؟",نعم، تختلف بحسب قوانين كل دولة والاتفاقيات الدولية المتبعة.,train_29879_2165_MSA,ShawarmaChats,train,train,29879.0,9

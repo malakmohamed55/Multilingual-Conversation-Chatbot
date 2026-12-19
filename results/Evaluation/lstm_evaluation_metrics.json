@@ -1,0 +1,31 @@
+{
+    "model": "Seq2Seq LSTM with Bahdanau Attention",
+    "best_checkpoint_epoch": 6,
+    "best_validation_loss": 3.775480031422847,
+    "test_examples": 27235,
+    "test_loss": 3.8972,
+    "test_perplexity": 49.2655,
+    "generation_sample_size": 300,
+    "overall_generation_metrics": {
+        "BLEU": 0.014735127046965888,
+        "ROUGE_L": 0.10726567343111895,
+        "samples": 300
+    },
+    "language_generation_metrics": {
+        "EN": {
+            "BLEU": 0.02296800576641619,
+            "ROUGE_L": 0.17755223741276935,
+            "samples": 100
+        },
+        "EGY": {
+            "BLEU": 0.0046404856033267225,
+            "ROUGE_L": 0.07945085736417004,
+            "samples": 100
+        },
+        "MSA": {
+            "BLEU": 0.008441584498284792,
+            "ROUGE_L": 0.06479392551641748,
+            "samples": 100
+        }
+    }
+}

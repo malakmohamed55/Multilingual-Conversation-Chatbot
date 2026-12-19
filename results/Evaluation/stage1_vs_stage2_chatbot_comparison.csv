@@ -1,0 +1,11 @@
+﻿checkpoint,language,user_message,assistant_reply
+Stage 1 - Fine-tuned,EN,Can I help you?,"Yes , I'm sorry ."
+Stage 1 - Fine-tuned,EN,I don't believe we've met.,I'm sorry to hear that .
+Stage 1 - Fine-tuned,EGY,إزيك؟ عامل إيه؟,آه طبعًا، ده عامل أساسي في الهندسة.
+Stage 1 - Fine-tuned,EGY,سمعت عن الفنان خوان ميرو؟ فنان تجريدي مشهور.,آه طبعًا! ده كان من أشهر الفنانين في العالم.
+Stage 1 - Fine-tuned,MSA,هل قرأت شيئًا عن العفاريت مؤخرًا؟,نعم، إنه أحد أقدم العفاريت في العالم، أليس كذلك؟
+Stage 2,EN,Can I help you?,"Yes , I'm sorry ."
+Stage 2,EN,I don't believe we've met.,I'm sorry to hear that .
+Stage 2,EGY,إزيك؟ عامل إيه؟,آه، ده عامل ضخم أوي، صح؟
+Stage 2,EGY,سمعت عن الفنان خوان ميرو؟ فنان تجريدي مشهور.,آه طبعًا! ده كان مشهور جدًا، صح؟
+Stage 2,MSA,هل قرأت شيئًا عن العفاريت مؤخرًا؟,نعم، قرأت عنه. إنه يُعتبر من أكبر العفاريت في العالم.

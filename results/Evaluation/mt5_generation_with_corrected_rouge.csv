@@ -1,0 +1,1046 @@
+﻿language,dialect,context,response,conversation_id,source,split,source_split,page_id,generated_response,generation_match,corrected_rouge_l
+Arabic,MSA,"هل سمعت عن الكاتبة البرازيلية كلاريسي ليسبكتور؟ تُعد من أهم الكتاب.
+نعم، أظن أنها اشتهرت برواياتها المبتكرة وقصصها القصيرة. أليس كذلك؟",بالضبط! روايتها 'بالقرب من القلب المتوحش' كانت ثورية بأسلوب تيار الوعي.,train_3166644_334_MSA,ShawarmaChats,test,train,3166644.0,بالضبط! وقد اشتهرت بكتابها على كتبها كثيرة.,False,0.1111111111111111
+Arabic,MSA,"هل سمعت عن ""فوردلانديا""؟ منطقة غريبة نوعًا ما.
+لا، ما هي؟ هل لها علاقة بشركة فورد المعروفة؟",نعم، كانت مشروعًا ضخمًا لشركة فورد لزراعة المطاط هناك.,train_8068186_11743_MSA,ShawarmaChats,test,train,8068186.0,صحيح، وهي شركة أمريكية قديمة جداً.,False,0.0
+Arabic,EGY,"حد يعرف إن كندا لسه عندها ملك؟
+جد؟ ومين الملك دلوقتي؟ تشارلز التالت؟
+أيوه بالظبط. بقى ملك بعد والدته الملكة إليزابيث.
+طب هو اللي بيحكم بنفسه ولا إيه النظام؟",لأ، ممثله هو اللي بيقوم بمعظم الشغل، اسمه الحاكم العام.,train_7524453_3471_EGY,ShawarmaChats,test,train,7524453.0,بالظبط، وهو حكم على الحكم.,False,0.0
+EN,EN,"Why didn't you tell me you had a girlfriend ?
+Sorry , I thought you knew .
+But you should tell me you were in love with her .
+Didn't I ?
+You know you didn't .
+Well , I am telling you now .
+Yes , but you might have told me before .
+I didn't think you would be interested .
+You can't be serious . How dare you not tell me you are going to marry her ?","Sorry , I didn't think it mattered .",DailyDialog_test_891,DailyDialog,test,,,I'm going to marry her .,False,0.15384615384615383
+Arabic,MSA,"هل تعرف فرقة عائلة كارتر الموسيقية؟
+أعتقد أنني سمعت عنها. هل كانوا من الرواد؟
+نعم، كانوا أول من اشتهر في موسيقى الكانتري بين عامي 1927 و 1956.",مثير للاهتمام! ومن هم أعضاء المجموعة الأصلية؟,train_4890482_8656_MSA,ShawarmaChats,test,train,4890482.0,"صحيح، وقد أصبحوا عضواً في سلسلة ""الكانري"" عام 1957.",False,0.0
+Arabic,MSA,"هل تعلم أن التماسيح من أضخم الزواحف الحية على الإطلاق؟
+نعم، هذا صحيح. وما أدهشني أنها لا تستطيع إخراج لسانها من فمها!
+حقاً؟ معلومة غريبة! والأغرب أنها تستطيع العيش لأشهر بدون طعام.
+أجل، قدرة عجيبة! ولهذا تعيش في الماء واليابسة، لكنها أنشط بالماء.
+صحيح! وأيضاً، لا تتنفس تحت الماء بل فوقه، وهذا يساعدها في التجسس.",بالتأكيد، إنها مفترسات قوية، وتصطاد ضحاياها غالباً في الماء.,train_140911_4824_MSA,ShawarmaChats,test,train,140911.0,صحيح، لكن بعضها يمكن أن تكون على ضغط على الماء.,False,0.10526315789473685
+Arabic,EGY,"سمعت عن مسلسل سبارتاكوس؟
+آه، شفته. كان جامد أوي بصراحة.
+بيقولوا فيه مشاهد عنيفة كتير ومحتوى جريء.",فعلاً، وكمان مستوحى من شخصية المصارع التراقي التاريخية.,train_2098379_3278_EGY,ShawarmaChats,test,train,2098379.0,فعلاً، ده كان فيه أفلام قديمة.,False,0.14285714285714288
+Arabic,EGY,سمعت عن أنور إبراهيم؟ بقى رئيس وزراء ماليزيا!,بجد؟ اللي كان مسجون قبل كده؟,train_333287_1359_EGY,ShawarmaChats,test,train,333287.0,آه، ده كان رئيس وزراء مجلس الشيوخ.,False,0.15384615384615383
+EN,EN,"Tell me about yourself .
+I was born and raised in Beijing . I attended Peking University and received my bachelor's degree in Economics . I have worked for 2 years as a financial consultant in Beijing for China Pacific Insurance Co . Ltd .
+What type of position are you looking for ?
+I'm looking for a position in which I can utilize my experience .
+Are you interested in a full-time or part-time position ?","I am more interested in a full-time position . However , I would also consider a part-time position .",DailyDialog_test_114,DailyDialog,test,,,I'm interested in a part-time position .,False,0.5384615384615385
+Arabic,EGY,"سمعت كلمة أنثروبومترية دي كتير، معناها إيه بالظبط؟
+دي كلمة يوناني يا سيدي، يعني قياس البشر. عشان نفهم اختلافاتهم.
+طب وإيه أهميتها دلوقتي؟ بتفيد في إيه؟",مهمة في تصميم الهدوم والمنتجات والهندسة المعمارية.,train_929471_9701_EGY,ShawarmaChats,test,train,929471.0,يا نهار أبيض! دي ليها علاقة بشكل أساسي.,False,0.0
+Arabic,MSA,"سمعت أن بنك بنغلاديش له مبادرات مميزة في العمل المصرفي.
+حقًا؟ وما أبرز ما يقوم به؟ هل يتعلق بالشمول المالي؟
+نعم، وهو رائد في السياسة المصرفية الخضراء أيضاً.
+هذا مثير للاهتمام! وهل هو أول من أصدر سياسة مصرفية خضراء؟","بالضبط. ومحافظه السابق لُقب ""الحاكم الأخضر"" في مؤتمر للأمم المتحدة.",train_6869549_955_MSA,ShawarmaChats,test,train,6869549.0,نعم، وهو رئيس مجلس الوزراء ورئيس المجلس المالي.,False,0.0
+EN,EN,"This looks like a very nice house .
+You know , I fell in love with this house the first moment I laid eyes on it .
+The style of the exterior is just what I ’ Ve been looking for !
+The exterior is only half of the story . The interior is incredible .
+This home is gorgeous on the inside !
+Everything that you see on the walls , floors , and windows is brand new .
+The wall colors totally suit the style of this house .
+Straight ahead is the gourmet kitchen .
+I love the bamboo flooring and granite countertops .",The master suite is the best . Let ’ s go look at that next .,DailyDialog_test_534,DailyDialog,test,,,It ’ s a good idea .,False,0.1111111111111111
+Arabic,MSA,"هل شاهدت فيلم الحاسة السادسة؟ إنه فيلم رعب نفسي مميز.
+نعم، شاهدته! إنه من إنتاج عام 1999، أليس كذلك؟",بالتأكيد. قصة الطفل كول الذي يتخاطب مع الموتى والدكتور مالكوم كرو مؤثرة.,train_221427_240_MSA,ShawarmaChats,test,train,221427.0,صحيح، وقد حقق نجاحاً كبيراً في مسلسل رعب.,False,0.0
+EN,EN,"Can you tell me where the pots and pans are ?
+Pots and pans are right over there .
+Oh , thank you .
+Could I interest you in our store credit card ?
+No , thanks . I already have credit cards .
+But our credit card saves you 10 percent .
+That's a nice discount .
+Here . Let me give you an application form .","Thank you , but I'm just browsing today .",DailyDialog_test_101,DailyDialog,test,,,"Yes , I'm sorry .",False,0.3333333333333333
+Arabic,EGY,"سمعت عن إنسان هايدلبرغ؟
+آه، ده النوع المنقرض اللي لقى عظم فكه في ألمانيا.
+بالظبط، ده اسمه على جامعة هايدلبرغ.
+ودماغه كان كبير زي دماغ الإنسان العاقل.",بس لسه علاقتهم بالإنسان الحديث مش واضحة أوي.,train_715571_296_EGY,ShawarmaChats,test,train,715571.0,فعلاً، ده كان أساسي في ألمانيا وألمانيا.,False,0.0
+Arabic,MSA,"هل تعرف أين يقع تقاطع تشيرنغ كروس تحديدًا؟
+نعم، إنه في وسط لندن، قرب ميدان ترافالغار، وأعطى اسمه لمحطة القطار.
+صحيح. اسمه يعود لتماثيل إلينور كروس التي كانت هناك منذ سبعمائة عام.
+والآن يوجد هناك تمثال الفروسية لتشارلز الأول منذ عام 1675، أليس كذلك؟",نعم، وكان في الماضي يطلق على منطقة أوسع حتى عام 1931.,train_2251138_8099_MSA,ShawarmaChats,test,train,2251138.0,صحيح، وقد يُستخدم لنقل السيارات التي كانت هناك.,False,0.0
+Arabic,MSA,"هل تذكر مسلسل الرسوم المتحركة داني المهضوم؟
+بالتأكيد! تقصد دوغ. كان يعرض على محطة ديزني العربية.
+نعم، هذا هو! كان دوغ يروي كل قصة في مذكراته.
+أتذكر أنه تناول مواضيع مثل الثقة بالنفس والتنمر.",أنت محق. وهل تعلم أنه من إنتاج جيم جينكينز؟,train_1529791_5377_MSA,ShawarmaChats,test,train,1529791.0,صحيح، وقد حقق نجاحًا كبيرًا في حياته.,False,0.0
+Arabic,MSA,"قرأت شيئًا مثيرًا عن الإلهة سيريز الرومانية.
+أوه، وماذا كانت مهامها الرئيسية؟
+كانت إلهة الزراعة والخصوبة والعلاقات الأمومية.
+وهل كانت لها مهرجانات خاصة؟ وما علاقتها بديميتر اليونانية؟",نعم، مهرجان سيرياليا في أبريل، وهي نظيرة ديميتر اليونانية.,train_2552290_9351_MSA,ShawarmaChats,test,train,2552290.0,نعم، كانت معروفة كثيرًا في التاريخ.,False,0.25
+Arabic,EGY,"تصدق، كنت لسه بفكر إزاي الحاجات حوالينا بتفيدنا.
+قصدك السلع اللي بنستخدمها كل يوم؟",أيوة بالظبط، زي مثلاً التفاح اللي بنشتريه.,train_1492799_5386_EGY,ShawarmaChats,test,train,1492799.0,"أيوة، دي بتستخدم لـ ""السع"" دي.",False,0.15384615384615383
+Arabic,EGY,يا عم، هو الأهل دول فعلاً مسؤولين عن أولادهم كده على طول؟,طبعا، هما اللي بيجيبوا الجيل الجديد وبيعتنوا بيهم.,train_1656977_11205_EGY,ShawarmaChats,test,train,1656977.0,آه، ده كانوا بيعملوا على حدود هناك.,False,0.0
+EN,EN,"Hey . Why did you take that money ? You are such a cheater ! I should send you to jail !
+I am not cheating . When you pass go , you collect $ 200 , Everyone knows that !",Well you can ’ t just take the money . You have to ask the bank for money . And I ’ m the banker .,DailyDialog_test_38,DailyDialog,test,,,"Yes , I don't know .",False,0.07692307692307693
+Arabic,EGY,"محرك الديزل ده بيحول طاقة كيميائية لحركة، عارف؟
+أيوه، رودولف ديزل هو اللي اخترعه سنة 1892.
+وكان هدفه محرك كفاءته أعلى من محرك البنزين.",وده عشان نسبة الضغط فيه أعلى بكتير من البنزين.,train_8745_6965_EGY,ShawarmaChats,test,train,8745.0,فعلاً، ده بيستخدم طاقة ضخمة في الصناعة.,False,0.0
+Arabic,MSA,"انصدمت اليوم صدمة كبيرة بوالدتي واكتشفت انها لا تحبني فقد فضلت الذهاب خارج البيت بدل الاعتناء بي وانا مريضة وحرارتي مرتفعة .
+أتفهم شعورك وأقدر ما تقولينه ولكن من الممكن ان يكون خروجها من المنزل لأمر اضطراري جدا وهذا لا يعني انها لا تحبك .
+هل يوجد شيء أهم من ابنتها ؟",أعتقد انها لاحظت تحسنك ، ولا تنسي أن مسؤليات البيت لا ترحم ولا تؤجل في بعض الاوقات ربما ذهب لتحضر لك شيء تحبيه من انواع الطعام اللذيذ، ثق بحب والدتك لك ، فالوالدين ينذرون أنفسهم من اجل اولادهم .,AEConvs_2135,AEConvs,test,,,نعم ، لكن هناك بعض الأشياء التي يمكنك أن تشعر بذلك .,False,0.04347826086956522
+Arabic,MSA,"تمر بي مشاكل كثيرة وضغوطات حياتية رغم تعبي الكبير منها إلا أنني أكره فكرة الاستسلام والضعف
+افهم هذا الشعور جيدا فهو يراودني بين الحين والآخر، وشعور الضعف يزيد الأمر سوءا ولا يحل المشكلة
+نعم هذا ما يقلقني فعلا
+لا عليك فقط حاول البقاء قويا والتفكير بإيجابية، قد يكون من المفيد زيارة صديق في هذه الأوقات والتحدث معه عن هذه المشاعر
+اعتقد أنك محق فعلا لأن الشخص حينما يكون غارقا في المشكلة تصبح بصيرته عمياء أمام الحلول",أرجو أن تبقى قويا فالقوة هي الخيار الوحيد للاستمرار ومصدر الفخر بعد انتهاء الأزمات,AEConvs_2188,AEConvs,test,,,هذا مثير للاهتمام حقا، لكن يمكنك أن تكون هذه المشكلة التي يمكن أن يكون لها علاقة معه,False,0.06451612903225808
+Arabic,EGY,"سماعة عن فرقة U2 الإيرلندية دي؟ روك عالمية بجد.
+أه طبعًا! دي من أكبر فرق الروك في العالم، صح؟",بالظبط، بدأوا من السبعينات ولسه مستمرين. ألبوماتهم كلها ناجحة.,train_190955_670_EGY,ShawarmaChats,test,train,190955.0,بالظبط! دي كانت من أكبر فرق روك في العالم.,False,0.2222222222222222
+EN,EN,"Why'd you pull me over ?
+Are you aware that you drove through a red light ?
+I ran a red light ?
+Yes , you did .
+I apologize , but I didn't realize that I did .
+Weren't you taught that yellow means slow down , not speed up ?",I did learn that .,DailyDialog_test_20,DailyDialog,test,,,That's a good idea .,False,0.22222222222222224
+Arabic,MSA,"أنا أشعر بالتعب و الإرهاق لقد كان أسبوعي مزدحما بالامتحانات.
+يبدو أنك درست بجد طوال الأسبوع أنا فخورة بك أنت إنسان مجتهد وصبور، أدرك أن فترة الامتحانات تكون مليئة بالضغوطات عادة لذلك احرص على أخذ فترات قصيرة للراحة والاسترخاء حتى تعيد شحن طاقتك.
+شكرا على تفهمك، لقد عانيت من قلة النوم خلال الأسبوع وهذا ما جعلني منهكا للغاية.",أنا أتخيل مدى صعوبة الضغط الذي مررت به، وأعلم أنك مجتهد وحريص على المراجعة الجيدة لدروسك قبل الامتحان، لكن تقليل فترة النوم له آثار سلبية على أدائك، حاول إعطاء أولوية لفترة نوم كافية.,AEConvs_3525,AEConvs,test,,,هذا رائع! أنا أتمنى أن تكون هناك صعوبة في حياتك، لكن أنا لست وحدك على ذلك.,False,0.163265306122449
+Arabic,MSA,"هل سمعت عن سيكو فوفانا، لاعب الاتفاق الجديد؟
+نعم، أتعجب من مسيرته. كان في براعم برشلونة صغيراً.
+بالفعل. كشافة الدوري الإنجليزي أعجبوا به كثيراً آنذاك.
+ثم تدرج في مانشستر سيتي ووصل للفريق الأول.",صحيح، وهو لاعب وسط محترف ويمثل منتخب ساحل العاج.,train_4696595_2252_MSA,ShawarmaChats,test,train,4696595.0,صحيح، وقد لعب على نادي ريال مدريد منذ عام 1998.,False,0.10526315789473685
+Arabic,EGY,تخيل، الحوريين دول كانوا عايشين في الشرق الأوسط من زمان أوي!,أيوه، وقريت إنهم كانوا في الأناضول وسوريا وشمال بلاد الرافدين.,train_202964_1723_EGY,ShawarmaChats,test,train,202964.0,آه، اللي كانوا عايشين في الشرق الأوسط؟,False,0.23529411764705882
+Arabic,MSA,"سمعت مؤخرًا عن إطار عمل لتطوير الويب اسمه نيكست جي أس.
+نعم، إنه مبني فوق Node.js ومخصص لتطبيقات رياكت.
+ما يميزه عن رياكت التقليدية؟ هل يقدم مزايا مهمة؟",يقوم بالعرض من جانب الخادم وإنشاء المواقع الثابتة.,train_8786956_9180_MSA,ShawarmaChats,test,train,8786956.0,نعم، يستخدم لتطبيقات رياكت، أليس كذلك؟,False,0.0
+EN,EN,Excuse me . How much is the chocolate bar ?,One dollar .,DailyDialog_test_70,DailyDialog,test,,,"Yes , I'm sorry .",False,0.0
+Arabic,EGY,"حاسس إني صحتي أحسن الأيام دي.
+يا بختك! إيه السر؟ بتاكل حاجة معينة؟",آه، مركز على الأكل المفيد. زي التفاح والأناناس والفلفل الأصفر.,train_2241207_8098_EGY,ShawarmaChats,test,train,2241207.0,أيوه، فيه حاجة غريبة أوي.,False,0.0
+EN,EN,"It ’ s nice meeting you .
+It ’ s nice to meet you , too .
+I am happy to be speaking to a presidential candidate .
+Would you like to ask me anything ?
+What do you feel about gay marriage ?
+I think everyone has the right to love who they want .
+Would you legalize gay marriage ?
+Yes , I would .
+Many people won ’ t like that .
+I ’ m sure they won ’ t , but that ’ s my view on gay marriage .
+I really like you .",I really appreciate that .,DailyDialog_test_295,DailyDialog,test,,,That ’ s a good idea .,False,0.22222222222222224
+EN,EN,I ’ Ve had it ! I ’ m done working for a company that is taking me nowhere !,So what are you gonna do ? Just quit ?,DailyDialog_test_895,DailyDialog,test,,,I ’ m going to work for you .,False,0.13333333333333333
+Arabic,MSA,"البيض مصدر غذائي هام للإنسان منذ آلاف السنين.
+نعم، خاصة بيض الدجاج الأكثر استهلاكًا عالميًا لطعمه الجيد.
+وهو غني بالبروتين عالي الجودة، ويعتبر في قمة مصادر البروتين الحيواني.
+حقًا، حتى وزارة الزراعة الأمريكية (USDA) تصنفه كاللحوم في الهرم الغذائي.",ويحتوي أيضًا على الكولين المهم لتطور المخ والذاكرة.,train_252375_17217_MSA,ShawarmaChats,test,train,252375.0,صحيح، وهو أساسي لدعم الحيوانات والحيوانات.,False,0.0
+Arabic,EGY,"يا نهار أبيض! قريت عن مجاعة فظيعة حصلت في الصين زمان.
+مجاعة؟ إمتى دي؟
+بين سنة ١٩٥٩ و ١٩٦١، مات فيها ملايين. كارثة إنسانية بجد.
+يا ساتر! كان إيه السبب الرئيسي؟ طبيعية ولا سياسات؟",الأغلبية سياسات بشرية، خصوصًا حملة القفزة العظيمة. قليل منها كوارث طبيعية.,train_1646971_7168_EGY,ShawarmaChats,test,train,1646971.0,يا نهار أبيض! يعني فيه مشكلة طبيعية أوي.,False,0.1
+EN,EN,What did he say ?,He said he would tell us the secret of becoming a successful man .,DailyDialog_test_777,DailyDialog,test,,,I ’ m sorry .,False,0.0
+EN,EN,"What would you like to eat , sir ?
+Scrambled egg , bacon , three pieces of bread and a cup of tea .
+Would you care for some lemon for your tea ?","No , thank you .",DailyDialog_test_98,DailyDialog,test,,,"Yes , sir .",False,0.0
+EN,EN,"how are you ?
+I ’ m fine , thanks . Just trying to get adjusted . It ’ s hard to keep track of everything around here .","That ’ s for sure . You ’ re new , too , huh ?",DailyDialog_test_396,DailyDialog,test,,,I ’ m sorry .,False,0.0
+EN,EN,"When was America discovered , Tony ?
+I'm not certain . Do you know ?
+America was discovered by Christopher Columbus in 1492 .",In a way that's right . But the Vikings travelled there long beforeColumbus . And what about the Red Indians ?,DailyDialog_test_609,DailyDialog,test,,,I'm not sure .,False,0.0
+EN,EN,"I am calling to find out why I didn ’ t receive an unemployment check this week .
+Did you send in your Continued Claim Form for the last period ?
+I think I forgot to send it in !",You need to be very careful to send that form in every two weeks if you want to get paid .,DailyDialog_test_468,DailyDialog,test,,,I ’ m sorry .,False,0.0
+EN,EN,"I want to see the man responsible for selling typewriters .
+My name is Steven . I'm the Sales Manager of this company .
+Well , look here . Ten new typewriters were delivered to my company yesterday afternoon and only five of them work properly .
+Oh , I'm sorry about that .","Never mind being sorry , what are you going to do about it ?",DailyDialog_test_111,DailyDialog,test,,,"Well , I'm sorry .",False,0.125
+Arabic,MSA,"اقتصاد أوكرانيا مرّ بتقلبات كثيرة، نما سريعًا ثم واجه أزمات.
+نعم، أتذكر فترة نموه القوي قبل الأزمة العالمية 2008.
+صحيح، ثم شهد انكماشاً كبيراً بين 2014 و 2015.
+وما الذي سبب ذلك الانكماش الحاد تحديداً في تلك السنوات؟",كان بسبب ضم القرم وحرب دونباس، فقد أضرتا بالمناطق الصناعية الرئيسية.,train_2779857_1802_MSA,ShawarmaChats,test,train,2779857.0,صحيح، وقد ظهرت على الاقتصاد الألماني منذ عام 2015.,False,0.0
+EN,EN,"I'm looking for a good multivitamin . Can you recommend one ?
+Yes . Come with me to the vitamin section .
+I knew there would be a few choices , but this selection is huge !
+You're looking for a multi though , right ?
+That's right . Just a simple multi-vitamin that I can take every day .
+Okay . Then I recommend this one . It's made especially for men about your age .",Oh ! You took the guesswork right out of that one .,DailyDialog_test_349,DailyDialog,test,,,That's a good idea .,False,0.13333333333333333
+EN,EN,"Would you please show me the necklace in the window ?
+Is this the one you want ?
+No , the one next to it .
+Here you are .
+Thanks . What kind of stone is this ?
+It's a ruby . It is from South Africa . Would you like to try it on ?","Yes , please . How much is it ?",DailyDialog_test_524,DailyDialog,test,,,I'd like it .,False,0.2
+EN,EN,"It's getting late . I really have to go .
+I hope we'll get together again soon .",I hope so . A good journey to you !,DailyDialog_test_632,DailyDialog,test,,,It's a good idea .,False,0.3076923076923077
+Arabic,MSA,"هل تعرف مدى أهمية اللقاحات في الوقاية من الأمراض المعدية؟
+طبعًا، إنها تحفز جهاز المناعة ليتعرف على الجراثيم ويدمرها بفاعلية.
+نعم، وبفضلها تم استئصال أمراض خطيرة كالجدري عالميًا.
+صحيح، وقللت كذلك من انتشار شلل الأطفال والحصبة في مناطق كثيرة.",منظمة الصحة العالمية تقول إنها تقي من 25 مرضًا معديًا حاليًا.,train_597715_1401_MSA,ShawarmaChats,test,train,597715.0,صحيح، وهذا يجعلها تستخدم لعلاج الأمراض المعدية.,False,0.0
+Arabic,MSA,يبدأ تاريخ الفلبين المدوّن في عام 900 بنقش مهم جداً.,أتقصد نقش صفيحة لاغونا النحاسية؟ لقد سمعت عنه.,train_7229005_19628_MSA,ShawarmaChats,test,train,7229005.0,نعم، إنه تاريخ كبير جداً، لكنه يبدو أنه يعتبر من أعظم الناس في العالم.,False,0.0
+Arabic,EGY,"تخيل إن يوهانِس برامس ده كان بيعتبروه امتداد لبيتهوفن.
+آه، سمعت كده! بيقولوا سيمفونيته الأولى زي العاشرة لبيتهوفن.",الغريبة إنه مكنش زي الرومانسيين، كان بيخاف الستات تشغله عن فنه.,test_16180_659_EGY,ShawarmaChats,test,test,16180.0,بالظبط! ده كان ليه تاريخ كبير أوي.,False,0.1111111111111111
+Arabic,MSA,"سمعت عن المزارعة؟ تبدو طريقة جيدة لاستغلال الأرض وزيادة الإنتاج.
+نعم، إنها تعاون بين صاحب الأرض والمزارع لتحقيق النفع المتبادل لكليهما.
+المزارع الخبير يستفيد، ومالك الأرض العاجز عن زراعتها كذلك.",ويكون له نصيب بجزء شائع مما يخرج منها، كنصف أو ثلث.,train_1799098_3171_MSA,ShawarmaChats,test,train,1799098.0,صحيح، وهذا يجعلها أساساً أساسي لبناء الأرض.,False,0.0
+Arabic,EGY,"سمعت عن ""الخالدون"" دول؟
+لا، مين دول؟",دول جنود فرس مميزين، هيرودوتس سماهم كده.,train_1571469_4453_EGY,ShawarmaChats,test,train,1571469.0,بالظبط! مين دي؟,False,0.0
+Arabic,EGY,إيه رأيك في فيلم Mission: Impossible الجديد؟,تحفة بجد! سمعت إن إيراداته كسرت الدنيا.,train_3914260_4551_EGY,ShawarmaChats,test,train,3914260.0,آه طبعًا! ده حكايته قديمة جداً.,False,0.0
+Arabic,MSA,"هل تعرف متى بدأ العصر الهلنستي؟
+نعم، بعد وفاة الإسكندر الأكبر عام 323 ق.م.",بالضبط! استمر حوالي 200 سنة في اليونان.,train_25599_5050_MSA,ShawarmaChats,test,train,25599.0,صحيح، وقد ظهرت في عصر العصر الحديث لأول مرة.,False,0.125
+EN,EN,"This is the Bell Captain's Desk . May I help you ?
+Yes , I've been waiting for my bags to be sent up for the last half hour . Where are they ?
+I'm very sorry to hear that . May I have your name and room number , please ?
+Yes , it's Yao Lan . Room 406 .
+And how many pieces did you have ?
+Two suitcases and a handbag . The suitcases are blue and the shoulder bag is red .
+Is there a name tag attached to them ?","Yes , there is .",DailyDialog_test_260,DailyDialog,test,,,"Yes , I'm sorry .",False,0.28571428571428575
+Arabic,MSA,"قمت برحلة تسلق الجبال في العطلة الأخيرة
+تسلق الجبال مغامرة شيقة. كيف كانت تجربتك؟
+كانت تجربة مثيرة وصعبة، وتمكنت من الوصول إلى قمة الجبل",تسلق الجبال يعزز القوة والصمود,AEConvs_2065,AEConvs,test,,,حقاً؟ كيف كانت تجربة رائعة؟,False,0.0
+Arabic,MSA,هل تعرف مارسيل ديسايي؟ كان لاعب كرة قدم مميزًا حقًا.,نعم، أتذكره جيداً. فاز بدوري أبطال أوروبا مع ناديين مختلفين.,train_65153_3294_MSA,ShawarmaChats,test,train,65153.0,نعم، إنه لاعب كرة قدم عالميًا.,False,0.11764705882352941
+EN,EN,"Gosh , it's 7:30 , I'll miss the first class .
+Don't get up so late next time . You should have gone to bed earlier last night .","Yes , Mum .",DailyDialog_test_529,DailyDialog,test,,,It's a good idea .,False,0.0
+EN,EN,"Good evening . What'll you have ?
+I'd like a beer . What kind of beer do you have ?",Draft beer and cans beer . Which do you prefer ?,DailyDialog_test_42,DailyDialog,test,,,I'd like a beer .,False,0.14285714285714285
+Arabic,EGY,"هو انت تعرف إيه النسبة المئوية دي بالظبط؟
+آه، هي دي بتاعة الأرقام اللي مقامها 100 صح؟
+بالظبط، يعني لو شفت ٥٪، دي معناها ٥ من كل ١٠٠.
+أه فهمت، زي لما نشوف خصم على حاجة كده.
+فعلا، أو الفايدة في البنك والضرايب كمان.",صحيح، ده استخداماتها كتير أوي في كل حتة.,train_386534_3229_EGY,ShawarmaChats,test,train,386534.0,فعلاً، فيه فرق بين الضرائب والضرائب دي.,False,0.0
+EN,EN,"Hey . Why did you take that money ? You are such a cheater ! I should send you to jail !
+I am not cheating . When you pass go , you collect $ 200 , Everyone knows that !
+Well you can ’ t just take the money . You have to ask the bank for money . And I ’ m the banker .
+Banker ?
+Yes ...",Can I have my $ 200 please ?,DailyDialog_test_38,DailyDialog,test,,,I ’ m sorry .,False,0.2222222222222222
+Arabic,MSA,"هل سمعت عن كارلوس سليم الحلو؟ إنه رجل أعمال مكسيكي من أصل لبناني.
+بالتأكيد! أليس هو من أغنى أغنياء العالم؟
+نعم، كان أغنى شخص في العالم لعام 2013 بثروة 73 مليار دولار.",مدهش! أعلم أنه يعمل في مجال الاتصالات.,train_151103_8576_MSA,ShawarmaChats,test,train,151103.0,صحيح، وقد حقق نجاحًا كبيرًا في أغنى أغنياء العالم.,False,0.1111111111111111
+EN,EN,"Hello , Ken .
+Hello , George .
+Have you just been to the cinema ?
+Yes , I have .
+What ’ s on ?
+Paris in the Spring .
+Oh , I ’ Ve already seen it . I saw it on television last year . It ’ s an old film , but it ’ s very good .
+Paris is a beautiful city . I have never been there . Have you ever been there , Ken ?
+Yes , I have . I was there in April .","Paris in the spring , eh ?",DailyDialog_test_949,DailyDialog,test,,,"Yes , I ’ m sorry .",False,0.0
+EN,EN,"I'll be willing to come and talk about the financing of our imports .
+It can be solved by drawing a draft on us at 90 days sight .
+What about a draft at 120 days sight ?
+All right . But we demand the draft be accepted by a bank acceptable to us .
+A bank's acceptance will add to the costs of our imports . You can rest assured that we will accept the draft and honour it when it comes due .
+Then we will be in a position to arrange for a loan from our bank . You know we exports would like to have our investments returned as early as possible .
+I hope this transaction will pave the way for further business relations between our two countries .",So do I .,DailyDialog_test_50,DailyDialog,test,,,I hope we will be willing to accept the draft .,False,0.15384615384615383
+Arabic,EGY,"سمعت عن الفنان خوان ميرو؟ فنان تجريدي مشهور.
+أيوة، الإسباني اللي من برشلونة، صح؟
+بالظبط. بيقولوا رحلاته لأمريكا الوسطى أثرت في ألوانه الزاهية.",آه، وعرفه السرياليين في باريس كمان وبقى منهم.,train_280045_23835_EGY,ShawarmaChats,test,train,280045.0,فعلاً، ده كان من أشهر الفنانين في العالم.,False,0.125
+Arabic,EGY,"جينيفر جونز دي كانت ممثلة جامدة أوي زمان.
+أيوة صح، دي كسبت أوسكار وهي صغيرة خالص، مش كده؟
+بالظبط، كسبت أوسكار وجولدن جلوب عن فيلم ذا سونغ أوف بيرناديت.
+بس حياتها كانت فيها مشاكل كتير، زي ما قرأت.",أيوة، وكمان بقت بتدافع عن الصحة النفسية بعد كده.,train_1805452_6854_EGY,ShawarmaChats,test,train,1805452.0,يا نهار أبيض! كانت ليها علاقة بجد.,False,0.0
+EN,EN,"Ms . Montgomery ? This is Richard Thomas . I ’ m sorry to bother you at home , but I ’ Ve got a bit of a problem .
+Oh ? What ’ s wrong ?",My daughter ’ s just banged up her knee pretty badly and I ’ m going to have to take her to the hospital . I ’ ll be about two hours late .,DailyDialog_test_72,DailyDialog,test,,,I ’ m sorry to hear that .,False,0.17142857142857143
+EN,EN,"You have a lovely house , Jack .
+Thank you . But a number of things have been going wrong lately .
+That's too bad . What problems are you having .
+Oh , the whole house needs re-painting for starters . The carpet in the living room is worn out , and I'd like to put in new wall-to-wall carpeting . Last week , I had to call the plumber to fix the toilet . Anyway , all par for the course when you own a house , I guess . I think I am going to hire an interior decorator to look the place over .
+I've studied home decoration as a hobby . Could I make some suggestions ?
+Go right ahead .","Well , I think a crystal chandelier would look great in your living room , and maybe some new drapes for the windows . Also , a grandfather clock would look great in the den . Perhaps you could buy some potted plants for the dining room",DailyDialog_test_458,DailyDialog,test,,,That's a good idea .,False,0.0425531914893617
+Arabic,MSA,"هل قرأت عن عنصر البروم؟ إنه مثير للاهتمام حقًا وله خصائص فريدة.
+لا، لم أفعل. ما الذي يميزه بالضبط؟ هل هو سائل أم غاز؟
+إنه سائل بني محمرّ ورائحته كريهة جدًا! اسمه يعني 'نتن' بالإغريقية.
+غريب! وماذا عن استخداماته؟ هل هو مفيد في حياتنا اليومية؟",نعم، يستخدم في إطفاء الحرائق، لكنه يضر بطبقة الأوزون أيضًا.,train_19729_10430_MSA,ShawarmaChats,test,train,19729.0,نعم، يستخدم لعلاج الحيوانات والحيوانات.,False,0.25000000000000006
+EN,EN,"Excuse me , would you please do me a favor ?
+With pleasure .
+I appreciate the building so much . I am wondering if you could take a picture of me against the building .",No problem .,DailyDialog_test_406,DailyDialog,test,,,"Yes , I'm sorry .",False,0.0
+Arabic,EGY,"شفت فيلم الهروب الكبير؟ كلاسيكية أمريكية بجد.
+آه طبعًا، بتاع سنة ١٩٦٣ ده؟
+بالظبط، بتاع قصة الهروب من معتقل شتالاج لوفت ٣.
+جميل جدًا! ده مبني على قصة حقيقية حصلت في الحرب العالمية.
+أيوه، عن ضباط دول التحالف وسجناء الحرب.",أكيد، ستيف مكوين كان تحفة فيه.,train_154221_6744_EGY,ShawarmaChats,test,train,154221.0,فعلاً، وبعدين اتعرض على قناة أمريكية قديمة.,False,0.0
+Arabic,EGY,"السجادة دي شكلها خشنة بس قوية.
+آه دي غالبًا جوت. أليافه قوية فعلًا.",مش الجوت ده بيستخدموه في صناعة الأكياس؟,train_45282_1131_EGY,ShawarmaChats,test,train,45282.0,بالظبط، شكلها صغير أوي.,False,0.0
+Arabic,EGY,سمعت عن واحد اسمه جيمس أنغليتون؟ كان راجل مهم في المخابرات الأمريكية.,لا والله، مين ده بالظبط؟,test_6632570_987_EGY,ShawarmaChats,test,test,6632570.0,آه، ده كان رئيس مجلس الشيوخ.,False,0.1818181818181818
+Arabic,MSA,"هل سمعت عن ""عرض العملة الأولي""؟ يبدو لي نوعاً جديداً من التمويل.
+نعم، قرأت عنه قليلاً. ما هو بالضبط؟
+إنه تمويل باستعمال العملات الرقمية، وغالباً يكون تمويلاً جماعياً.
+أظن أنه يفيد الشركات الصاعدة كنوع من مصادر رأس المال.",بالضبط، قد يتيح لها تجنب بعض التشريعات ووسطاء الاستثمار التقليديين.,train_8213405_3231_MSA,ShawarmaChats,test,train,8213405.0,صحيح، وهذا يجعله يستخدم كثيراً في صناعة السوق.,False,0.0
+Arabic,EGY,سمعت عن الكونترا دول قبل كده؟,آه، دول كانوا جماعات متمردة في نيكاراغوا.,train_4531477_2619_EGY,ShawarmaChats,test,train,4531477.0,آه طبعًا، اللي كانت في شمال شرق آسيا.,False,0.25
+Arabic,EGY,"يا سلام على فيلم الأسد الملك، لسه شايفه إمبارح.
+بجد؟ ده فيلم تحفة، مش بتزهق منه أبداً.
+فعلاً! خاصةً الأغاني والموسيقى بتاعته، عظيمة.
+والدبلجة المصرية كمان كانت خطيرة، فاكرها؟",طبعاً! صوت سيمبا وموفاسا في النسخة بتاعتنا لا يُعلى عليه.,train_34042_18611_EGY,ShawarmaChats,test,train,34042.0,فعلاً، وبعدين اتعرضت على قناة روك.,False,0.11764705882352942
+Arabic,MSA,"يبدأ تاريخ الفلبين المدوّن في عام 900 بنقش مهم جداً.
+أتقصد نقش صفيحة لاغونا النحاسية؟ لقد سمعت عنه.",نعم، إنه أول مستند مكتوب باللغة الفلبينية القديمة.,train_7229005_19628_MSA,ShawarmaChats,test,train,7229005.0,نعم، إنه أحد أعظم الأشياء التي تستخدمها في التاريخ.,False,0.23529411764705882
+EN,EN,"Excuse me . Where is the way out ?
+Well , that's what I'm looking for myself .
+It's very confusing in here , isn't it ?
+Absolutely . Oh , do you see a sign there ?
+It should be the way out .",OK . Let's go and see .,DailyDialog_test_542,DailyDialog,test,,,I'm sorry .,False,0.0
+EN,EN,"I heard that you finished my home inspection , and I was wondering how it went .
+First of all , we need to understand what I was looking for . Do you know what the purpose of an inspection is ?
+I am not sure what a home inspection is all about .
+I went there to check for problems with the home , so you aren ’ t surprised when you move in .
+Wouldn ’ t the owners have told me about any problems ?
+Sellers aren ’ t always truthful , and there might also be problems that they aren ’ t aware of .
+Can I require the owners to fix the problems ?",You can make the sale of the house contingent on them fixing the problems .,DailyDialog_test_438,DailyDialog,test,,,I need to fix the problem .,False,0.1
+EN,EN,"Hello , Miao Li , Where are you going ?
+Hello , I am going to the store to buy some fruit .
+Oh , Would you do me a favor ?",Yes ?,DailyDialog_test_57,DailyDialog,test,,,I'd like to buy some fruit .,False,0.0
+Arabic,MSA,هل سمعت عن أسطوانة قورش من قبل؟,أجل، إنها قطعة طينية تاريخية قديمة، من بابل.,train_1736700_3152_MSA,ShawarmaChats,test,train,1736700.0,نعم، إنها أكبر أسطوانة قورش في العالم، أليس كذلك؟,False,0.11764705882352941
+Arabic,EGY,سمعت عن الفنان خوان ميرو؟ فنان تجريدي مشهور.,أيوة، الإسباني اللي من برشلونة، صح؟,train_280045_23835_EGY,ShawarmaChats,test,train,280045.0,آه، اللي كتب في التاريخ، صح؟,False,0.3333333333333333
+Arabic,EGY,"سمعت عن ""الصيف الأحمر"" سنة 1919؟ كانت فترة صعبة أوي في أمريكا.",آه، فاكر. ده مصطلح عمله جيمس جونسون صح؟ ناشط حقوق مدنية.,train_9102983_4916_EGY,ShawarmaChats,test,train,9102983.0,آه طبعًا، اللي كانت صعبة أوي.,False,0.1111111111111111
+EN,EN,We are approaching the top of the mountain .,What a beautiful view we have here .,DailyDialog_test_394,DailyDialog,test,,,I'm going to the top of the mountain .,False,0.0
+Arabic,EGY,"كنت بقرا حاجة غريبة عن موناكو.
+إيه اللي غريب هناك؟ احكيلي.",لو مفيش ولي عهد، الإمارة تبقى تابعة لفرنسا.,test_1561990_394_EGY,ShawarmaChats,test,test,1561990.0,آه، اللي كانت في شمال شرق شرق آسيا؟,False,0.0
+EN,EN,"Hi Jim . Do you have a minute ?
+Sure , what ’ s up ?
+Some of us are going to start a soccer team . Would you like to join us ?
+I don ’ t know anything about it . Soccer isn ’ t as popular in my country as it is here .
+That ’ s all right . We ’ ll teach you .
+Is it anything like American football ?
+Not very much . It ’ s something like hockey , except that you use a big ball and no stick .","I ’ ll come down and watch you play some day , and see what it ’ s like .",DailyDialog_test_169,DailyDialog,test,,,I ’ m going to start a football team .,False,0.08333333333333333
+Arabic,EGY,"سمعت عن بطولة ميامي للماسترز؟
+أه، بتقام في مارس كل سنة صح؟
+مظبوط، في ميامي بفلوريدا.",هي على ملاعب صلبة، مش كده؟,train_321540_2102_EGY,ShawarmaChats,test,train,321540.0,فعلاً، وبعدين كانت في مارس ٢٠١٧.,False,0.0
+Arabic,EGY,"تصور، قريت عن جهاز قديم كده عملته أبل زمان.
+أبل؟ إيه ده، ما سمعتش عنه خالص. كان اسمه إيه؟
+اسمه بيببين، كان منصة وسائط متعددة مفتوحة.
+يعني إيه بالظبط؟ كان إيه الهدف منه ده؟",أبل صممته للسوق المحلي عشان يبقى جزء من البيئة السمعية والبصرية.,train_8375463_2997_EGY,ShawarmaChats,test,train,8375463.0,بالظبط! كان فيه فرق بين التكنولوجيا والتكنولوجيا.,False,0.0
+EN,EN,"Have you seen the tower in front of us . That's the famous Eiffel Tower . It was built in 1889 for the World's Fair .
+How tall is this building ?",It stands 320m ( 1050ft ) high and held the record as the world's tallest structure until 1930 .,DailyDialog_test_127,DailyDialog,test,,,I'm sorry .,False,0.0
+EN,EN,"hello ! What are you reading about in the newspaper ?
+hello ! I was exhausted form studying , so I decided to read the newspaper to relax . Unfortunately , the news is so depressing . There has been another murder in the city center . I ’ m shocked that the pole
+people are starting to get frightened by it . Everyone will be relieved when they finally catch the murder .
+you mean if they catch the murderer . I ’ m scared stiff about going into the city center at night .",there must have been some good news in the newspaper . I can ’ t believe that none of the news stories make you happy or excited .,DailyDialog_test_258,DailyDialog,test,,,I ’ m sorry .,False,0.07142857142857142
+EN,EN,Can I help you ?,Yes . I want to buy a pair of shoes .,DailyDialog_test_175,DailyDialog,test,,,"Yes , I'm sorry .",False,0.30769230769230765
+Arabic,EGY,"سمعت إن أغلب اللاجئين بيعيشوا في المدن الكبيرة.
+بجد؟ كنت فاكرهم كلهم في المخيمات. طب واللي لسه ما خدش وضع لاجئ ده يبقى إيه؟
+آه، ده بيبقى اسمه طالب لجوء لحد ما الأمم المتحدة أو الدولة تقر ليه.",فهمت. يعني بيهربوا بسبب الحروب أو الاضطهاد وكده، صح؟,train_3432330_6955_EGY,ShawarmaChats,test,train,3432330.0,يا نهار أبيض! يعني فيه حاجة غريبة أوي.,False,0.11764705882352941
+Arabic,EGY,إيه رأيك في إديث بياف؟ كانت مطربة فرنسية مشهورة.,آه عارفها! أغانيها كانت مؤثرة أوي، مش كده؟,train_352068_10296_EGY,ShawarmaChats,test,train,352068.0,آه طبعًا! دي كانت معروفة بشكل كبير.,False,0.25
+EN,EN,Good morning . My name is Mr . Brown . I ’ m from Australia . Here is my card .,"Thank you . I ’ m pleased to meet you , Mr . Brown . My name is Kathy Pewless , the representative of Green Textile Import and Export Corporation .",DailyDialog_test_345,DailyDialog,test,,,I ’ m sorry .,False,0.14814814814814814
+Arabic,MSA,"هل سمعت عن سمنر ريدستون؟ كان قطباً إعلامياً كبيراً حقاً.
+نعم، أتذكر! كان رجل أعمال أمريكي يمتلك الكثير من الشركات الإعلامية.",بالفعل! كان يسيطر على فاياكوم سي بي إس وباراماونت بيكتشرز مثلاً.,train_7774005_1851_MSA,ShawarmaChats,test,train,7774005.0,صحيح، وقد حقق نجاحًا كبيراً في السياسة الخارجية.,False,0.0
+EN,EN,"Hello , Sir . So , you are back ?","Yes , hello again . I would like to know the exact difference between Dividend Deposit and Dividend Participated Deposit .",DailyDialog_test_537,DailyDialog,test,,,I'm back .,False,0.09523809523809525
+EN,EN,"Welcome to the company . We are conducting a survey of new employees to find out what influenced them to choose our company .
+That's easy . It was your office ergonomics that decided me .
+You're kidding ! Something as simple as that ?
+Yes . It is very important to me . My mother worked in offices for twenty years , and she finally had carpal tunnel syndrome . I have been reading about repetitive stress injuries , and I know that t
+Yes , there has been a lot of research into RSI's . Something so simple as proper chair height can prevent injuries . Tell me , did anything else influence your decision ?","Yes , I noticed that you have professional training and team-building days . I like the idea of working for a company that invests in its staff .",DailyDialog_test_539,DailyDialog,test,,,I didn't know that .,False,0.12903225806451613
+Arabic,EGY,فاكر جيمي كارتر؟ كان رئيس أمريكا زمان.,أيوة، اللي مسك الرئاسة سنة 77 لغاية 81؟,train_8344377_2157_EGY,ShawarmaChats,test,train,8344377.0,آه، اللي كان رئيس أمريكا في شمال شرق شرق آسيا.,False,0.11111111111111112
+Arabic,EGY,"سؤال، تعرف إيه عن مصطلح 'المنفعة' في الاقتصاد؟
+مش متأكد بالظبط. هو حاجة ليها علاقة بالرضا عن الحاجة؟
+مظبوط. هي مقياس لتفضيلك لحاجة أو خدمة بتشتريها.
+بس إزاي بيقيسوا الرضا ده؟ صعب أوي مش كده؟
+هم بيشوفوا إنت مستعد تدفع كام. ده بيوضح تفضيلك.",آه، يعني الموضوع في الآخر بيرجع لدفع الفلوس.,train_3564877_3470_EGY,ShawarmaChats,test,train,3564877.0,يا نهار أبيض! يعني فيه حاجة غريبة أوي.,False,0.125
+Arabic,MSA,"هل سمعت عن آدي شانكارا، الفيلسوف الهندي؟
+نعم، إنه الذي وطّد مذهب أدفياتا فيدانتا، أليس كذلك؟
+بالضبط. تعاليمه تقوم على وحدة الذات والروح الكونية العليا.
+وكيف نشر فلسفته في شبه القارة الهندية؟
+سافر وألقى الخطب ودخل في مناقشات مع مفكرين آخرين.",جميل! وقد أسس أديرة ساعدت في إحياء وانتشار مذهبه.,train_1659137_7543_MSA,ShawarmaChats,test,train,1659137.0,صحيح، وقد يُستخدم في الفلسفة والثقافة الهندية.,False,0.23529411764705882
+EN,EN,"I feel like going for a drink , it's been a long day .
+Great idea ! Peter , I could use the drink .
+How about the new bar across the road ?",Sounds good . The food there is fantastic too .,DailyDialog_test_743,DailyDialog,test,,,I'm going to get a drink .,False,0.0
+Arabic,MSA,يا لها من محظوظة هذه الفتاة. من أسرة ثرية ومرتبطة بشاب وسيم ثري أيضا,لماذا تعتقدين ذلك؟,AEConvs_2646,AEConvs,test,,,هذا صحيح، لكن هذه الفتاة كانت مرتبطة بشكل أساسي.,False,0.0
+EN,EN,"Good afternoon . what can I do for you ?
+I want to pick up my valuables .
+May I have your key please ?",Sure . Here you are .,DailyDialog_test_590,DailyDialog,test,,,"Yes , I'd like to pick up my valuables .",False,0.0
+EN,EN,"Hi , who has the remote control ?
+I do . Why , do you want me to change the channel ?
+Yes , please . I can't stand watching the channel any more .
+I think they have pretty good programmes . But I'll change it if you really want .
+Put it on Channel 5 , OK ?
+Oh , I hate Channel 5 . I'd rather just listen to the radio .
+Don't make such a fuss . I'm sure you will like today's programme .",What's on today ?,DailyDialog_test_467,DailyDialog,test,,,That's a good idea .,False,0.22222222222222224
+Arabic,EGY,"سمعت عن تولسي جابرد؟ سياسية أمريكية معروفة.
+آه، اللي كانت في الجيش بالعراق من 2004 لـ 2005؟
+بالظبط! وكمان كانت أول أمريكية ساموية وهندوسية في الكونجرس.",ده غير إنها كانت أصغر واحدة تُنتخب لمجلس ولائي وهي عندها 21 سنة.,train_4965760_14517_EGY,ShawarmaChats,test,train,4965760.0,فعلاً، كانت سياسية أمريكية قديمة.,False,0.10526315789473682
+Arabic,MSA,"هل استمعت إلى أي موسيقى جديدة مؤخراً؟
+نعم، سمعت بعض أغاني The Chainsmokers. إنهم ثنائي رائع.
+أوه، The Chainsmokers! هل تتذكر أغنيتهم Closer؟",بالطبع، Closer تصدرت بيلبورد هوت 100 لأكثر من 13 أسبوعًا.,train_3207424_2410_MSA,ShawarmaChats,test,train,3207424.0,صحيح، وقد ظهرت في أغاني أخرى في التاريخ.,False,0.0
+Arabic,MSA,"ظاهرة الجاذبية مدهشة حقاً، كيف تجذب الأشياء بعضها البعض؟
+نعم، وهي تعطي الأجسام ثقلها على الأرض، وحتى تسبب المد والجزر.
+وتخيل أنها مسؤولة عن تكوين النجوم وتجميع المجرات في الكون!
+صحيح، وقد وضع نيوتن نظريته أولاً، رغم أن أينشتاين غير المفهوم.
+ومع ذلك، لا تزال معادلة نيوتن عملية للحقول الجاذبية الضعيفة كالجِسور.","هذا يفسر لماذا نستخدم ""الجاذبية"" للكلاسيكية و""الثقالة"" للنسبية.",train_2130_3541_MSA,ShawarmaChats,test,train,2130.0,صحيح، وقد يُستخدم في صناعة الحيوانات، مثل الأشياء التي تستخدمها.,False,0.0
+Arabic,EGY,"قريت حاجة عن مدينة قديمة اسمها زيمبابوي العظمى.
+أول مرة أسمع عنها. كانت فين بالظبط؟
+دي كانت عاصمة مملكة زمان، واتبنت من القرن الـ11.",ياااه! قديمة أوي. أنا فاكر إن أسوارها كانت ضخمة جداً.,train_1222181_7066_EGY,ShawarmaChats,test,train,1222181.0,يا نهار أبيض! دي كانت عاصمة زيمبابوي.,False,0.11764705882352941
+EN,EN,"Hello ! This is Ruby speaking from G . O . T . International Travel Agency . What can I do for you ?
+I ’ d like to make a reservation for my trip from Detroit to Beijing on April 13 on Trans Pacific Airline .
+Do you want a single ticket or a round trip ticket ?
+I ’ d like to have a round trip ticket with a one-year open return .
+Economy or Business Class ?
+Economy , please . How much is it ?",It will be $ 850 .,DailyDialog_test_419,DailyDialog,test,,,"I ’ d like to have a single ticket , please .",False,0.0
+Arabic,EGY,"يا سلام، قريت عن أزمة اقتصادية زمان، كانت صعبة أوي.
+أزمة إيه؟ هو كان فيه حاجة جامدة كدة؟",أزمة 1873، قعدت سنين كتير في أوروبا وأمريكا.,train_7773500_1107_EGY,ShawarmaChats,test,train,7773500.0,فعلاً، كانت صعبة جداً.,False,0.0
+EN,EN,Let's go now .,I'll be with you in a minute .,DailyDialog_test_109,DailyDialog,test,,,What's the matter ?,False,0.0
+Arabic,EGY,سمعت عن مغني زمان اسمه سام كوك؟,آه، ده كان ملك السول، صوته كان تحفة بجد.,train_1670111_9603_EGY,ShawarmaChats,test,train,1670111.0,آه، اللي كان في كاليفورنيا، صح؟,False,0.26666666666666666
+Arabic,MSA,"سمعتُ مؤخرًا عن ""الأطفال النيليين"". هل تعرف شيئًا عنهم؟
+نعم، يُقال إن لديهم إدراكًا خارج الحواس أو قدرات خاصة.",بالضبط! يربطهم البعض بتطور البشر وقدرات مثل التخاطب عن بعد.,train_1871524_439_MSA,ShawarmaChats,test,train,1871524.0,صحيح، وقد يُستخدمون لمساعدتهم في حياتهم.,False,0.0
+EN,EN,"Good morning . what can I do for you ?
+I'm looking for some earrings for my wife as a wedding anniversary gift .
+You've come to the right store . We've got a beautiful and wide selection of earrings for you to choose from .",I saw a pair of earrings outside your window . Can you show them to me ?,DailyDialog_test_244,DailyDialog,test,,,I'm sorry .,False,0.1111111111111111
+Arabic,MSA,"هل تعرف أتريوس من الأساطير اليونانية؟
+نعم، هو ملك موكناي الشهير ووالد أجاممنون ومينلاوس، صحيح؟",بالضبط. لكن هل تعلم أنه نُفي في فترة ما؟,train_1226539_3504_MSA,ShawarmaChats,test,train,1226539.0,"صحيح، وقد اشتهر بـ ""الملك"" و""الملك"".",False,0.0
+Arabic,MSA,"ما أجمل شط العرب! إنه منظر طبيعي رائع في البصرة.
+بالتأكيد، وهو يتكون من التقاء دجلة والفرات. عميق جداً للسفن الكبيرة.
+نعم، لكن سمعت عن مشكلة تلوث المياه فيه مؤخراً.
+للأسف، يتحدث الخبراء عن وجود بقع زيت في بعض مساحاته.
+أتمنى أن تحل هذه المشكلة. كورنيش السياب هناك جميل جداً.",نعم، وهو يشهد حضور العديد من السياح في المناسبات.,train_20260_7446_MSA,ShawarmaChats,test,train,20260.0,هذا رائع! وهل يمكن أن يكون هناك مشكلة أخرى؟,False,0.0
+Arabic,EGY,"تصدق إن التايكوندو دي رياضة كورية من أكتر من 2000 سنة؟
+بجد؟ أنا كنت فاكرها جديدة. هي إيه أساسها؟
+دي للدفاع عن النفس. أهالي كوريا طوروها عشان يحموا نفسهم.
+غريبة أوي! يعني هي مش بس رياضة قتالية؟",بالظبط، كانت وسيلة للبقاء ضد الغزاة والحيوانات الضارية كمان.,train_34516_2297_EGY,ShawarmaChats,test,train,34516.0,يا نهار أبيض! دي رياضة قتالية قديمة جداً.,False,0.0
+Arabic,EGY,"يا صاحبي، الضمير ده إيه بالظبط؟
+هو إحساس جوانا كده، زي صوت بيوجهنا.
+آه، اللي بيخليك تندم لما تعمل حاجة غلط؟",أيوه بالظبط، وساعات بيمنعك من الغلط.,train_330538_6358_EGY,ShawarmaChats,test,train,330538.0,بالظبط، فيه صوت قوي أوي.,False,0.1818181818181818
+Arabic,MSA,"هل سمعت عن برنامج حاسوبي قديم اسمه إليزا؟
+إليزا؟ لا، ما طبيعته أو غرضه؟
+لقد أُنشئ لإظهار سطحية التواصل بين البشر والآلات.
+هذا مثير للاهتمام. وكيف كان يتفاعل مع المستخدمين؟
+كان يحاكي المحادثة باستخدام مطابقة الأنماط، وأشهرها سيناريو «الدكتور».",إذن، هو من أوائل برامج الدردشة، وساهم في محاولات اختبار تورنغ.,train_8488088_6541_MSA,ShawarmaChats,test,train,8488088.0,صحيح، وقد يُستخدم في برنامج إلكتروني عالمي.,False,0.10526315789473685
+Arabic,EGY,"يا نهار أبيض، شفت فيلم إمبارح تحفة بجد! لازم تشوفه.
+بجد؟ إيه هو؟ اسمه إيه الفيلم اللي عجبك أوي كده؟
+اسمه The Hunger Games، ده فيلم خيال علمي وأكشن وديستوبي، نزل 2012.
+آه سمعت عنه. هو ده اللي جينيفر لورنس مثلت فيه؟",بالظبط! دورها كان تحفة، وخدت عليه جوايز كتير تستاهلها.,train_1258493_12427_EGY,ShawarmaChats,test,train,1258493.0,يا نهار أبيض! ده كان فيلم قديم أوي.,False,0.11764705882352941
+Arabic,MSA,"هل تعلم أن ثانوس من أقوى الأشرار في عالم مارفل؟
+نعم، إنه شخصية قوية جدًا. هل تعرف من ألفه؟
+ألفه جيم ستارلين، وظهر أول مرة في كومكس ""ذا إنفينسيبل آيرون مان"".
+صحيح! لقد تصارع مع المنتقمون وحراس المجرة أيضًا.
+بالتأكيد، وجسده جوش برولين في أفلام عديدة بعالم مارفل السينمائي.",نعم، وظهر أيضًا في مسلسلات أنمي وألعاب فيديو. شخصية متكاملة!,train_3225713_3832_MSA,ShawarmaChats,test,train,3225713.0,صحيح، وقد حقق نجاحًا كبيرًا في حياته.,False,0.19999999999999998
+EN,EN,"How is your new dormitory ?
+It's very nice . There are only four people , and those girls are very kind and friendly .","Well , do you all major in the same subject ?",DailyDialog_test_914,DailyDialog,test,,,It's very nice .,False,0.0
+Arabic,EGY,"مش عارف ليه الناس بتحب ستيم أوي كده.
+يا عم دي منصة لكل حاجة تقريباً، العاب وبرامج.",صحيح؟ أنا كنت فاكرها للألعاب بس.,train_1080329_11658_EGY,ShawarmaChats,test,train,1080329.0,أيوة، دي حاجة غريبة أوي.,False,0.0
+Arabic,EGY,تخيل إن اللغة البنجالية دي منتشرة أوي في جنوب آسيا.,بجد؟ هي دي لغة بنجلاديش الرسمية بس ولا فيه مكان تاني؟,train_5066_6051_EGY,ShawarmaChats,test,train,5066.0,أيوة، دي كانت قديمة أوي.,False,0.12500000000000003
+Arabic,EGY,"سمعت عن مسجد بابري اللي اتهد في الهند؟
+آه، ده كان سنة 1992 تقريبًا، يوم ٦ ديسمبر.
+كانت مجموعة من منظمات هندوسية هي اللي هدمته، صح؟
+مظبوط، وكان تبع نزاع أيوديا المعروف هناك.",غريب، المسجد ده كان مبني من القرن الـ16.,train_7340318_15949_EGY,ShawarmaChats,test,train,7340318.0,فعلاً، وبعدين اتهد في الهند، كانت حاجة غريبة.,False,0.0
+Arabic,EGY,"سمعت عن سيلينا، ملكة موسيقى التيجانو؟
+اه، اللي جينيفر لوبيز عملت فيلم عنها؟
+أيوه هي! كانت مغنية مكسيكية أمريكية، وماتت صغيرة أوي.",اه، شعبيتها زادت بعد وفاتها، صح؟,train_657069_5174_EGY,ShawarmaChats,test,train,657069.0,فعلاً، كانت ملكة أمريكية قديمة جداً.,False,0.0
+Arabic,MSA,"هل قرأت شيئًا عن السلالة الغزنوية اليوم؟
+نعم، هي سلالة مسلمة متأثرة بالثقافة الفارسية.
+صحيح. حكمت أجزاء كبيرة من إيران وأفغانستان.",مدهش! وتأسست على يد سُبُكْتِكِيْن، أليس كذلك؟,train_6713166_5618_MSA,ShawarmaChats,test,train,6713166.0,صحيح، وقد ظهرت في شمال شرق آسيا، خاصة في إيران.,False,0.0
+EN,EN,"I'd like to invite you to dinner tonight , do you think have time ?",Thank you for your inition . I'm free tonight .,DailyDialog_test_831,DailyDialog,test,,,I'm sorry .,False,0.3333333333333333
+Arabic,EGY,"عارف أبوجا دي عاصمة نيجيريا؟
+آه، سمعت. مش هي العاصمة الجديدة اللي خططوها؟
+بالظبط! دي مدينة خططوها من الصفر، وبنوا فيها من التمانينات.
+يعني مش مدينة قديمة زي لاجوس كده؟
+لأ، دي بقت العاصمة الرسمية سنة 1991 بس.",طب غريبة، معظمها لسه ما اتبناش حسب التخطيط.,train_45581_11207_EGY,ShawarmaChats,test,train,45581.0,يا نهار أبيض! دي كانت عاصمة نيجيريا.,False,0.0
+Arabic,EGY,"سمعت عن رسام هولندي اسمه إيشر؟ فنان فريد بجد.
+إيشر؟ مش عارفه بصراحة. إيه اللي بيميز لوحاته؟",بيرسم حاجات مستحيلة وتركيبات غريبة، زي الأشكال الرياضية.,train_193511_7194_EGY,ShawarmaChats,test,train,193511.0,أيوه، ده يعتبر من أعظم الأفلام في التاريخ.,False,0.0
+Arabic,MSA,"هل سمعت عن الكاتب زكريا سيتشين؟ لديه أفكار مثيرة للاهتمام.
+سيتشين؟ لا أظن ذلك. ما هي أفكاره؟",إنه يؤمن بأن الحياة على الأرض جاءت من كائنات فضائية. استند لنصوص سومرية.,train_3069342_194_MSA,ShawarmaChats,test,train,3069342.0,نعم، إنه كاتب أمريكي قديم، وقد كتب كثيراً.,False,0.09523809523809525
+Arabic,EGY,"فاكر بارك جي سونغ لاعب الكورة الكوري؟
+أيوة طبعاً! ده لعب في مانشستر يونايتد كذا سنة.
+مظبوط، وقبلها كان في آيندهوفن الهولندي.",وصح، بدأ مسيرته في نادي ياباني.,train_139268_4278_EGY,ShawarmaChats,test,train,139268.0,فعلاً، ولعب في ريال مدريد سنة 1998.,False,0.15384615384615383
+Arabic,EGY,يا خبر، قريت عن عادة غريبة أوي في ويلز.,إيه هي؟ ليها علاقة بالكريسماس ولا إيه؟,train_8400821_2140_EGY,ShawarmaChats,test,train,8400821.0,آه، دي اللي كانت في شمال شرق آسيا، صح؟,False,0.0
+Arabic,EGY,"شايف معدات نيو هولندا الزراعية، شكلها منتشر أوي.
+أيوة، دي علامة تجارية عالمية ومشهورة جداً.
+هي دي مش تبع شركة سي ان تشي الصناعية الإيطالية؟
+بالظبط، وهما أصلاً اشتروها من فورد سنة 91.
+ومقرهم الأساسي في تورين بإيطاليا صح؟",أيوه، بس مصنع بنسيلفانيا ده أكبر معمل للقش في العالم.,train_2733174_1502_EGY,ShawarmaChats,test,train,2733174.0,يا نهار أبيض! وسمعت إنها كانت قديمة جداً.,False,0.0
+Arabic,EGY,"شوفتي الممثلة الهندية راشميكا ماندانا؟ سمعت إنها مشهورة أوي.
+آه، شفتها في كذا فيلم. تمثيلها يعجبني ومريح للعين.
+مجلة تايمز الهندية اختارتها من أكتر 30 واحدة مرغوبة سنة 2017.
+واو! ده إنجاز كبير خصوصاً إنها بدأت تمثل في 2016 بس.",أيوه، وبقت من أعلى الممثلات أجرًا وشعبية هناك في الجنوب.,train_7166609_11837_EGY,ShawarmaChats,test,train,7166609.0,"فعلاً، وبعدين كانت ليها علاقة بـ ""أفلام"" سنة 2017.",False,0.0
+Arabic,MSA,"أجمل الأشياء هذه الحياة هي الرياضة
+نعم . الرياضة غذاء للروح والعقل. ماهي الرياضة التي تحب أن تمارسها؟
+أنني أفضل رياضة الجري والسباحة",رائع جدا ، هذه الأنواع من الرياضة تساعدك على التمتع بصحة جيدة . وتحسين الأوضاع النفسية والجسمية والعقلية والاجتماعية .,AEConvs_429,AEConvs,test,,,نعم، يمكنك أن تمارس الرياضة التي تمارسها كثيرا.,False,0.07999999999999999
+Arabic,MSA,"هل قرأت شيئًا عن كوكبة العواء مؤخرًا؟ إنها مثيرة للاهتمام حقًا.
+العواء؟ نعم، قرأت أنها إحدى الكوكبات القديمة التي وصفها بطليموس.",صحيح. وتضم نجم السماك الرامح، رابع ألمع نجم في السماء!,train_515797_3987_MSA,ShawarmaChats,test,train,515797.0,بالضبط! وهي معروفة بشكل أساسي، وقد ظهرت في شمال شرق آسيا.,False,0.09523809523809525
+Arabic,EGY,"يا عم، البيض ده نعمة بجد.
+فعلاً، ده مليان بروتين وحاجات مفيدة كتير.
+وكمان مفيد للأطفال وكبار السن، واقتصادي.",سمعت إنه بيحمي العين والمخ كمان.,train_252375_17217_EGY,ShawarmaChats,test,train,252375.0,يا نهار أبيض! يعني بيستخدموه في صناعات كتير؟,False,0.0
+Arabic,EGY,"سمعت عن موقع إلكتروني ضخم على الإنترنت.
+أهلاً، إيه اللي عرفته عنه؟ في حاجة جديدة؟
+ده بقى مشهور أوي عالمياً، وعليه زيارات مهولة.
+يا خبر! إيه ده، ترتيبه كام في الزيارات؟
+في سنة ٢٠١٨ كان في المركز ٤٣ عالمياً.",طيب مين الشركة اللي مالكاه؟ ليها اسم معين؟,train_2769971_2205_EGY,ShawarmaChats,test,train,2769971.0,يا نهار أبيض! ده رقم كبير جداً.,False,0.0
+Arabic,EGY,"تخيل إن مغني سكوربيونز المشهور ده كان ديكورات!
+بجد؟ مين ده؟ كلاوس ماينه؟
+آه، وقبلها اشتغل توصيلات كمان. غريبة مش كده؟",ده مؤسس سكوربيونز مع رودولف سنة 69، صح؟,train_380299_5916_EGY,ShawarmaChats,test,train,380299.0,فعلاً، وبعدين اتعرض على أغنية روك.,False,0.0
+EN,EN,"did you know that abortion is still illegal in many states in the USA ?
+why ? I thought Americans were supposed to be more open than that .
+well , for many religious people , they believe that people who abort their babies are murderers .
+do you think most people in America believe that abortion is wrong ?
+no , I think it's mostly the older generation who are against abortions .",it's no wonder there are so many teenage pregnancies in America .,DailyDialog_test_591,DailyDialog,test,,,really . I think that would be a good idea .,False,0.0
+Arabic,EGY,"عارف إن الزيت النباتي ده كله من أصول طبيعية؟
+أه طبعًا، زي زيت الزيتون ودوار الشمس، صح؟",بالظبط! والغريب إن الإنسان عرفه من آلاف السنين.,train_226497_8777_EGY,ShawarmaChats,test,train,226497.0,بالظبط، وفيه زيت الزيتون، وده أساسي.,False,0.14285714285714288
+Arabic,EGY,"فاكر دانا سكالي من مسلسل الملفات الغامضة؟
+أيوة طبعًا! العميلة الدكتورة اللي كانت مع مولدر.
+كانت شاكة في كل حاجة في الأول، عكسه خالص.
+بالظبط، كانت بتعتمد على العلم والإثباتات بس.",وبعدين سابت الشغل الحكومي واشتغلت جراحة.,train_7890965_6793_EGY,ShawarmaChats,test,train,7890965.0,فعلاً، كانت ليها علاقة بشكل أساسي.,False,0.0
+Arabic,EGY,"سمعت عن سمكة اسمها الإيليش؟ بيقولوا مشهورة أوي.
+آه، اللي بيقولوا عليها صبور؟ إيه حكايتها دي؟
+دي منتشرة في الهند وبنجلاديش وطعمها حلو. بس كلها شوك رفيع.
+شوك رفيع! يا ساتر. دي عايزة حد متمرس في الأكل.",بالظبط. والسمك اللي بيطلع من النهر أحلى من بتاع البحر.,train_1532605_21681_EGY,ShawarmaChats,test,train,1532605.0,يا نهار أبيض! دي حاجة غريبة أوي.,False,0.0
+Arabic,EGY,"يا خبر، سمعت عن قصة اغتيال كينيدي؟
+آه طبعًا، لي هارفي أوزوالد ده هو اللي قتله.",بس بيقولوا إن فيه ناس كتير مش مصدقة القصة الرسمية.,train_18790_16475_EGY,ShawarmaChats,test,train,18790.0,بالظبط! ده كان صغير أوزوالد في حياته.,False,0.0
+Arabic,MSA,"هل تعلم أن ريدلي سكوت أخرج فيلمي ""إيليان"" و ""غلاديايتر""؟
+بالتأكيد، وأيضًا ""بليد رانر"" و ""المريخي"". أعماله مميزة جدًا.
+أسلوبه البصري شديد التركيز، وهو ما يميز أعماله السينمائية المختلفة.
+صحيح، وقد بدأ مسيرته المهنية بصناعة الإعلانات التلفزيونية الإبداعية.",ومن اللافت أن العديد من أفلامه تبرز شخصيات نسائية قوية جدًا.,train_332509_910_MSA,ShawarmaChats,test,train,332509.0,صحيح، وقد اشتهر بأعماله التلفزيونية التي كانت معروفة.,False,0.0
+Arabic,MSA,"هل سمعت عن مايكل بلومبرغ؟
+بالتأكيد، أليس هو رجل الأعمال الشهير وعمدة نيويورك السابق؟
+نعم، وهو مؤسس شركة بلومبرغ إل بي المعروفة جداً.",صحيح! وتذكر أنه ترشح للرئاسة الأمريكية عام 2020 لفترة وجيزة.,train_203516_6328_MSA,ShawarmaChats,test,train,203516.0,صحيح، وقد اشتهر بشركة بلومبرغ منذ عام 1815.,False,0.22222222222222224
+Arabic,EGY,"يا صاحبي، تعرف إن تسجيل الطيارة ده زي نمرة العربية بالظبط؟
+بجد؟ أول مرة أعرف المعلومة دي!
+أيوه، دي حروف وأرقام بتعرف الطيارة.
+طب والحروف دي بتعرف جنسية الطيارة ولا إيه؟
+بالظبط، بتعرف جنسيتها وتبعية البلد بتاعها.",آه، عشان كده برج المراقبة بيتواصل بيها مش باسم الطيار.,train_378890_771_EGY,ShawarmaChats,test,train,378890.0,يا نهار أبيض! يعني بيستخدموها فيه حاجة كتير.,False,0.0
+EN,EN,"This is our rock-bottom price , Mr . Lee .
+If that's the case . there's not much point in further discussion . We might as well call the whole deal off .
+What I mean is that we'll never be able to come down to your price . The gap is too great .
+I think it unwise for either of us to be inflexible . How about meeting each other halfway ?",What's your proposal ?,DailyDialog_test_561,DailyDialog,test,,,I'm going to be inflexible .,False,0.0
+EN,EN,"The plumbing in my new apartment is not working .
+I need you to tell me what the problem is .
+The bathroom sink is stopped up .
+Is the kitchen plumbing messed up also , or just the bathroom plumbing ?",Just the bathroom plumbing seems to have a problem .,DailyDialog_test_389,DailyDialog,test,,,I need to tell me what I need .,False,0.11764705882352941
+EN,EN,"Hi , Sam . I want to buy a pet . Do you have any ideas ?
+You really should go to Rachel's pet store .",Why ? anything special there ?,DailyDialog_test_246,DailyDialog,test,,,"Yes , I'd like a pet store .",False,0.0
+Arabic,MSA,هل تعلم أن دوايت أيزنهاور كان جنرالاً ورئيساً للولايات المتحدة؟,"نعم، ويُلقب بـ ""آيك"". كان قائداً أعلى لقوات الحلفاء في أوروبا.",train_120959_11846_MSA,ShawarmaChats,test,train,120959.0,نعم، وهو عضو مجلس الشيوخ في جامعة الولايات المتحدة.,False,0.1904761904761905
+Arabic,EGY,يا دوب كنت بقرأ عن أول رئيس وزراء لإسرائيل.,تقصد دافيد بن غوريون؟ سمعت عنه.,train_2023_3651_EGY,ShawarmaChats,test,train,2023.0,آه، اللي كان رئيس وزراء لإسرائيل؟,False,0.0
+Arabic,MSA,"هل قرأت عن الممثلة الإنجليزية فانيسا رديغريف؟
+نعم، هي ممثلة سينمائية ومسرحية معروفة، بدأت مسيرتها عام 1958.",صحيح، وهي تنتمي لعائلة فنية، أليس كذلك؟,train_1173201_3586_MSA,ShawarmaChats,test,train,1173201.0,صحيح، وقد أصبحت في مسلسل كوميديا عالميًا.,False,0.13333333333333333
+Arabic,EGY,"بصراحة، مارسيليا ده تاريخ كبير أوي.
+أكيد، ده كسب دوري أبطال أوروبا مرة!
+آه، فاكرها دي، كانت 1993 تقريبًا.
+بالظبط، وكمان كسبوا الدوري 9 مرات.",ده كان أيام برنار تابي، مش كده؟,test_1192245_17_EGY,ShawarmaChats,test,test,1192245.0,فعلاً، كسبوا ثلاثة مرات في أوروبا.,False,0.0
+Arabic,MSA,"هل سمعت عن يان هوس؟ شخصية مثيرة للاهتمام حقًا في التاريخ.
+نعم، لاهوتي وفيلسوف تشيكي. كان مصلحًا كنسيًا كبيرًا.",صحيح! وترأس جامعة تشارلز، وكان له دور في إصلاح اللغة التشيكية.,train_420469_5208_MSA,ShawarmaChats,test,train,420469.0,صحيح، وقد اشتهر بشكل كبير في حياته.,False,0.2222222222222222
+Arabic,MSA,"هل زرت إيكيا مؤخراً؟
+لا مؤخراً، لكنني أحب تصميمات أثاثهم.
+نعم، يشتهرون بتصميماتهم الحديثة والبسيطة.
+سمعت أنهم تأسسوا في السويد.
+صحيح، عام 1943 على يد إينغفار كامبراد.",مدهش كيف أصبحت شركة سويدية عملاقاً عالمياً!,train_495670_18251_MSA,ShawarmaChats,test,train,495670.0,صحيح، وقد ظهروا على يد إينغفار كامبراد.,False,0.0
+Arabic,MSA,هل تذكر أحداث مجزرة ساحة النسور في بغداد؟,نعم، تلك التي نفذتها عناصر أمنية من شركة بلاك ووتر.,train_2654342_5023_MSA,ShawarmaChats,test,train,2654342.0,نعم، إنها مجزرة تاريخية قديمة جداً.,False,0.125
+EN,EN,"I find it really hard to express myself in class . I have lots of ideas , but they never seem to come out of my mouth .
+let me give you a little advice . You know what the topics are going to be , so prepares what you would like to say in advance .
+I often do , but I ’ m worried about the responses from other people .
+you have to be realistic . Not everyone is going to agree with you , but people will respect your opinion and they will respect the fact that you have contributed something to the discussion .
+I ’ m worried that what I say will not make sense .
+we could chat about the topic before class . I could check that what you want to say is logical and it would also give you a chance to practice speaking .
+that ’ s a good idea . What should I do if I am in two minds about a topic ?
+that ’ s easy . Express possibilities . People will think that you are pretty smart to be able to look at the topic from more than one angle .",I didn ’ t realize that speaking in class could be so easy .,DailyDialog_test_801,DailyDialog,test,,,I ’ m sorry to say that .,False,0.2222222222222222
+Arabic,EGY,"تخيل، مستوطنة فرجينيا دي كانت أول مستوطنة إنجليزية في التاريخ!
+بجد؟ أول مستوطنة؟ طب دي كانت مهمة ليه يعني؟
+بيقولوا إنها بداية الإمبراطورية البريطانية كلها، من كتر أهميتها.",طب بدأت إمتى بالظبط؟ وفضلت لحد إمتى؟,train_2548861_6911_EGY,ShawarmaChats,test,train,2548861.0,يا نهار أبيض! دي كانت أول مستوطنة في التاريخ.,False,0.0
+EN,EN,"Look ! Mom , that's amazing ! I can't believe the girls have so neat movements .
+Yeah , they all received very strict training . A minute on the stage takes ten-year practice .
+And all their movements are so elegant . It seems like dancing in the water .","Exactly , you know , water ballet puts dancing , music and swimming together .",DailyDialog_test_938,DailyDialog,test,,,That's a good idea .,False,0.0
+Arabic,MSA,"هل فكرت يوماً لماذا سمي الشرق الأقصى بهذا الاسم؟
+أفترض أنه يشير إلى آسيا، لكن الاسم غريب بعض الشيء.",صحيح، هو منطقة جغرافية تشمل شرق وجنوب شرق آسيا والشرق الأقصى الروسي.,train_339171_14958_MSA,ShawarmaChats,test,train,339171.0,نعم، إنه يعتبر من أعظم الشرق الأوسط في العالم.,False,0.0
+Arabic,EGY,"عارف، البوغاتي فيرون دي كانت عربية أسطورية بجد.
+اه سمعت عنها كتير. دي كانت سريعة أوي مش كده؟
+دي كانت بتوصل 407 كم/ساعة النسخة الأصلية، وصناعة فرنسية.",يا نهار أبيض! ده رقم خرافي! عشان كده توب جير سموها عربية العقد.,train_126973_1531_EGY,ShawarmaChats,test,train,126973.0,يا نهار أبيض! دي كانت قديمة أوي.,False,0.3
+EN,EN,"Hey Suzie . Guess what ? I'm having a baby !
+Really ? That's so great . Congratulations .
+Thanks . I'm so excited . We've been trying for 8 months now .
+That's really exciting . How many months are you pregnant ?
+Three months .
+Are you going to find out if it is a boy or a girl ?
+I want to , but Bob doesn't . He wants to be surprised like the old fashioned way .
+Maybe it's more exciting not knowing .
+I'd rather know and buy all the baby things ahead of time .
+There are so many things you have to prepare for .","I know I am going to be busy , but I know I can handle it . I have been looking forward to this day for a long long time .",DailyDialog_test_827,DailyDialog,test,,,That's a good idea .,False,0.06060606060606061
+EN,EN,"Excuse me . can you tell me where Main Street is ?
+Turn left at the second light and then go straight for two blocks .",Is it far ?,DailyDialog_test_477,DailyDialog,test,,,"Yes , I'm sorry .",False,0.0
+EN,EN,"May I see your ticket and passport , PLS ?","Sure , here they are .",DailyDialog_test_338,DailyDialog,test,,,"Yes , please .",False,0.0
+Arabic,EGY,"تصدق، كنت بقرا عن الهالة اللي بتظهر في الفن.
+آه، تقصد دايرة النور اللي حوالين الأشخاص؟
+بالظبط، بيقولوا بتدل على شخصيات مقدسة.",مش بس كدة، ساعات بتيجي مع الحكام والأبطال كمان.,train_457977_22830_EGY,ShawarmaChats,test,train,457977.0,بالظبط، ليها علاقة بشكل أساسي.,False,0.0
+Arabic,MSA,ما أروعَ محصولَ القطن! إنه أساسُ صناعاتٍ كثيرةٍ ومهمة.,نعم، إنه محصولٌ حيويٌّ جدًا، ويشكل حوالي 75% من المحاصيل المختلفة.,train_34573_890_MSA,ShawarmaChats,test,train,34573.0,نعم، إنه منتج عالمي عالميًا.,False,0.3333333333333333
+Arabic,MSA,"هل تعلم أن الملاحة علم وتقنية توجيه السفن وتحديد موقعها؟
+نعم، ولكن كيف كان الملاحون القدامى يحددون اتجاهاتهم؟",كانوا يعتمدون على العلامات المرئية ودرس الرياح والنجوم.,train_164750_13758_MSA,ShawarmaChats,test,train,164750.0,صحيح، وقد ظهرت على السفن التي كانت صعبة جداً.,False,0.11764705882352941
+Arabic,EGY,"ياعم، تصدق البيت الأبيض ده مكان إقامة الرئيس ومكتبه الرسمي!
+آه، وعارف إنه في واشنطن العاصمة؟ أقدم من أي حاجة!
+تخيل بقى، اللي صممه مهندس أيرلندي، مش أمريكاني خالص.
+يا نهار أبيض! طب ده حصل فيه حرايق قبل كده؟",أيوه، جيش الإنجليز ولع فيه سنة ١٨١٤ في حربهم.,train_79209_5144_EGY,ShawarmaChats,test,train,79209.0,بالظبط، وبعدين اتعرض على مكتب رئيس مجلس الشيوخ.,False,0.0
+EN,EN,"Wow , Amy , look at that number .
+What's so great about it ?
+What do you mean ? It's a scrim .
+Not to me , I wouldn't be caught dead in that .
+I love that kind of stuff .
+Yeah , you seem to like those styles .
+Sure do . I get a kick out of looking punk .
+This one looks really expensive though .
+I don't care how much it costs . I'm rolling in it .
+Lucky you ! I can't buy anything else . I'm flat broke .
+I got a replace my party outfit , I trashed it last week .
+Why did you drag me into this ? I've spent a week salary .
+Are you on the level ? You're the one who called me , remember ?","Just joking , Tonia . I've got some wonderful clothes . Let's go and have a close look at your outfit .",DailyDialog_test_277,DailyDialog,test,,,I'm sorry .,False,0.08695652173913045
+EN,EN,"What happened ? Why didn't he win ?
+Didn't you hear ? He was disqualified .
+How did that happen ? He's so talented ! I thought he had a great chance of winning a gold medal !
+If he didn't have any drug problems , he would have won .
+What ? What kind of drugs was he using ?
+He was taking steroids to make him stronger and faster .",I thought that all athletes were supposed to be regularly tested for drugs .,DailyDialog_test_847,DailyDialog,test,,,I think he couldn't have any drugs .,False,0.1904761904761905
+Arabic,MSA,هل قرأت شيئًا عن العفاريت مؤخرًا؟,نعم، كنت أفكر في تنوع أشكالهم وطباعهم.,train_554102_4292_MSA,ShawarmaChats,test,train,554102.0,نعم، إنه من أعظم العفاريت في العالم، أليس كذلك؟,False,0.25
+Arabic,MSA,"هل سمعت عن بول كاستيلانو؟ كان زعيماً لعائلة غامبينو الإجرامية.
+نعم، بدأ حياته في الجريمة عام 1940 وأصبح الزعيم عام 1975.",تم اعتقاله في يوليو 1985 بتهم الابتزاز والقروض فاحشة الفائدة.,train_3702572_12203_MSA,ShawarmaChats,test,train,3702572.0,صحيح، لكنه كان عضواً في مجلس الشيوخ.,False,0.11764705882352941
+EN,EN,"Hi , Jack , how have you been ?
+Not very well .
+Why ? Looks like you're feeling very down ! What happened ?
+Nothing .
+Come on . For a man who's feeling so , down , there're usually two reasons . Either his career is going downhill , or he has a broken heart . Since you're so successful , it must be the latter .
+Well , you're right . I just broke up with Jane .
+Oh , I'm sorry . I thought you two were made for each ocher .
+Well , you never know . I'm ready for a commitment and want to settle down , but she says she wants to pursue her career while she's still young .
+Well , she is not to blame . It's always difficult to choose between career and family .
+Maybe you're right .
+Jack , I don't know what to say to comfort you , but cheer up ! There are plenty of fish in the sea and you'll find your soul mate , your perfect match !","Yeah , but it's hard to forget her at moment . You know , we were together for almost five years . It's really hard ...",DailyDialog_test_926,DailyDialog,test,,,I'm sorry .,False,0.0
+EN,EN,"I'll be willing to come and talk about the financing of our imports .
+It can be solved by drawing a draft on us at 90 days sight .
+What about a draft at 120 days sight ?
+All right . But we demand the draft be accepted by a bank acceptable to us .",A bank's acceptance will add to the costs of our imports . You can rest assured that we will accept the draft and honour it when it comes due .,DailyDialog_test_50,DailyDialog,test,,,It's a good idea .,False,0.0588235294117647
+Arabic,MSA,هل تعلم أن فطر الأمانيت مسؤول عن معظم وفيات التسمم؟,نعم، إنه خطير جداً، خصوصاً نوع فالوسياني الذي يمثل نصف تلك الوفيات.,train_7764995_3929_MSA,ShawarmaChats,test,train,7764995.0,نعم، إنه من أعظم وفيات الأمانيت التي يستخدمون في الولايات المتحدة.,False,0.17391304347826086
+Arabic,EGY,"شوفت الفيلم الجديد بتاع السريع والغاضب؟ دوم تريتو ده شخصية جامدة أوي.
+آه طبعًا! شخصية قوية وفعلاً هو أهم واحد في السلسلة. فين ديزل عامل دور عظيم.
+عاجبني قوي إنه بطريرك لعيلة المتسابقين دي، وصوته مؤثر.",هو فعلاً خشن وقوي، بس أهم حاجة عنده عيلته وولائه ده واضح أوي.,train_9212890_3899_EGY,ShawarmaChats,test,train,9212890.0,فعلاً، وبعدين اتعرض على قناة NBC.,False,0.10526315789473684
+EN,EN,"Hi , Sam . I want to buy a pet . Do you have any ideas ?
+You really should go to Rachel's pet store .
+Why ? anything special there ?
+It's more than special . You can find as many kinds of animals as you can put a name to and more .
+Oh , really ? are there any snakes ?
+Snakes ? there are even rodents and monkeys ! it's a world of exotic pets .
+That's terrific . I can't wait to check it out .
+Hang on . are you sure you want to keep a non-traditional pet ?
+Why not ? it's so cool .
+But it will pose a risk to your health .
+Pardon ?
+I mean , most reptiles carry some harmful bacteria , they are likely to cause immune system problems .
+Well , I didn't realize that .","I don't believe it's a good choice to keep those pets , especially for families with young children .",DailyDialog_test_246,DailyDialog,test,,,I'm sorry .,False,0.09090909090909091
+Arabic,MSA,"لنفكر قليلًا في الخط الأخضر بفلسطين.
+نعم، إنه يفصل أراضي 1948 عن أراضي 1967 المحتلة.
+وحددته الأمم المتحدة بعد هدنة عام 1949، أليس كذلك؟",صحيح، حتى أنه استخدم في المفاوضات رغم بعض التحفظات القانونية.,train_1040157_5100_MSA,ShawarmaChats,test,train,1040157.0,صحيح، وقد يُطلق على إسرائيل منذ عام 1948.,False,0.10526315789473685
+Arabic,EGY,"يااه، تعرف إن ولاية بدخشان دي مناظرها خلابة وهواها منعش؟
+أه، قرأت عنها إنها جميلة أوي. فين دي بالظبط؟
+دي في شمال شرق أفغانستان، وكلها جبال وأنهار ووديان.
+طيب والناس هناك عاملين إيه؟ وهل الجو كويس دايماً؟
+معظمهم طاجيك ومثقفين. بس للأسف بتتعرض لمطر وثلج كتير وزلازل.",يا نهار أبيض! يعني الجو قاسي، ده أكيد بيعمل فيضانات.,train_78047_7350_EGY,ShawarmaChats,test,train,78047.0,يا نهار أبيض! يعني فيه حاجة غريبة أوي.,False,0.4444444444444445
+Arabic,MSA,قرأت شيئًا مثيرًا للاهتمام عن آن ليستر، الكاتبة الإنجليزية.,آن ليستر؟ أليست تلك التي اشتهرت بيومياتها الغامضة والصريحة؟,train_9249349_3617_MSA,ShawarmaChats,test,train,9249349.0,صحيح، إنها كاتبة أمريكية معروفة في التاريخ.,False,0.0
+EN,EN,"Hello , sir , what can I do for you today ?
+Hello , I need a new suit . I have an important interview next week , so I really need to look sharp .
+No problem ! We have a broad selection of suits , all tailored made so that it will fit perfectly .
+Great ! I want a three piece suit , preferably made from Italian cashmere or wool .
+Very well sir . Would you like to have some shirts made also ?",Sure . I ’ ll also take some silver cuff link and a pair of silk ties .,DailyDialog_test_478,DailyDialog,test,,,"Yes , sir .",False,0.0
+Arabic,MSA,"الصحة العامة علم مهم، أليس كذلك؟
+بالتأكيد. ما هو محور اهتمامها الرئيسي؟
+هي تهتم بالوقاية من الأمراض وإطالة الحياة وتحسينها.
+أفهم، وهل تشمل الصحة الجسدية والعقلية والاجتماعية؟",نعم، وكلها تهدف لرفع جودة الحياة بالمجتمع.,train_173646_1933_MSA,ShawarmaChats,test,train,173646.0,نعم، يمكن أن تكون أساساً من الحياة.,False,0.2857142857142857
+Arabic,MSA,"مشكلة دوار السفر تزعجني كثيرا، الأسبوع الماضي ذهبنا في رحلة، وبقينا في السيارة فترة طويلة ولكنني لم أستمتع بسبب الدوخة والتعب.
+هذه مشكلة صعبة حقا، في المرات القادمة ابق جالسا مكانك وحاول إبقاء ناظريك مع المناظر المحيطة بكم.
+جربت هذا ولكنه لم يساعدني كثيرا.
+يمكنك أن تزور الطبيب وتسأله عن هذه الحالة، توجد الكثير من الأدوية التي تعالج مشكلة دوار السيارات.
+هذه نصيحة مهمة، سأستشير الطبيب قبل أن تفوتني رحلة سفر ممتعة أخرى.",وفقك الله وأسعدك في كل حياتك.,AEConvs_2015,AEConvs,test,,,هذا مثير للاهتمام، لكن يمكنك أن تكون صعبة في رحلة طويلة، ولكن لا يمكن أن يساعدك على ذلك.,False,0.08333333333333333
+Arabic,EGY,تصدق ماكدونالدز ده انتشر في العالم كله.,أه طبعًا، دي أكبر سلسلة مطاعم وجبات سريعة أصلاً.,train_18763_2493_EGY,ShawarmaChats,test,train,18763.0,آه، ده كان في شمال شرق الهند، صح؟,False,0.0
+Arabic,MSA,"هل قرأت عن الخيال القوطي مؤخرًا؟
+نعم، إنه نمط يجمع بين الخيال والرعب والموت.","أصله يعود للمؤلف الإنجليزي هوراس والبول وروايته ""قلعة أوترانتو"".",test_3311381_202_MSA,ShawarmaChats,test,test,3311381.0,بالضبط! يبدو أن هناك فرق بين الخيال والحياة.,False,0.0
+Arabic,MSA,هل قرأت عن أليو سيسيه؟ إنه شخصية كروية مهمة.,نعم، كان لاعبًا دوليًا ومدافعًا. شارك في كأس العالم 2002.,train_3115290_3221_MSA,ShawarmaChats,test,train,3115290.0,نعم، إنه شخصية مهمة جداً.,False,0.1111111111111111
+Arabic,EGY,"بصراحة، مارسيليا ده تاريخ كبير أوي.
+أكيد، ده كسب دوري أبطال أوروبا مرة!",آه، فاكرها دي، كانت 1993 تقريبًا.,test_1192245_17_EGY,ShawarmaChats,test,test,1192245.0,فعلاً، ده كسب ثلاثة مرات في أوروبا.,False,0.0
+EN,EN,"Now please tell me something about your past work achievements .
+All right , madam . When I was sales manager at the Beijing Friendship Store . I succeeded in raising the yearly sales volume by 25 % and profit margins from 50 % to 80 % .
+That is quite an achievement ! Do you consider it your most rewarding work experience ?
+I don't think so . I'll create further achievement in the future .
+Have you received any honors ?
+Yes . I got the title of "" Advance Worker "" in 2006 .",Do you have any publications ?,DailyDialog_test_353,DailyDialog,test,,,"Yes , I'm very proud of your achievements .",False,0.0
+EN,EN,"Grand Theft Auto Three is awesome !
+It's more violent than TV news !
+What time is it anyway ?",Nine-thirty .,DailyDialog_test_390,DailyDialog,test,,,I'm sorry .,False,0.0
+EN,EN,"Have you heard what happened ?
+Heard what ?
+Deborah already had her baby .
+I didn't know that .
+I thought you knew .
+I honestly didn't know .
+The baby was 8 pounds 6 ounces .
+That's good to hear .",Will you go and visit them ?,DailyDialog_test_595,DailyDialog,test,,,That's a good idea .,False,0.0
+Arabic,EGY,"سمعت عن شط العرب، بيقولوا كان جميل أوي زمان.
+آه، بالظبط! النخل اللي كان مالي الضفاف اتقطع.
+وحتى سمعت عن تلوث فيه، بقع زيت وكده؟
+للأسف دي حقيقة، بس هو عميق أوي للسفن الكبيرة.",أه، دا كان كله تبع العراق زمان، صح؟,train_20260_7446_EGY,ShawarmaChats,test,train,20260.0,فعلاً، ده اتغير لحد ما اتقطع.,False,0.0
+Arabic,MSA,"هل قرأت عن المافيا المكسيكية، المعروفة بـ ""لا إيمي""؟
+نعم، إنها منظمة إجرامية قوية جداً ونشطة.
+المدهش أنها لم تنشأ بالمكسيك، بل في سجون أمريكا.
+صحيح! وعصابات مثل ""إم إس-13"" تعلن ولاءها لها بالرقم 13.",قال مسؤولون إنها الأقوى داخل سجون كاليفورنيا.,train_3762688_2734_MSA,ShawarmaChats,test,train,3762688.0,صحيح، لكنها كانت معروفة جداً في أوروبا.,False,0.0
+Arabic,MSA,"هل تذكر كيف كانت تُعرّف عملية الضرب في المدرسة؟
+نعم، إنها جمع متكرر للعدد نفسه. أبسط ما يمكن.
+صحيح، فمثلاً 7 ضرب 4 تعني جمع السبعة أربع مرات.",ونسمي الأعداد عوامل الضرب، والناتج هو حاصل الضرب أو الجداء.,train_44695_1341_MSA,ShawarmaChats,test,train,44695.0,صحيح، وقد ظهرت في مدرسة المدرسة على حدود عشر مرات.,False,0.0
+Arabic,MSA,"هل تعلم أن إيقاع الفالس بدأ في النمسا وألمانيا وانتشر عالمياً؟
+نعم، لكن انتشاره كان محدوداً في العالم العربي رغم جماله.
+صحيح. وقد قدمه محمد عبد الوهاب أول مرة عام 1928 بأغنية ""أهون عليك"".
+أجل، ولحّن به لأم كلثوم ""ودارت الأيام"" وعبد الحليم ""نبتدي منين الحكاية"".
+كما قدمه فريد الأطرش مع أسمهان في أغنية ""ليالي الأنس في فيينا"".",وحتى فيروز وماجدة الرومي غنّتا على وزن الفالس.,train_628156_10734_MSA,ShawarmaChats,test,train,628156.0,صحيح، وقد حقق نجاحًا كبيراً في التاريخ.,False,0.0
+EN,EN,"I'm looking for a good multivitamin . Can you recommend one ?
+Yes . Come with me to the vitamin section .
+I knew there would be a few choices , but this selection is huge !
+You're looking for a multi though , right ?",That's right . Just a simple multi-vitamin that I can take every day .,DailyDialog_test_349,DailyDialog,test,,,"Yes , I'm looking for a Multi-Multivitamin .",False,0.18181818181818182
+Arabic,MSA,"هل تعلم أن دافيد بن غوريون كان أول رئيس وزراء لإسرائيل؟
+نعم، وقرأت أنه غير اسمه من غرين إلى بن غوريون.
+صحيح، بدأ حياته بالصحافة وولد في بولندا.
+كان قائدًا في حرب 1948 ومؤسسًا لحزب العمل.",وأمر بحل المنظمات المسلحة بعد تأسيس الدولة.,train_2023_3651_MSA,ShawarmaChats,test,train,2023.0,صحيح، وقد شارك في انتخابات مجلس الشيوخ.,False,0.0
+Arabic,MSA,"هل سمعت عن جزيرة مونتسرات في الكاريبي؟
+نعم، إنها تسمى 'زمردة البحر الكاريبي'!",حقًا؟ لماذا هذا الاسم الجميل؟,train_39077_5985_MSA,ShawarmaChats,test,train,39077.0,صحيح، وهي جزيرة صغيرة جداً.,False,0.0
+EN,EN,How far do we have to go ?,About 50 miles .,DailyDialog_test_443,DailyDialog,test,,,I'm going to go to the airport .,False,0.0
+Arabic,MSA,"هل سمعت عن الرئيس الفلبيني رودريغو دوتيرتي؟
+نعم، بالطبع. إنه الرئيس السادس عشر للفلبين.
+صحيح. كان عمدة مدينة دافاو لسنوات طويلة جداً، أكثر من 22 عاماً.
+بالفعل. وتولى الرئاسة بعمر 71 عاماً، ليصبح الأكبر سناً.
+وقد درس العلوم السياسية والقانون قبل عمله محامياً ومدعياً.",مسيرته السياسية كانت مثيرة للاهتمام وطويلة حقاً.,train_3213261_8457_MSA,ShawarmaChats,test,train,3213261.0,صحيح، وقد شارك في السياسة الخارجية منذ عام 1991.,False,0.0
+EN,EN,"Good afternoon , how may I help you ?
+Hi , I'd like to order some flowers .
+Who are they for ?
+They're for my Wife . Her name is Samantha .
+What kind of flowers would you like ?
+I don't know . I don't know too much about flowers . Can you recommend something ?
+OK . What's the reason you are sending her flowers ?
+Today's her birthday and she told me she wants me to buy her flowers .
+Do you know what kind of flowers she likes ?
+I'm not sure . I know I should know that , but I can't remember right now .
+Well , they're for your wife , so I think you should give her roses .
+Roses will be fine .
+What color ?
+I think red would be nice .
+Do you want to pick them up or should we deliver them ?
+Can you deliver them , please ?",What's the address ?,DailyDialog_test_269,DailyDialog,test,,,I'd like to pick them up .,False,0.0
+Arabic,EGY,"سمعت عن انتفاضة غيتو وارسو؟ دي حاجة قوية جداً.
+آه، بتاعت المقاومة اليهودية سنة 1943، صح؟
+بالظبط. الألمان كانوا عايزين ينقلوا الباقيين لمعسكرات الموت.
+يعني كانوا عارفين إن مصيرهم الفشل ومع ذلك قاوموا؟
+أيوة، هدفهم كان يحددوا وقت ومكان موتهم. شجاعة رهيبة.",دي أكبر تمرد عملوه اليهود في الحرب العالمية التانية كلها.,train_2127901_13360_EGY,ShawarmaChats,test,train,2127901.0,فعلاً، وبعدين اتغيروا حاجة حقيقية.,False,0.0
+EN,EN,"Come on , you are left behind !
+Wow , I can't catch my breath . You are running too fast , honey .
+You just need more exercise .
+Yes , but you need to slow down . This is jogging , not racing !
+I don't care . I want to burn up my fat .
+But running so fast is not good for people over forties .
+Why ?
+We are not as athletic as we were when young . Mild exercise is more suitable for us .",But I want to burn up more calories !,DailyDialog_test_905,DailyDialog,test,,,That's a good idea .,False,0.0
+Arabic,MSA,"هل قرأت عن كارتل سينالوا؟ إنها منظمة قوية جداً.
+نعم، وصفت بأنها الأقوى عالمياً. تأسست في أواخر الثمانينات.",إنهم مسؤولون عن تهريب كميات هائلة من الكوكايين والهيروين.,train_3969195_2616_MSA,ShawarmaChats,test,train,3969195.0,صحيح، وقد ظهرت في شمال شرق آسيا، أليس كذلك؟,False,0.0
+Arabic,EGY,"هو انت عارف إن الجاذبية دي اللي بتخلي الحاجة ليها وزن؟
+آه طبعًا، هي دي اللي بتخلي أي حاجة تقيلة كده.
+وأول واحد اتكلم عنها نيوتن، صح؟",مظبوط، بس أينشتاين بعديه عمل نظرية تانية.,train_2130_3541_EGY,ShawarmaChats,test,train,2130.0,بالظبط، دي بتتكلم عن وزن صغير أوي.,False,0.0
+Arabic,MSA,"لقد كان لدي بحث اجتماعي اليوم في دار المسنين، ومنذ أن عدت إلى المنزل وأنا أشعر بحزن لا يصدق
+لا بد أنك تأثرت بوضع المسنين، فتجدهم يعيشون بوحدة بعيدا عن أبنائهم
+تماما، فالأمر في غاية الصعوبة وكبير السن بحاجة إلى المزيد من الحب والرعاية وقد شعرت أنهم يفتقدون حياتهم ومنزلهم",يؤسفني سماع ذلك حقا، فكبير السن كالطفل ويحتاج إلى المعاملة الرقيقة,AEConvs_1064,AEConvs,test,,,هذا مثير للاهتمام، لكن هذا أمر رائع حقا، وكيف يمكن أن يكون هذا الهدف الذي يجعلهم يشعرون بذلك؟,False,0.06896551724137931
+Arabic,MSA,"سمعت عن إراتوستينيس القوريني، موسوعي إغريقي فريد من نوعه.
+نعم، كان عبقريًا متعدد المواهب. ما الذي اشتُهر به تحديدًا؟
+اشتهر بحساب محيط الأرض بدقة لافتة للنظر!
+هذا مدهش! وهو من قدم مصطلحات جغرافية مستخدمة حتى اليوم.",وابتكر أول إسقاط عالمي للعالم، وكان يلقب بالـ 'بينتاثلوس'.,train_22031_1953_MSA,ShawarmaChats,test,train,22031.0,صحيح، وقد اشتهر بشكل أساسي في التاريخ.,False,0.0
+Arabic,EGY,"عارف مارجريت ميتشل؟ كاتبة رواية ""ذهب مع الريح"".
+آه طبعاً! سمعت إنها مشهورة جداً برغم إنها كتبت رواية واحدة بس.
+أيوه بالظبط! فضلت 10 سنين تكتب فيها وطلعت تحفة.",طب مش كانت صحفية في الأول؟,train_62660_7067_EGY,ShawarmaChats,test,train,62660.0,"فعلاً، كانت كاتبة فيلم ""ذهب مع الريح"".",False,0.15384615384615383
+EN,EN,"How do you do ? Nice to meet you , Diane .
+How do you do , Jack . Nice to meet you .
+Well , I think you ' Ve reconsidered our proposal , Diane .
+Yes , you are right . After all , the quality of your air conditioners is good . The only problem is price .
+I should not be surprised , many customers have the same opinion . Do you have any suggestion in mind ? Our salesman told your secretary that the price could be negotiable .
+That's why I came to your office today . We think for your model WE - 506 $ 590 would be reasonable , because air conditioners of the same kind sold by other companies are usually about 579-649 .
+That's true . But if you understand that quality is the most important aspect of a product , you'll agree that 679 is not high , especially when we allow you a 10 % discount .
+I see your point . That's to say s 611 each set . Still it's much higher than the market price . Could you see your way to reduce the price , Jack ?
+Well , considering the quantity of your order we could further reduce the price to 600 . That's the best we can do . What do you think of that ?",All right . We accept it . So $ 600 for each set .,DailyDialog_test_141,DailyDialog,test,,,That's a good idea .,False,0.0
+Arabic,EGY,سمعت عن إكليمندس الإسكندري؟ طلع موضوعه غريب.,مين ده؟ وإيه الغريب اللي فيه؟,train_167977_11434_EGY,ShawarmaChats,test,train,167977.0,آه، اللي كانت في شمال شرق الهند؟,False,0.15384615384615383
+Arabic,EGY,"سمعت عن جامعة اسمها تمبل في أمريكا.
+آه؟ وايه دي بالظبط؟",دي جامعة كبيرة في فيلادلفيا، أسسها قسيس سنة 1884.,train_3152156_321_EGY,ShawarmaChats,test,train,3152156.0,بالظبط! دي جامعة صغيرة جداً.,False,0.2857142857142857
+Arabic,MSA,هل تعرف جايهوب؟ هو مغني راب وراقص وملحن كوري جنوبي.,نعم، سمعت به. ألم يبدأ مسيرته الفنية مع فرقة مشهورة؟,train_3776697_7777_MSA,ShawarmaChats,test,train,3776697.0,نعم، إنه مغني أمريكي معروف في تاريخه.,False,0.11764705882352941
+EN,EN,"What's up ?
+Nothing much , what's going on ?
+I'm having a party this Friday .
+Oh , really ? That's nice .
+I wanted to see if you wanted to come .
+This Friday ? Sorry , I already have plans .
+Doing what ?
+I'm going to dinner with my family .
+I really wanted you to come , but I understand .
+Yeah , maybe next time .",I'll hold you to that .,DailyDialog_test_356,DailyDialog,test,,,I'm going to have a party .,False,0.30769230769230765
+EN,EN,"Good morning . May I help you ?
+Yes , I'd like to check out now . My name's Adams , room 312 . Here's the key .
+One moment , please , sir . ... Here's your bill . Would you like to check and see if the amount is correct ?
+What's the 14 pounds for ?",That's for the phone calls you made from your room .,DailyDialog_test_510,DailyDialog,test,,,I'd like to check out .,False,0.0
+Arabic,MSA,"هل قرأت عن ""ناس من دبلن"" لجيمس جويس؟ إنها مجموعة قصصية رائعة.
+لا، لم أسمع عنها من قبل. ما الذي يميزها أو يدور حوله محتواها؟
+تتناول حياة أهالي دبلن وعاداتهم، وتعالج روح المجتمع الأيرلندي في فترة مهمة.
+وهل تكشف القصص عن أفكار عميقة؟ سمعت عن فكرة ""لحظة الظهور"" فيها.",نعم، تركز على فهم الشخصية لذاتها وتنويرها، وأيضاً فكرة العجز الوطني.,train_1432664_4885_MSA,ShawarmaChats,test,train,1432664.0,نعم، إنها مجموعة رائعة جداً.,False,0.12500000000000003
+EN,EN,Can you help me plan the office party ?,"Sure . What do you need the most help with , the food or entertainment ?",DailyDialog_test_346,DailyDialog,test,,,"Yes , I'm sorry .",False,0.0
+EN,EN,"Why are you so quiet ?
+My girlfriend just broke up with me .
+You must feel terrible now .
+Yeah .
+I remember my first break up . It was the worst feeling in the world . I was crying everyday for three months . And slowly , it got better . I know you'll feel better too .
+You've been through this too ?
+Yeah . I remember it very clearly . The pain makes it easy to remember . I know you're really hurting right now , but you know many people experience break ups .
+But it hurts too much .
+I know it's painful , but it's only temporary . After the pain goes away , you'll find other girls .
+What if I don't want to find another girl ?
+You'll change your mind . Look at everyone in the world . They all break up and move on . The faster you understand this , the quicker you will recover .
+You're right .
+I also know you must still have strong feelings for her , but try to think of all the bad things . You know she didn't treat you that well . Is that the person you want to spend the rest of your life with ?
+Yeah . Thanks for the talk .
+I'll give you a call later . We should hang out . It's good to be around people .",Ok . I'll talk to you later .,DailyDialog_test_958,DailyDialog,test,,,That's right .,False,0.0
+Arabic,MSA,"شاهدتُ مؤخرًا فيلمًا رائعًا اسمه ضائع في الترجمة.
+أوه، هل هو فيلم جديد؟ وما نوعه؟
+إنه صدر عام 2003، وهو كوميديا ودراما للمخرجة صوفيا كوبولا.",فكرة مثيرة للاهتمام. من هم الممثلون الرئيسيون فيه؟,train_596384_4648_MSA,ShawarmaChats,test,train,596384.0,صحيح، وقد حقق نجاحًا كبيرًا في تاريخه.,False,0.0
+Arabic,EGY,"فاكر فيلم الليجو؟ كان تحفة بصراحة!
+آه طبعًا فاكره! ده حقق نجاح كبير جدًا عالميًا.
+تخيل إنه جاب أكتر من 400 مليون دولار!",بجد؟ مش غريبة، النقاد حبوه أوي برضه.,train_1923827_2614_EGY,ShawarmaChats,test,train,1923827.0,فعلاً، ده كسب رقم كبير جداً.,False,0.0
+EN,EN,"Hello , take a seat please . Let's get straight to the point . This is our contract . Please read it carefully before signing .","Since we have reached an agreement on all terms , there shouldn't be any problems for the contract .",DailyDialog_test_205,DailyDialog,test,,,I'm sorry .,False,0.0
+Arabic,EGY,"أنا قريت حاجة عن البنغال، تاريخها قديم أوي ومهم.
+آه ده ليها حضارة من آلاف السنين، وكانت معروفة للإغريق والرومان.
+تصدق إنها كانت أغنى مقاطعة في الإمبراطورية المغولية؟ كان إنتاجها ضخم.
+أيوه، بس الإنجليز لما سيطروا عليها غيروا كل ده، خربوا صناعتها.",بالظبط، ده رأس المال بتاعها راح لبريطانيا وهما جالهم مجاعات.,train_4954662_2623_EGY,ShawarmaChats,test,train,4954662.0,فعلاً، وبعدين اتغيروا تاريخها قديم أوي.,False,0.0
+Arabic,MSA,هل تعرف شيئًا عن شركات المعدات الزراعية الكبرى؟,بالتأكيد، علامة نيو هولندا عالمية ومشهورة بمنتجاتها المتنوعة.,train_2733174_1502_MSA,ShawarmaChats,test,train,2733174.0,نعم، إنها من أكبر شركات صناعية في العالم، أليس كذلك؟,False,0.0
+Arabic,MSA,"قرأت اليوم معلومة شيقة عن إخوة يسوع في العهد الجديد.
+أوه، وماذا قال النص عنهم؟ هل ذكر أسماءهم أم أدوارهم؟
+نعم، ذكر أربعة إخوة وأخوات، وبعضهم كان قياديًا بالكنيسة المبكرة.
+غريب! هل هم إخوته بالدم أم كان للمصطلح معنى أوسع؟",تمامًا. كلمة أخ بالعبرية والآرامية قد تشمل أبناء العائلة الكبيرة.,train_3079815_2202_MSA,ShawarmaChats,test,train,3079815.0,صحيح، وقد ظهروا على بعض الأشياء الأربعة، ثم ظهرت في التاريخ.,False,0.0
+Arabic,EGY,"تعرف إن الدنمارك والنرويج كانوا دولة واحدة زمان؟
+بجد؟ مكنتش أعرف! طب وكانت بتضم جرينلاند معاها؟
+أيوه، وكانت اسمها المملكتين التوأم، واستمروا لحد سنة 1814.
+يااه، كل ده! طب إيه اللي حصل بعد كده؟ انفصلت النرويج؟",لأ، النرويج دخلت في اتحاد تاني مع السويد، لحد سنة 1905.,train_1945383_8037_EGY,ShawarmaChats,test,train,1945383.0,يا نهار أبيض! وبعدين اتغيروا سنة 1815.,False,0.1111111111111111
+EN,EN,"Hi , George . I'm going to have a job interview next week . Could you give me some advice ?
+Sure . First of all , it ’ s very important for you not to be late . Job interviewers usually don ’ t think very highly of a candidate who arrives ten minutes after the appointed time , only to explain that he could not find the place or that there was heavy traffic .
+Yeah , that's very important .
+So you ’ d better explore the place the day before and at the same time , look around to see what the employees are wearing . So the next day you will arrive early for the appointment .
+I ’ ll try my best to make a good impression on the interviewer .
+That ’ s right . You need to create a good image in a limited time , usually about 30 to 45 minutes .
+It ’ s always easier to say something than to do it .
+It ’ s not too difficult to make a good impression . For example , you should take care to appear well-groomed and modestly dressed . Avoid the extremes of a too elaborate or too casual style . This will put you on the same level as other applicants and make the interviewer consider more important qualifications .
+But I love wearing T-shirts and jeans .","I advise you not to wear a too casual style when going to an interview . Informal clothes as well as torn jeans and dirty shoes convey the impression that you are not serious about the job , or that you may be casual about your work as you are about your clothes .",DailyDialog_test_63,DailyDialog,test,,,That ’ s a good idea .,False,0.03571428571428571
+Arabic,MSA,"هل تعلم شيئًا عن المحركات النفاثة؟ إنها تقنيات رائعة جدًا.
+قليلًا، هل تقصد المحرك النفاث العنفي؟ سمعت أنه مهم.
+بالضبط! إنه أقدم أنواع المحركات النفاثة الساحبة للهواء.
+حقًا؟ وهل يستخدم في الطيران المدني والعسكري؟",نعم، يستخدم في كلا المجالين، وهو فعال بسرعات معينة.,train_1120924_1445_MSA,ShawarmaChats,test,train,1120924.0,نعم، يستخدم في صناعة السفن، مثل السفن والسفن.,False,0.35294117647058826
+Arabic,EGY,"تصدق، لسه كنت بتفرج على فيلم هاري بوتر.
+ياااه، ده شخصية مشهورة أوي! الواد اللي نجا ده.
+فعلاً، من أول ما اتولد وفولدمورت كان بيطارده. وقتل أهله كمان.",مش هو ده اللي التعويذة ارتدت عليه وعملتله الندبة؟,train_46240_753_EGY,ShawarmaChats,test,train,46240.0,يا نهار أبيض! ده كان فيه حاجة غريبة أوي.,False,0.1111111111111111
+EN,EN,"Good afternoon . what can I do for you ?
+I want to pick up my valuables .",May I have your key please ?,DailyDialog_test_590,DailyDialog,test,,,I want to pick up my valuables .,False,0.15384615384615383
+Arabic,MSA,"هل قرأت عن تنظيم ولاية خراسان؟ إنه فرع ناشط لتنظيم الدولة الإسلامية بجنوب آسيا.
+نعم، أعرف! هو ناشط في أفغانستان وتشمل عملياته باكستان وطاجكستان والهند.
+صحيح، والمثير أن التنظيم وطالبان يعتبران بعضهما البعض أعداءً.
+بالفعل. وقد أُنشئ على يد متمردين على طالبان بشرقي أفغانستان عام 2015.
+وتذكر أن زعماءه الأوائل قُتلوا، مثل حافظ سعيد خان وعبد الرؤوف أليزا.",نعم، ونفذ هجمات كبيرة. منها تفجير ماستونغ بباكستان الذي قتل 149 شخصًا.,train_2967863_6338_MSA,ShawarmaChats,test,train,2967863.0,صحيح، وقد يُستخدم لدعم طالبان وطالبان على حدود شمال شرق آسيا.,False,0.0
+Arabic,MSA,"لقد كنت أقرأ عن السندات المالية مؤخرًا، إنها موضوع شيق.
+حقًا؟ وماذا تعلمت عنها؟ هل هي مهمة في الاقتصاد؟
+نعم، السند هو مستند يثبت قيمة مالية أو حقوق ملكية في شركة.
+فهمت! وهل هذه السندات قابلة للتداول بين الناس؟
+بالتأكيد، الورقة المالية تصدر كمستند صالح للتداول لحامله.",إذًا، حيازة السند ضرورية لإثبات الحق المسجل عليه.,train_868441_746_MSA,ShawarmaChats,test,train,868441.0,صحيح، وهذا يجعلها أساسًا أساسي للاستثمار.,False,0.125
+EN,EN,Could you show me what you've got ?,We've got several good chicken dishes if you like chicken .,DailyDialog_test_328,DailyDialog,test,,,I'm sorry .,False,0.0
+Arabic,MSA,سمعتُ عن مرضٍ عصبيٍ وراثي يُدعى داء هنتنغتون.,وما هي طبيعة هذا المرض؟ هل هو خطير؟,train_518365_1947_MSA,ShawarmaChats,test,train,518365.0,صحيح، إنه مرض طبيعي جداً.,False,0.0
+Arabic,MSA,"قرأت اليوم عن شخصية تاريخية مثيرة للاهتمام.
+أوه، حقًا؟ من هو؟ وماذا قرأت عنه؟
+إنه دنمارك فيسي، نجار وزعيم في تشارلستون.
+وهل له قصة مميزة؟ هل كان له دور كبير هناك؟
+نعم، كان قائدًا لانتفاضة عبيد مُخطط لها عام 1822.",مأساة حقًا. وماذا حدث له؟,train_483828_9907_MSA,ShawarmaChats,test,train,483828.0,صحيح، وقد حقق نجاحًا كبيرًا في التاريخ.,False,0.13333333333333333
+Arabic,MSA,"هل تعلم أن قرطبة كانت عاصمة الأندلس أيام الحكم الإسلامي؟
+نعم، قرأت أنها اشتهرت كثيرًا في تلك الحقبة وذكرها المؤرخون.
+لقد وصل عدد سكانها آنذاك إلى حوالي مليون نسمة.
+هذا مدهش! وكانت أكبر مدينة في أوروبا بوضوح.
+بل كانت تضم مئات المساجد، ومسجدها الكبير لا مثيل له.",حقًا، فخامته وزخرفته وروعة بنيانه تجعله فريدًا.,train_14009_5676_MSA,ShawarmaChats,test,train,14009.0,صحيح، وقد كانت عاصمة أوروبا منذ عام 1815.,False,0.0
+Arabic,EGY,"سمعت أغنية إليانور ريجبي للبيتلز؟
+آه، بتاعة ألبوم ريفولفر 1966 دي؟
+أيوه هي. بيقولوا بول مكارتني هو اللي كتبها.
+ما هي معظم أغانيهم بتنسب للينون مكارتني.
+بس الأغنية دي كانت نقلة للبيتلز، بقت تجريبية.",صح، وبتتكلم عن الوحدة وكبار السن المهملين.,test_7825459_501_EGY,ShawarmaChats,test,test,7825459.0,"فعلاً، وبعدين اتعرضوا على أغنية ""البيتلز"" دي.",False,0.0
+EN,EN,"I want to give our kitchen the works .
+Why ? I think it ’ s convenient and good .",No . The decoration has been out-of-date . My friends have a whole kitchen now . It ’ s modern .,DailyDialog_test_709,DailyDialog,test,,,I ’ m sorry .,False,0.0
+EN,EN,"Where's Mrs . Johnson ?
+Just call her Lisa , Mary . She's cooking dinner .
+I see . Can I sit down ?
+Of course ! Make yourself at home .
+Thank you , Mr . Johnson .
+Please , just call me Tom .
+Okay , Tom .
+Where's Cindy ?",She's upstairs in my room .,DailyDialog_test_876,DailyDialog,test,,,"Yes , Mr . Johnson .",False,0.0
+EN,EN,"Hello , I'd like to reserve a hotel room .
+That should be no problem . May I have your full name , please ?
+My name is John Sandals .
+Hello , Mr . Sandals . My name is Michelle . What days do you need that reservation , sir ?
+I'm planning to visit New York from Friday , April 14 until Monday , April 17 .
+Our room rates recently went up . Is that okay with you , Mr . Sandals ?",How much per night are we talking about ?,DailyDialog_test_378,DailyDialog,test,,,"Yes , Mr . Sandals .",False,0.0
+Arabic,MSA,لقد أغلقت الشركة التي أعمل معها، وأنا الآن عاطل عن العمل و أمر بفترة صعبة.,يؤسفني سماع ذلك، أنا أتفهم مخاوفك لو كنت مكانك كنت سأشعر بالاضطراب والقلق،ولكن تذكر يا صديقي أن الرزق بيد الله و نحن علينا السعي والاجتهاد وبذل ما في وسعنا والتوكل عليه.,AEConvs_576,AEConvs,test,,,هذا صحيح، لكن ما الذي يحدث معك؟,False,0.05128205128205128
+Arabic,MSA,هل تعرف اللاعب لوكا دونتشيتش؟ إنه سلوفيني مميز.,بالتأكيد! لاعب دالاس مافريكس الرائع. موهبة حقيقية.,train_2981563_4616_MSA,ShawarmaChats,test,train,2981563.0,نعم، إنه مهاجم عالمي عالميًا.,False,0.0
+Arabic,MSA,"هل تعلم أن آدم شخصية محورية في أديان مختلفة؟
+نعم، هو يُعتبر أول إنسان وفقاً لقصة بدء الخلق في الأديان الإبراهيمية.
+صحيح، وقد ورد ذكره في التوراة كأقدم رواية معروفة عنه.
+وأُشير إليه بأنه خُلِقَ من قِبل يهوه-إلوهيم، وهو مصطلح قديم لله.
+وماذا عن مسؤوليته بعد عصيانه؟ هل تختلف وجهات النظر حول ذلك؟",نعم، المسلمون يرون أنه غُفر له، بينما المسيحية تؤمن بافتدائه لاحقاً.,train_2673_2906_MSA,ShawarmaChats,test,train,2673.0,نعم، وقد يُعتبر من أعظم الأديان في التاريخ.,False,0.09523809523809525
+Arabic,MSA,"روما مدينة ذات تاريخ طويل ومراحل متعددة ومدهشة.
+صحيح، سمعت أن البشر سكنوا المنطقة منذ آلاف السنين قبل تأسيسها.
+نعم، الأسطورة تقول إن رومولوس وريموس أسساها عام 753 ق.م.
+ثم جاءت الجمهورية التي سيطرت على شبه الجزيرة الإيطالية بأكملها.
+لكن الإمبراطورية واجهت أزمات وانقسمت لشرقية وغربية لاحقًا.",ومع ذلك، عادت روما من تحت الأنقاض، إنه تطور مذهل!,train_4611837_2891_MSA,ShawarmaChats,test,train,4611837.0,صحيح، وقد كانت عاصمة روما منذ عام 1610.,False,0.11111111111111112
+Arabic,EGY,"شفت الألعاب النارية امبارح؟ كانت تحفة بجد!
+آه طبعاً! شكلها بيبقى جميل جداً في الأعياد والمناسبات.
+الألوان بتاعتها مبهرة أوي. دي بتيجي من مواد كيماوية معينة.",فعلًا، الإضاءة واللون أهم حاجة. دي غير المفرقعات اللي بتعمل صوت بس.,train_396555_18829_EGY,ShawarmaChats,test,train,396555.0,فعلاً، دي كانت قديمة جداً.,False,0.1111111111111111
+EN,EN,"Do you speak only English in the class , or does your teacher explain everything to you in Spanish ?
+Oh , we never speak Spanish in class ! Miss.Parker speaks to us only in English .
+I suppose she's right . Does she speak English very slowly ?",Not always . Sometimes we don't understand her . Then she has to repeat what she said .,DailyDialog_test_979,DailyDialog,test,,,"Yes , she speaks English .",False,0.1
+Arabic,MSA,"هل تعلم مدى عراقة مسيرة غلين كلوز الفنية؟
+نعم، إنها ممثلة عظيمة، مسيرتها امتدت لأكثر من أربعين عامًا.",بالفعل. بدأت مسيرتها على المسرح وحازت جائزة توني مبكرًا.,train_775323_8331_MSA,ShawarmaChats,test,train,775323.0,صحيح، وقد أصبحت عضوة في جامعة أمريكية كثيرة.,False,0.0
+Arabic,EGY,"مسلسل عصبة الإخوة ده بجد تحفة!
+أه، ده مسلسل قصير بس عشر حلقات.",سمعت إنه عن الحرب العالمية التانية، صح؟,train_2090563_3950_EGY,ShawarmaChats,test,train,2090563.0,فعلاً، ده كان مسلسل قديم أوي.,False,0.0
+Arabic,EGY,"مش إدريسا جانا غي ده اللي بيلعب في إيفرتون؟
+أيوة هو، السنغالي لاعب الوسط المدافع المعروف.",ده مش كان في ليل قبل ما يروح إنجلترا؟,train_2498309_4048_EGY,ShawarmaChats,test,train,2498309.0,بالظبط! ده لعب في أوروبا وألمانيا.,False,0.26666666666666666
+Arabic,MSA,"هل سمعت من قبل عن مفهوم التوالد الداخلي في علم الوراثة؟
+سمعت به قليلاً. هل هو توالد بين حيوانات مرتبطة وراثياً؟
+نعم، بالضبط. كأن تتوالد أخت وأخ أو أم وابن.
+وهل هذا يشمل الحيوانات ذات الدماء الصافية عموماً؟",في الواقع، جميعها تعد توالداً داخلياً بسبب محدودية أسلافها.,train_998949_4404_MSA,ShawarmaChats,test,train,998949.0,نعم، إنه حيوان أساسي لحيوانات الحيوانات.,False,0.0
+Arabic,MSA,"هل شاهدت شيئاً ممتعاً على التلفاز مؤخراً؟
+نعم، كنت أشاهد برنامجاً جديداً لمقدم إنجليزي مشهور، ريتشارد هاموند.
+ريتشارد هاموند؟ آه، هل هو نفسه مقدم ""توب جير"" السابق؟
+بالضبط! هو يقدم الآن برنامج ""الجولة الكبرى"" مع زملائه السابقين على أمازون.
+رائع! أحببت دائماً برامجه. هل لديه أي محتوى آخر حالياً؟","نعم، لديه محتوى على موقع ""درايف ترايب"" تحت اسم ""هاموند فوب جوكيز"".",train_946088_33_MSA,ShawarmaChats,test,train,946088.0,"هذا رائع! وقد حقق نجاحاً كبيراً على برنامج ""أفضل برنامج"" في التاريخ.",False,0.08333333333333333
+EN,EN,"Hey Rachael , what's up ? How is your day ?","Not bad.We have had a big meeting today , remember ?",DailyDialog_test_940,DailyDialog,test,,,I'm sorry .,False,0.0
+Arabic,EGY,"سمعت عن يهود العراق زمان؟ قصة غريبة أوي.
+أه، دول اللي سابوا كل حاجة ومشيوا، صح؟
+بالظبط! ده كمان بيقولوا أملاكهم اتصادرت منهم وجنسيتهم اتسحبت.
+طب إيه السبب لكل ده؟",فيه ناس بتقول إعلان إسرائيل كان السبب عشان يعمروها بيهم.,train_100009_4320_EGY,ShawarmaChats,test,train,100009.0,بالظبط، وكانوا بيستخدموا بعض حاجة كتير أوي.,False,0.0
+EN,EN,"Hello , 332440 .","Oh hello , Sally . This is Dave Thomson here . Could I speak to Jim please ?",DailyDialog_test_322,DailyDialog,test,,,"Yes , I'm sorry .",False,0.11111111111111112
+Arabic,EGY,سمعت إن التدخين ده مصيبة كبيرة، مش كده؟,أه طبعًا، ده بيموّت ناس كتير أوي كل سنة!,train_15234_3743_EGY,ShawarmaChats,test,train,15234.0,آه، ده أساسي في الهندسة والصناعة.,False,0.11764705882352942
+EN,EN,"John , I was looking through some magazines for ideas about where we might go on vacation this year .
+I've already told my buddy , Mark , that I am going hunting with him in Alaska .
+You can't be serious !","Hey , I've always gone hunting or fishing on vacation . I am sorry that bothers you .",DailyDialog_test_315,DailyDialog,test,,,"I'm sorry , Mark .",False,0.2
+Arabic,EGY,"عارف إن الكيبورد أساسية لإدخال البيانات للموبايل والكمبيوتر؟
+آه طبعاً، دي بتكتب الأحرف والأرقام والرموز.",طب تخيل إن أول كيبورد للكمبيوتر ظهرت في الستينات!,train_10938_1379_EGY,ShawarmaChats,test,train,10938.0,بالظبط! دي كانت حاجة غريبة جداً.,False,0.0
+Arabic,EGY,"يا صاحبي، قريت عن قديس إسمه كولومبا، تعرفه؟
+لا والله، أول مرة أسمع عنه. عمل إيه بالظبط؟",ده كان رئيس دير أيرلندي، ونشر المسيحية في اسكتلندا.,train_972482_911_EGY,ShawarmaChats,test,train,972482.0,فعلاً، كان فيه أنواع مختلفة.,False,0.14285714285714285
+EN,EN,"Valerie ! Hi ! Wow how are you ? It ’ s been such a long time !
+Darlene ! Indeed , it ’ s been a while ! How have you been ? Wow , you look amazing ! I love what you ’ Ve done with your hair !
+Really ? Thanks ! I went to that hair salon that you told me about , but enough about me ! Look at you ! You haven ’ t aged a day since the last time I saw you ! What is your secret !
+Ha ha , come on ! Well , I ’ Ve been watching what I eat , and working out three times a week . By the way , I heard your son recently graduated !
+Yes , my little Paul is finally a doctor . They grow up so fast you know .
+He is such a handsome guy . He gets his looks from his mother of course !
+Thank you ! What about your daughter , Pamela ? I heard she has passed the bar exam and married recently .
+Oh yes . She had a beautiful wedding in Cozumel Mexico and we all attended .
+Such a lovely girl . I hope my Paul is lucky enough to find a girl like that someday !
+But of course ! Well , it ’ s been great talking to you , but I have to get going .
+Same here ! We will catch up soon , maybe over coffee !
+That would be great ! Give me a call !",See you soon ! Bye ! Egg ... I can ’ t stand that woman or her obnoxious daughter .,DailyDialog_test_807,DailyDialog,test,,,I ’ m sorry .,False,0.1111111111111111
+EN,EN,"I ’ m fed up with marriage .
+Why do you say so ? Everyone admires that you have a good wife .
+Oh , no . When we were poor , we often tried our best to make ends meet . It was a hard time .",But now you are rich .,DailyDialog_test_633,DailyDialog,test,,,That ’ s a good idea .,False,0.0
+Arabic,MSA,"هل تعرف شيئًا عن يعقوب بن حلفى، أحد رسل المسيح الاثني عشر؟
+أجل، هو يعقوب الصغير، لتمييزه عن يعقوب بن زبدي.
+صحيح. ألم يكن معنى اسمه 'الذي يمسك العقب'؟
+بالضبط. ووالدته مريم كانت من اللواتي يرافقن يسوع.",غريب أن القليل يُعرف عن حياته وعمله التبشيري.,train_83002_13521_MSA,ShawarmaChats,test,train,83002.0,صحيح، وقد ظهر في روما، لكنه يعتبر من أعظم الرسل هناك.,False,0.0
+EN,EN,"Do you have sport shirts for ladies ?
+There are different types . Which one do you like best ?",I think the red one fits me well . Can I try it on ?,DailyDialog_test_460,DailyDialog,test,,,"Yes , I'm .",False,0.125
+EN,EN,I'm interested in Chinese antiques .,"We have a great variety of Chinese antiques . Besides , we have landscape painting , figure painting and flower-and-bird painting .",DailyDialog_test_185,DailyDialog,test,,,I'm not interested in Chinese antiques .,False,0.14814814814814817
+EN,EN,"Could you do me a favor and proofread my resume before I send it out to the human resources department ?
+Sure , let me take a look ... Personal Information , Education , Experience , Training ... I think you should add another section for language . You speak three languages , so you might as well put that on your resume .",But languages don't have anything to do with engineering . Shouldn't everything I put on my resume have something to do with my field ?,DailyDialog_test_392,DailyDialog,test,,,I'm sorry .,False,0.07142857142857142
+Arabic,MSA,"هل تعلم أن كيرلا ولاية هندية فريدة بمعدلات تنمية ومحو أمية عالية؟
+حقاً؟ هذا مثير للاهتمام. أين تقع هذه الولاية بالضبط؟",تقع على ساحل مليبار الهندي، أُنشئت عام 1956.,train_46798_5062_MSA,ShawarmaChats,test,train,46798.0,نعم، وهي عاصمة كاليفورنيا، وعاصمتها كيرلا.,False,0.0
+EN,EN,"how long will it take us to drive to London ?
+I think it ’ s a distance of 180 kilometers from here to London , so it should be a two-hour drive on the motorway .
+that ’ s unless there is a traffic jam . It could take three hours .
+you ’ re right . We will be able to travel at high speeds at the beginning and end of the journey , because we will be in built-up areas .
+so , shall we allow three hours to cover the distance ?
+ok . You haven ’ t seen my company car , have you ?
+no . let me take a look ... it ’ s longer than my car .
+I think it ’ s over five meters long . I can ’ t remember exactly . It has a maximum speed of over 200 kilometers an hour .",wow ! That ’ s fast ! I don ’ t think we will be traveling that fast on the motorway .,DailyDialog_test_5,DailyDialog,test,,,really . I ’ m sorry to hear that .,False,0.16666666666666666
+EN,EN,have you seen the new Cosmo magazine that I was reading this morning ?,I think I may have seen it on the kitchen table .,DailyDialog_test_249,DailyDialog,test,,,really ? I'm going to read this magazine .,False,0.10526315789473685
+Arabic,EGY,"سمعت عن داء الكلب ده؟ حاجة خطيرة أوي.
+أيوة، ده بينتقل غالبًا بعضة من كلب مصاب للبني آدم.
+يا ساتر! طب يعني بيموت منه؟
+للأسف أيوة، لو الأعراض ظهرت وماتعالجش بتبقى نهايته الوفاة.",يا خبر! طب مفيش أي حل ليه خالص؟,train_28728_15110_EGY,ShawarmaChats,test,train,28728.0,يا نهار أبيض! يعني فيه مشكلة في حياتك؟,False,0.125
+Arabic,MSA,"هل قرأت عن دينيس كوسينيتش؟ سياسي أمريكي معروف.
+أجل، أعرفه. كان نائباً أمريكياً سابقاً من أوهايو لفترة طويلة.
+بالضبط! وترشح أيضاً لرئاسة الولايات المتحدة في عامي 2004 و 2008.",صحيح. وقبل ذلك، عمل عمدة لكليفلاند في فترة مضطربة جداً.,train_7103874_1948_MSA,ShawarmaChats,test,train,7103874.0,صحيح، وقد شارك في انتخابات مجلس الشيوخ الأمريكي.,False,0.22222222222222224
+Arabic,EGY,"إنت عارف إن اللغة الإندونيسية هي اللغة الرسمية هناك؟
+آه، دي لهجة قياسية من اللغة الملاوية على فكرة.
+صحيح. بس تعرف إن عندهم أكتر من 700 لغة محلية؟",700 لغة! ده كتير أوي. يعني أغلبهم بيتكلموا أكتر من لغة!,train_47580_1836_EGY,ShawarmaChats,test,train,47580.0,بالظبط، فيه لغة قديمة أوي.,False,0.25000000000000006
+Arabic,MSA,"هل سمعت عن مانغا ""أوياسومي بون بون""؟
+أوياسومي بون بون؟ لا أظن ذلك. ما هي بالتحديد؟",إنها مانغا يابانية شهيرة جداً للمؤلف إنيو أسانو.,train_3646915_318_MSA,ShawarmaChats,test,train,3646915.0,نعم، وهي من أكبر شركة أمريكية في العالم.,False,0.0
+Arabic,MSA,"سمعت مصطلح ""الملحمة"" اليوم، هل تعرف معناها بدقة؟
+نعم، هي قصة شعرية طويلة مليئة بالأحداث، وغالباً ما تخص الشعوب.
+صحيح! وهي تحكي عن تحرك جماعات وبناء الأمم والمجتمعات.
+وأبطالها دائماً من البشر، وهذا فرق جوهري عن الأساطير.
+جميل. مثل ""الكوميديا الإلهية"" لدانتي، تعتبر ملحمة رغم اختلافها قليلاً.",أجل، وحتى بعض الروايات قد تصنف كملحمية لأهميتها الثقافية.,train_441369_8130_MSA,ShawarmaChats,test,train,441369.0,"صحيح، وقد ظهرت في التاريخ كثيراً، مثل ""اللحمة"".",False,0.0
+EN,EN,"Good afternoon ! Can I help you ?
+Could you show me where the Chinesc-style clothing is located ? I want to buy a silk coat .
+This way , please . Here they are . They're all handmade .
+Oh , they look nice . May I try that black one on ?",Of course . The fitting room is right over there .,DailyDialog_test_24,DailyDialog,test,,,"Yes , please .",False,0.0
+EN,EN,"Did you get Bean's ten different good luck forwards , like that one from the Dalai Lama ?
+Yeah , I deleted all that superstitious crap . What a waste of bandwidth !",I figured I might as well send one or two of them out . Maybe my luck will get better .,DailyDialog_test_512,DailyDialog,test,,,That's a waste of bandwidth .,False,0.08
+Arabic,EGY,"سمعت عن جامعة كوريا؟ دي من أقدم الجامعات هناك.
+آه، شفت إنها في سيئول؟ وكمان فيها أكتر من 20 ألف طالب.
+فعلاً، وبتعتبر من أهم تلات جامعات في كوريا الجنوبية.
+ومعروفة إنها أول جامعة قدمت تخصصات زي القانون والصحافة.
+تخيل فيها 16 كلية و115 معهد بحثي! ضخمة.",جامعة قوية جداً، باين عليها مركز بحثي مهم.,test_1706163_11_EGY,ShawarmaChats,test,test,1706163.0,فعلاً، وفيها جامعات مختلفة في العالم.,False,0.0
+Arabic,EGY,"تصور، القطب الشمالي ده أعلى نقطة في دوران الأرض!
+بجد؟ وأنا فاكر إنه مجرد تلج! ده أبرد حتة؟",لأ مش الأبرد، هو تاني أبرد منطقة، وكلها تلج طول السنة.,train_14079_799_EGY,ShawarmaChats,test,train,14079.0,أيوه، ده صغير أوي.,False,0.0
+Arabic,MSA,"قرأتُ شيئًا مثيرًا للاهتمام عن الحركة البهاكتية مؤخرًا.
+وما هي هذه الحركة؟ هل هي تاريخية أو دينية؟
+هي توجّه تعبّدي توحيدي ظهر في الهندوسية القروسطية، ونشأت بالقرن الثامن الميلادي.
+مثير للاهتمام حقًا. وهل انتشرت هذه الحركة على نطاق واسع؟",نعم، اجتاحت شرق وشمال الهند، وبلغت أوجها بين القرنين الخامس عشر والسابع عشر.,train_4941057_1776_MSA,ShawarmaChats,test,train,4941057.0,نعم، وقد ظهرت في شمال شرق الهند، ثم كانت عاصمة الهند.,False,0.24999999999999994
+Arabic,EGY,"إيه رأيك، تعريف الشعر ده صعب أوي.
+فعلاً، فيه كذا تعريف وكل واحد له معنى.
+هما بيقولوا إنه كلام موزون ومُقفّى.
+بس مش أي كلام موزون يبقى شعر، صح؟
+لأزم يكون له معنى وهدف أساسي.",وفي الآخر هو فن أدبي بيستخدم الجمال.,test_1201_615_EGY,ShawarmaChats,test,test,1201.0,فعلاً، يعني فيه علاقة بالشعر أو الشعر.,False,0.0
+Arabic,EGY,"تخيل، الأعصاب دي حزمة شعيرات دقيقة أوي جوه جسمنا.
+آه، وهي اللي بتوصل الإشارات بين مخنا وبقية الأعضاء، صح؟",مظبوط، في أعصاب بتودي للمخ، وفيه أعصاب بتجيب منه للعضلات.,train_31147_6805_EGY,ShawarmaChats,test,train,31147.0,بالظبط، دي كانت موجودة في بعض الناس.,False,0.11764705882352941
+EN,EN,"What date would you like to depart , sir ?
+Do you have any seats for September 16th ?",Let's see ... I'm afraid the 16th is fully booked . But I have seats for the 17th .,DailyDialog_test_166,DailyDialog,test,,,"Yes , sir .",False,0.0
+EN,EN,"Hello , ma ’ am , can I help you find something ?
+Yes , actually I ’ m looking to buy a camera .
+We ’ Ve got a wide selection do you know if you ’ d like a point-and-shoot , or something a little fancier ? Are you shopping for yourself or for someone else ?",Actually I ’ m buying a camera for my husband .,DailyDialog_test_189,DailyDialog,test,,,I ’ m shopping for someone else .,False,0.4
+Arabic,MSA,"هل سمعت عن اللاعبة الأسترالية إليز بيري؟ إنها رياضية استثنائية حقًا.
+نعم، هي مميزة للغاية! بدأت مسيرتها في الكريكت وكرة القدم بسن السادسة عشرة.",صحيح. وهي أصغر أسترالية تشارك في الكريكت الدولي، وأول من ظهر بكأسي عالم.,train_9453662_10914_MSA,ShawarmaChats,test,train,9453662.0,صحيح، وقد حققت نجاحًا كبيرًا في مسيرتها.,False,0.18181818181818185
+Arabic,MSA,هل سمعت عن يفتاح؟ كان قاضياً قوياً لإسرائيل.,نعم، كان مفتول العضلات واختاره شعبه لقيادتهم رغم رفضه الأول.,train_3153042_13837_MSA,ShawarmaChats,test,train,3153042.0,نعم، إنه رئيس الوزراء لإسرائيل.,False,0.13333333333333333
+EN,EN,"Matthew ? Hi !
+Steve ! Haven't seen you in ages ! How long's it been ?
+It's got to be almost a year now .
+How have you been ?
+I'm pretty good . I've been looking for a place to live recently . My lease runs out next month and I don't want to renew it .
+Yeah , I remember the neighborhood . Have you found a place yet ?
+Not yet . But I am still looking through the classifieds . Wish me luck .","Well , maybe I can help . Remember my neighbor ?",DailyDialog_test_864,DailyDialog,test,,,That's a good idea .,False,0.0
+Arabic,EGY,سمعت عن تطبيق اسمه سيجنال؟ بيقولوا إنه آمن جدًا.,أه عارفه، ده بتاع مكالمات ورسايل وبيبعت صور وفيديوهات كمان.,train_4173571_1252_EGY,ShawarmaChats,test,train,4173571.0,آه طبعًا، ده تطبيق قديم أوي.,False,0.11764705882352941
+Arabic,MSA,"هل تذكر حادثة مسجد بابري في أيوديا؟
+نعم، أذكرها جيدًا. كانت في السادس من ديسمبر عام 1992.
+صحيح، لقد هُدم المسجد بطريقة غير قانونية وقتها.",وما زلت أتذكر دور منظمة فيشوا هندو باريشاد بهذا.,train_7340318_15949_MSA,ShawarmaChats,test,train,7340318.0,صحيح، وقد ظهرت في ديسمبر عام 1991، لكن كانت صعبة جدًا.,False,0.0
+Arabic,EGY,"تصدق إن فينوس دي كانت إلهة الجمال عند الرومان؟
+يا بجد؟ أنا كنت فاكر إنها يونانية بس.
+لأ هي رومانية، بس خدوا أساطيرها من أفروديت اليونانية.
+آه فهمت، يعني كانت بتمثل الحب والجمال عندهم؟",بالظبط، وكمان الرغبة والخصوبة والنصر.,train_234715_7749_EGY,ShawarmaChats,test,train,234715.0,بالظبط، كانت ليها علاقة بجمال وجمال.,False,0.1818181818181818
+Arabic,MSA,لا بد من إطعام أطفالي البيض في الصباح,هذا شيء جميل ومفيد، البيض مصدر غني بالبروتينات والفيتامينات المهمة لصحتنا,AEConvs_2484,AEConvs,test,,,نعم، إنه أمر رائع حقا. ماذا الذي يميزه عن هذا الاسم؟,False,0.09090909090909091
+Arabic,EGY,"هو أنت تعرف إن كان فيه حرب كبيرة في يوغوسلافيا زمان؟
+آه، سمعت عنها. كانت صعبة قوي على ما أظن؟
+جداً. بدأت لما دخلت قوات المحور وقسموا البلد بينهم.",يا ساتر! ده كان فيه أطراف كتير بتحارب بعضها هناك.,train_3743829_35_EGY,ShawarmaChats,test,train,3743829.0,فعلاً، وبعدين اتغيروا حاجة جديدة.,False,0.0
+Arabic,EGY,سمعت عن حاجة اسمها المشاع الإبداعي؟,آه، المنظمة اللي بتوسع الأعمال الإبداعية للناس؟,train_118590_3368_EGY,ShawarmaChats,test,train,118590.0,آه، دي اللي كانت بتتكلم عن الفلسفة والفلسفة.,False,0.26666666666666666
+Arabic,EGY,تعرف تينيسي تايتانز ده فريق إيه؟,آه، ده فريق كرة قدم أمريكية من ناشفيل، صح؟,train_3093036_666_EGY,ShawarmaChats,test,train,3093036.0,آه، اللي لعب في ألمانيا؟,False,0.14285714285714285
+EN,EN,I don't believe we've met .,"No , I don't think we have .",DailyDialog_test_386,DailyDialog,test,,,I'm sorry .,False,0.2
+EN,EN,"Good afternoon , Johnson .
+Good afternoon , Mary . How's business ?","Not bad , thanks .",DailyDialog_test_706,DailyDialog,test,,,"Yes , Mary .",False,0.0
+Arabic,MSA,"هل تعلم أن بلغراد خاضت 115 حربًا بسبب موقعها الاستراتيجي؟
+نعم، وقرأت أنها سويت بالأرض 44 مرة! تاريخها غني بالصراعات.
+مذهل! وقد استوطنها الصقالبة بشكل دائم منذ القرن السادس الميلادي.
+صحيح، وكانت عاصمة ليوغوسلافيا لفترة طويلة حتى عام 2003.",واليوم هي المركز الاقتصادي والمالي الرئيسي لصربيا.,test_9276_9_MSA,ShawarmaChats,test,test,9276.0,صحيح، لكنها كانت عاصمة ألمانيا منذ عام 2003.,False,0.0
+Arabic,EGY,"سمعت عن فالق ضخم جدًا.
+تقصد فالق سان أندرياس اللي في كاليفورنيا؟",بالظبط! ده طوله حوالي ١٢٠٠ كيلو متر.,train_37616_14746_EGY,ShawarmaChats,test,train,37616.0,أيوه، ده كان في كاليفورنيا، صح؟,False,0.15384615384615383
+Arabic,MSA,كنت أقرأ شيئًا عن أحداث عام 1804 في هايتي.,أوه، هل تتحدث عن المذبحة التي نفذت هناك؟,train_7478086_9162_MSA,ShawarmaChats,test,train,7478086.0,نعم، إنه أحداث تاريخية مهمة جداً.,False,0.0
+EN,EN,"Were you able to attend Friday night's basketball game ?
+I was unable to make it .
+You should have been there . It was intense .",Is that right . Who ended up winning ?,DailyDialog_test_207,DailyDialog,test,,,I was able to make it .,False,0.0
+Arabic,EGY,"سماعت فرقة ممفرد آند سنز قبل كده؟
+مش متأكد، دول بتوع إيه بالظبط؟",دي فرقة فلوك روك بريطانية، بدأت في غرب لندن.,train_1747855_493_EGY,ShawarmaChats,test,train,1747855.0,بالظبط! كانت ليها علاقة بشكل كبير.,False,0.0
+EN,EN,"How are you today ?
+Great , thanks .
+Can I help you ?
+I would actually like to view the apartment for rent today .
+I ’ m sorry , but you won ’ t be able to view it today .
+Why not ?
+You have to make an appointment first .
+Oh , okay . Can I do that right now ?
+Is this Friday okay ?
+Is 6 o ’ clock Friday evening okay ?","Yes , I will schedule you for that time .",DailyDialog_test_25,DailyDialog,test,,,I ’ m sorry .,False,0.18181818181818182
+Arabic,EGY,"كنت بقرا عن شخصية تاريخية عجيبة أوي.
+مين ده؟ حد معروف يعني؟
+تشارلز جيمس فوكس، كان سياسي بريطاني طول عمره في المعارضة.",يا خبر! يعني ممسكش حكم كتير؟,train_1764961_18281_EGY,ShawarmaChats,test,train,1764961.0,فعلاً، ده كان رئيس مجلس الشيوخ في التاريخ.,False,0.0
+Arabic,MSA,"مشكلة دوار السفر تزعجني كثيرا، الأسبوع الماضي ذهبنا في رحلة، وبقينا في السيارة فترة طويلة ولكنني لم أستمتع بسبب الدوخة والتعب.
+هذه مشكلة صعبة حقا، في المرات القادمة ابق جالسا مكانك وحاول إبقاء ناظريك مع المناظر المحيطة بكم.
+جربت هذا ولكنه لم يساعدني كثيرا.",يمكنك أن تزور الطبيب وتسأله عن هذه الحالة، توجد الكثير من الأدوية التي تعالج مشكلة دوار السيارات.,AEConvs_2015,AEConvs,test,,,هذا مثير للاهتمام، لكن هذا يجعلك صعبة حقا، ولكن ما الذي يمكن أن يساعدك على ذلك؟,False,0.06060606060606061
+Arabic,EGY,"يا صاحبي، محتاج نظام تشغيل جديد للابتوب بتاعي.
+إيه رأيك في دبيان؟ سمعت إنه برمجياته حرة ومفتوحة المصدر.",يعني مجاني؟ طيب، هل هو نظام مستقر وقوي؟,train_47051_6779_EGY,ShawarmaChats,test,train,47051.0,أيوه، ده بيستخدم نظام إلكتروني قوي أوي.,False,0.13333333333333333

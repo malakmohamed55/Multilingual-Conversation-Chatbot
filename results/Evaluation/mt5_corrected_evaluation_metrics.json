@@ -1,0 +1,62 @@
+{
+    "model": "google/mt5-small",
+    "checkpoint": "best_mt5_checkpoint.pt",
+    "checkpoint_epoch": 2,
+    "test_examples": 27235,
+    "overall_test_loss": 3.082694498473777,
+    "overall_test_perplexity": 21.81710943574035,
+    "language_test_results": {
+        "EN": {
+            "test_loss": 2.7804357375060214,
+            "perplexity": 16.126046140473708,
+            "valid_tokens": 134581,
+            "examples": 6462
+        },
+        "EGY": {
+            "test_loss": 3.1911503422047756,
+            "perplexity": 24.316383522716283,
+            "valid_tokens": 196821,
+            "examples": 9893
+        },
+        "MSA": {
+            "test_loss": 3.1565793544863077,
+            "perplexity": 23.490107016349544,
+            "valid_tokens": 261649,
+            "examples": 10880
+        }
+    },
+    "generation_metrics": {
+        "overall": {
+            "BLEU": 0.006471141531192951,
+            "ROUGE_L": 0.07938169718252495,
+            "ROUGE_L_zero_examples": 153,
+            "examples": 300
+        },
+        "per_language": {
+            "EN": {
+                "BLEU": 0.005688332730811908,
+                "ROUGE_L": 0.08684898132045454,
+                "ROUGE_L_zero_examples": 48,
+                "examples": 100
+            },
+            "EGY": {
+                "BLEU": 0.008643072274336997,
+                "ROUGE_L": 0.07845024170875566,
+                "ROUGE_L_zero_examples": 54,
+                "examples": 100
+            },
+            "MSA": {
+                "BLEU": 0.0045984753026475774,
+                "ROUGE_L": 0.0728458685183647,
+                "ROUGE_L_zero_examples": 51,
+                "examples": 100
+            }
+        }
+    },
+    "metric_notes": [
+        "Per-language loss calculated from unreduced token-level cross entropy.",
+        "BLEU calculated with whitespace tokenization after text normalization.",
+        "ROUGE-L calculated using token-level longest common subsequence.",
+        "Generation evaluation uses the saved balanced 300-example sample."
+    ]
+}
