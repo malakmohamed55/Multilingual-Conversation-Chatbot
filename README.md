@@ -1,4 +1,4 @@
-:::writing{variant="document" id="73192"}
+
 # Multilingual Conversation Chatbot
 
 A multilingual conversational chatbot designed to generate context-aware responses in:
